@@ -23,3 +23,4 @@
 - Keep checkout pricing/fingerprint helpers byte-identical in browser and Edge Function bundles; item prices are extended line totals, so aggregate rounding must not multiply quantity or guests again.
 - Active payment callers use the existing production auth client, retain per-checkout snapshots and send session, reference and signature to RPC-only booking saving; this binds each callback to its originating checkout without a guest bypass.
 - Keep unexecuted booking SQL review scripts outside automatic migrations; deploying requires separately approved SQL, compatible frontend/functions and verified service-role-only RPC privileges.
+- Refunds are owner-only and manual in Razorpay: the Admin Panel shows no refund actions and refund-payment always returns 403, so admins cannot initiate refunds via UI or API.

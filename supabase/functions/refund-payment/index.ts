@@ -14,11 +14,14 @@ const corsHeaders = {
 };
 const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status, headers: corsHeaders });
 const RZP = "https://api.razorpay.com/v1";
+const REFUNDS_DISABLED = true;
 const PENDING_GRACE_MS = 120_000;
 
 serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: corsHeaders });
   if (req.method !== "POST") return json({ error: "Method not allowed" }, 405);
+  // Refunds are owner-only and processed manually in Razorpay; this endpoint never initiates refunds.
+  if (REFUNDS_DISABLED) return json({ error: "Refunds are processed manually by the owner in Razorpay." }, 403);
 
   try {
     const supabaseUrl = Deno.env.get("SUPABASE_URL")!;
