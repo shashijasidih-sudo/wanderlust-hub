@@ -107,11 +107,6 @@ const HOMEPAGE_JSONLD = [
     url: "https://yellodae.com",
     publisher: { "@id": "https://yellodae.com/#organization" },
     inLanguage: "en-IN",
-    potentialAction: {
-      "@type": "SearchAction",
-      target: "https://yellodae.com/search?q={search_term_string}",
-      "query-input": "required name=search_term_string",
-    },
   },
   {
     "@context": "https://schema.org",

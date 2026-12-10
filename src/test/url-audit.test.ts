@@ -28,23 +28,23 @@ describe("Approved URL migration safeguards", () => {
     ]);
   });
   it("permanently redirects the previous international transfers article URL directly", () => {
-    expect(apache).toContain("RedirectMatch 301 ^/blog/airport-transfers-international-transport/?$ /thailand/destination-guides/airport-transfers-international-transport/");
+    expect(apache).toContain("RedirectMatch 301 ^/blog/airport-transfers-international-transport/?$ https://yellodae.com/thailand/destination-guides/airport-transfers-international-transport/");
   });
   it("keeps only the preferred Digital Marketing course in the sitemap", () => {
     expect(urls.filter(url => url.includes("free-digital-marketing-course-for-businesses"))).toEqual([`https://yellodae.com${preferredCourse}`]);
   });
   it("permanently redirects the alternate course directly to the preferred URL", () => {
-    expect(apache).toContain(`RedirectMatch 301 ^/free-digital-marketing-course-for-businesses/?$ ${preferredCourse}`);
+    expect(apache).toContain(`RedirectMatch 301 ^/free-digital-marketing-course-for-businesses/?$ https://yellodae.com${preferredCourse}`);
   });
   it("deduplicates sitemap URLs and omits generation-time lastmod", () => {
     expect(new Set(urls).size).toBe(urls.length);
     expect(sitemap).not.toContain("<lastmod>");
   });
   it("preserves the direct Phuket old-to-new permanent redirect", () => {
-    expect(apache).toContain("RedirectMatch 301 ^/thailand/phuket/?$ /thailand/phuket-activities/");
+    expect(apache).toContain("RedirectMatch 301 ^/thailand/phuket/?$ https://yellodae.com/thailand/phuket-activities/");
   });
   it("points existing Singapore pickup redirects directly to the slash URL", () => {
-    expect(apache).toContain("RedirectMatch 301 ^/singapore/airport-pickup/?$ /singapore-budget-airport-transfers/singapore-airport-pickup/");
+    expect(apache).toContain("RedirectMatch 301 ^/singapore/airport-pickup/?$ https://yellodae.com/singapore-budget-airport-transfers/singapore-airport-pickup/");
   });
   it("keeps issue 7 rental routes unchanged", () => {
     for (const city of ["bangkok", "phuket"]) {
@@ -52,7 +52,7 @@ describe("Approved URL migration safeguards", () => {
     }
   });
   it("preserves Japan content by redirecting to its existing guide hub", () => {
-    expect(apache).toContain("RedirectMatch 301 ^/japan/?$ /japan/destination-guides/");
+    expect(apache).toContain("RedirectMatch 301 ^/japan/?$ https://yellodae.com/japan/destination-guides/");
     expect(app).toContain('path="/japan/destination-guides/"');
   });
 });

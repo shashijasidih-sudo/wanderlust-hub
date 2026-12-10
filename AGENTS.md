@@ -24,3 +24,4 @@
 - Active payment callers use the existing production auth client, retain per-checkout snapshots and send session, reference and signature to RPC-only booking saving; this binds each callback to its originating checkout without a guest bypass.
 - Keep unexecuted booking SQL review scripts outside automatic migrations; deploying requires separately approved SQL, compatible frontend/functions and verified service-role-only RPC privileges.
 - Refunds are owner-only and manual in Razorpay: the Admin Panel shows no refund actions and refund-payment always returns 403, so admins cannot initiate refunds via UI or API.
+- Write every .htaccess redirect target as the absolute canonical URL of a live sitemap page and keep path clean-up rules (index.html, repeated slashes, uppercase) strictly reducing and scoped away from files, assets and booking references, so old addresses resolve in one hop and can never loop.

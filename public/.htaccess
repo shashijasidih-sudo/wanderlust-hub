@@ -16,264 +16,946 @@
 </IfModule>
 
 # ============================================================================
+# 1b) Address clean-up: every variant below 301s straight to the canonical
+#     https://yellodae.com/.../ form. Each rule strictly shortens or lowercases
+#     the path, so none can redirect to itself.
+# ============================================================================
+<IfModule mod_rewrite.c>
+  # /index.html and /dir/index.html -> / and /dir/
+  RewriteCond %{THE_REQUEST} ^[A-Z]+\s+/([^?\s]*/)?index\.html[?\s] [NC]
+  RewriteRule ^ https://yellodae.com/%1 [R=301,L,NE]
+
+  # Repeated slashes -> single slash (up to six runs fixed in one hop; each
+  # redirect removes at least one run, so it always ends).
+  RewriteCond %{THE_REQUEST} ^[A-Z]+\s+([^?\s]*?)/{2,}([^?\s]*?)/{2,}([^?\s]*?)/{2,}([^?\s]*?)/{2,}([^?\s]*?)/{2,}([^?\s]*?)/{2,}([^?\s]*)
+  RewriteRule ^ https://yellodae.com%1/%2/%3/%4/%5/%6/%7 [R=301,L,NE]
+  RewriteCond %{THE_REQUEST} ^[A-Z]+\s+([^?\s]*?)/{2,}([^?\s]*?)/{2,}([^?\s]*?)/{2,}([^?\s]*?)/{2,}([^?\s]*?)/{2,}([^?\s]*)
+  RewriteRule ^ https://yellodae.com%1/%2/%3/%4/%5/%6 [R=301,L,NE]
+  RewriteCond %{THE_REQUEST} ^[A-Z]+\s+([^?\s]*?)/{2,}([^?\s]*?)/{2,}([^?\s]*?)/{2,}([^?\s]*?)/{2,}([^?\s]*)
+  RewriteRule ^ https://yellodae.com%1/%2/%3/%4/%5 [R=301,L,NE]
+  RewriteCond %{THE_REQUEST} ^[A-Z]+\s+([^?\s]*?)/{2,}([^?\s]*?)/{2,}([^?\s]*?)/{2,}([^?\s]*)
+  RewriteRule ^ https://yellodae.com%1/%2/%3/%4 [R=301,L,NE]
+  RewriteCond %{THE_REQUEST} ^[A-Z]+\s+([^?\s]*?)/{2,}([^?\s]*?)/{2,}([^?\s]*)
+  RewriteRule ^ https://yellodae.com%1/%2/%3 [R=301,L,NE]
+  RewriteCond %{THE_REQUEST} ^[A-Z]+\s+([^?\s]*?)/{2,}([^?\s]*)
+  RewriteRule ^ https://yellodae.com%1/%2 [R=301,L,NE]
+
+  # Uppercase page addresses -> lowercase. Real files, anything with a file
+  # extension, built assets, uploads and booking references are never touched.
+  RewriteCond %{REQUEST_URI} [A-Z]
+  RewriteCond %{REQUEST_URI} !\.[A-Za-z0-9]{1,5}$
+  RewriteCond %{REQUEST_URI} !^/(assets|lovable-uploads|booking)/ [NC]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ - [E=YLC:%{REQUEST_URI}]
+  # Lowercase the copy held in YLC one letter at a time (eight passes); the
+  # requested path itself is never rewritten. YLD records that a letter changed.
+  RewriteCond %{ENV:YLC} ^([^A]*)A(.*)$
+  RewriteRule ^ - [E=YLC:%1a%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^B]*)B(.*)$
+  RewriteRule ^ - [E=YLC:%1b%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^C]*)C(.*)$
+  RewriteRule ^ - [E=YLC:%1c%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^D]*)D(.*)$
+  RewriteRule ^ - [E=YLC:%1d%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^E]*)E(.*)$
+  RewriteRule ^ - [E=YLC:%1e%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^F]*)F(.*)$
+  RewriteRule ^ - [E=YLC:%1f%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^G]*)G(.*)$
+  RewriteRule ^ - [E=YLC:%1g%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^H]*)H(.*)$
+  RewriteRule ^ - [E=YLC:%1h%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^I]*)I(.*)$
+  RewriteRule ^ - [E=YLC:%1i%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^J]*)J(.*)$
+  RewriteRule ^ - [E=YLC:%1j%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^K]*)K(.*)$
+  RewriteRule ^ - [E=YLC:%1k%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^L]*)L(.*)$
+  RewriteRule ^ - [E=YLC:%1l%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^M]*)M(.*)$
+  RewriteRule ^ - [E=YLC:%1m%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^N]*)N(.*)$
+  RewriteRule ^ - [E=YLC:%1n%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^O]*)O(.*)$
+  RewriteRule ^ - [E=YLC:%1o%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^P]*)P(.*)$
+  RewriteRule ^ - [E=YLC:%1p%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Q]*)Q(.*)$
+  RewriteRule ^ - [E=YLC:%1q%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^R]*)R(.*)$
+  RewriteRule ^ - [E=YLC:%1r%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^S]*)S(.*)$
+  RewriteRule ^ - [E=YLC:%1s%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^T]*)T(.*)$
+  RewriteRule ^ - [E=YLC:%1t%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^U]*)U(.*)$
+  RewriteRule ^ - [E=YLC:%1u%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^V]*)V(.*)$
+  RewriteRule ^ - [E=YLC:%1v%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^W]*)W(.*)$
+  RewriteRule ^ - [E=YLC:%1w%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^X]*)X(.*)$
+  RewriteRule ^ - [E=YLC:%1x%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Y]*)Y(.*)$
+  RewriteRule ^ - [E=YLC:%1y%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Z]*)Z(.*)$
+  RewriteRule ^ - [E=YLC:%1z%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^A]*)A(.*)$
+  RewriteRule ^ - [E=YLC:%1a%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^B]*)B(.*)$
+  RewriteRule ^ - [E=YLC:%1b%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^C]*)C(.*)$
+  RewriteRule ^ - [E=YLC:%1c%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^D]*)D(.*)$
+  RewriteRule ^ - [E=YLC:%1d%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^E]*)E(.*)$
+  RewriteRule ^ - [E=YLC:%1e%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^F]*)F(.*)$
+  RewriteRule ^ - [E=YLC:%1f%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^G]*)G(.*)$
+  RewriteRule ^ - [E=YLC:%1g%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^H]*)H(.*)$
+  RewriteRule ^ - [E=YLC:%1h%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^I]*)I(.*)$
+  RewriteRule ^ - [E=YLC:%1i%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^J]*)J(.*)$
+  RewriteRule ^ - [E=YLC:%1j%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^K]*)K(.*)$
+  RewriteRule ^ - [E=YLC:%1k%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^L]*)L(.*)$
+  RewriteRule ^ - [E=YLC:%1l%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^M]*)M(.*)$
+  RewriteRule ^ - [E=YLC:%1m%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^N]*)N(.*)$
+  RewriteRule ^ - [E=YLC:%1n%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^O]*)O(.*)$
+  RewriteRule ^ - [E=YLC:%1o%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^P]*)P(.*)$
+  RewriteRule ^ - [E=YLC:%1p%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Q]*)Q(.*)$
+  RewriteRule ^ - [E=YLC:%1q%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^R]*)R(.*)$
+  RewriteRule ^ - [E=YLC:%1r%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^S]*)S(.*)$
+  RewriteRule ^ - [E=YLC:%1s%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^T]*)T(.*)$
+  RewriteRule ^ - [E=YLC:%1t%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^U]*)U(.*)$
+  RewriteRule ^ - [E=YLC:%1u%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^V]*)V(.*)$
+  RewriteRule ^ - [E=YLC:%1v%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^W]*)W(.*)$
+  RewriteRule ^ - [E=YLC:%1w%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^X]*)X(.*)$
+  RewriteRule ^ - [E=YLC:%1x%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Y]*)Y(.*)$
+  RewriteRule ^ - [E=YLC:%1y%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Z]*)Z(.*)$
+  RewriteRule ^ - [E=YLC:%1z%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^A]*)A(.*)$
+  RewriteRule ^ - [E=YLC:%1a%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^B]*)B(.*)$
+  RewriteRule ^ - [E=YLC:%1b%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^C]*)C(.*)$
+  RewriteRule ^ - [E=YLC:%1c%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^D]*)D(.*)$
+  RewriteRule ^ - [E=YLC:%1d%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^E]*)E(.*)$
+  RewriteRule ^ - [E=YLC:%1e%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^F]*)F(.*)$
+  RewriteRule ^ - [E=YLC:%1f%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^G]*)G(.*)$
+  RewriteRule ^ - [E=YLC:%1g%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^H]*)H(.*)$
+  RewriteRule ^ - [E=YLC:%1h%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^I]*)I(.*)$
+  RewriteRule ^ - [E=YLC:%1i%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^J]*)J(.*)$
+  RewriteRule ^ - [E=YLC:%1j%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^K]*)K(.*)$
+  RewriteRule ^ - [E=YLC:%1k%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^L]*)L(.*)$
+  RewriteRule ^ - [E=YLC:%1l%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^M]*)M(.*)$
+  RewriteRule ^ - [E=YLC:%1m%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^N]*)N(.*)$
+  RewriteRule ^ - [E=YLC:%1n%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^O]*)O(.*)$
+  RewriteRule ^ - [E=YLC:%1o%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^P]*)P(.*)$
+  RewriteRule ^ - [E=YLC:%1p%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Q]*)Q(.*)$
+  RewriteRule ^ - [E=YLC:%1q%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^R]*)R(.*)$
+  RewriteRule ^ - [E=YLC:%1r%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^S]*)S(.*)$
+  RewriteRule ^ - [E=YLC:%1s%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^T]*)T(.*)$
+  RewriteRule ^ - [E=YLC:%1t%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^U]*)U(.*)$
+  RewriteRule ^ - [E=YLC:%1u%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^V]*)V(.*)$
+  RewriteRule ^ - [E=YLC:%1v%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^W]*)W(.*)$
+  RewriteRule ^ - [E=YLC:%1w%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^X]*)X(.*)$
+  RewriteRule ^ - [E=YLC:%1x%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Y]*)Y(.*)$
+  RewriteRule ^ - [E=YLC:%1y%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Z]*)Z(.*)$
+  RewriteRule ^ - [E=YLC:%1z%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^A]*)A(.*)$
+  RewriteRule ^ - [E=YLC:%1a%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^B]*)B(.*)$
+  RewriteRule ^ - [E=YLC:%1b%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^C]*)C(.*)$
+  RewriteRule ^ - [E=YLC:%1c%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^D]*)D(.*)$
+  RewriteRule ^ - [E=YLC:%1d%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^E]*)E(.*)$
+  RewriteRule ^ - [E=YLC:%1e%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^F]*)F(.*)$
+  RewriteRule ^ - [E=YLC:%1f%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^G]*)G(.*)$
+  RewriteRule ^ - [E=YLC:%1g%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^H]*)H(.*)$
+  RewriteRule ^ - [E=YLC:%1h%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^I]*)I(.*)$
+  RewriteRule ^ - [E=YLC:%1i%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^J]*)J(.*)$
+  RewriteRule ^ - [E=YLC:%1j%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^K]*)K(.*)$
+  RewriteRule ^ - [E=YLC:%1k%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^L]*)L(.*)$
+  RewriteRule ^ - [E=YLC:%1l%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^M]*)M(.*)$
+  RewriteRule ^ - [E=YLC:%1m%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^N]*)N(.*)$
+  RewriteRule ^ - [E=YLC:%1n%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^O]*)O(.*)$
+  RewriteRule ^ - [E=YLC:%1o%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^P]*)P(.*)$
+  RewriteRule ^ - [E=YLC:%1p%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Q]*)Q(.*)$
+  RewriteRule ^ - [E=YLC:%1q%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^R]*)R(.*)$
+  RewriteRule ^ - [E=YLC:%1r%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^S]*)S(.*)$
+  RewriteRule ^ - [E=YLC:%1s%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^T]*)T(.*)$
+  RewriteRule ^ - [E=YLC:%1t%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^U]*)U(.*)$
+  RewriteRule ^ - [E=YLC:%1u%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^V]*)V(.*)$
+  RewriteRule ^ - [E=YLC:%1v%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^W]*)W(.*)$
+  RewriteRule ^ - [E=YLC:%1w%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^X]*)X(.*)$
+  RewriteRule ^ - [E=YLC:%1x%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Y]*)Y(.*)$
+  RewriteRule ^ - [E=YLC:%1y%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Z]*)Z(.*)$
+  RewriteRule ^ - [E=YLC:%1z%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^A]*)A(.*)$
+  RewriteRule ^ - [E=YLC:%1a%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^B]*)B(.*)$
+  RewriteRule ^ - [E=YLC:%1b%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^C]*)C(.*)$
+  RewriteRule ^ - [E=YLC:%1c%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^D]*)D(.*)$
+  RewriteRule ^ - [E=YLC:%1d%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^E]*)E(.*)$
+  RewriteRule ^ - [E=YLC:%1e%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^F]*)F(.*)$
+  RewriteRule ^ - [E=YLC:%1f%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^G]*)G(.*)$
+  RewriteRule ^ - [E=YLC:%1g%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^H]*)H(.*)$
+  RewriteRule ^ - [E=YLC:%1h%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^I]*)I(.*)$
+  RewriteRule ^ - [E=YLC:%1i%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^J]*)J(.*)$
+  RewriteRule ^ - [E=YLC:%1j%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^K]*)K(.*)$
+  RewriteRule ^ - [E=YLC:%1k%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^L]*)L(.*)$
+  RewriteRule ^ - [E=YLC:%1l%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^M]*)M(.*)$
+  RewriteRule ^ - [E=YLC:%1m%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^N]*)N(.*)$
+  RewriteRule ^ - [E=YLC:%1n%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^O]*)O(.*)$
+  RewriteRule ^ - [E=YLC:%1o%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^P]*)P(.*)$
+  RewriteRule ^ - [E=YLC:%1p%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Q]*)Q(.*)$
+  RewriteRule ^ - [E=YLC:%1q%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^R]*)R(.*)$
+  RewriteRule ^ - [E=YLC:%1r%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^S]*)S(.*)$
+  RewriteRule ^ - [E=YLC:%1s%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^T]*)T(.*)$
+  RewriteRule ^ - [E=YLC:%1t%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^U]*)U(.*)$
+  RewriteRule ^ - [E=YLC:%1u%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^V]*)V(.*)$
+  RewriteRule ^ - [E=YLC:%1v%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^W]*)W(.*)$
+  RewriteRule ^ - [E=YLC:%1w%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^X]*)X(.*)$
+  RewriteRule ^ - [E=YLC:%1x%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Y]*)Y(.*)$
+  RewriteRule ^ - [E=YLC:%1y%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Z]*)Z(.*)$
+  RewriteRule ^ - [E=YLC:%1z%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^A]*)A(.*)$
+  RewriteRule ^ - [E=YLC:%1a%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^B]*)B(.*)$
+  RewriteRule ^ - [E=YLC:%1b%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^C]*)C(.*)$
+  RewriteRule ^ - [E=YLC:%1c%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^D]*)D(.*)$
+  RewriteRule ^ - [E=YLC:%1d%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^E]*)E(.*)$
+  RewriteRule ^ - [E=YLC:%1e%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^F]*)F(.*)$
+  RewriteRule ^ - [E=YLC:%1f%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^G]*)G(.*)$
+  RewriteRule ^ - [E=YLC:%1g%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^H]*)H(.*)$
+  RewriteRule ^ - [E=YLC:%1h%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^I]*)I(.*)$
+  RewriteRule ^ - [E=YLC:%1i%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^J]*)J(.*)$
+  RewriteRule ^ - [E=YLC:%1j%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^K]*)K(.*)$
+  RewriteRule ^ - [E=YLC:%1k%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^L]*)L(.*)$
+  RewriteRule ^ - [E=YLC:%1l%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^M]*)M(.*)$
+  RewriteRule ^ - [E=YLC:%1m%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^N]*)N(.*)$
+  RewriteRule ^ - [E=YLC:%1n%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^O]*)O(.*)$
+  RewriteRule ^ - [E=YLC:%1o%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^P]*)P(.*)$
+  RewriteRule ^ - [E=YLC:%1p%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Q]*)Q(.*)$
+  RewriteRule ^ - [E=YLC:%1q%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^R]*)R(.*)$
+  RewriteRule ^ - [E=YLC:%1r%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^S]*)S(.*)$
+  RewriteRule ^ - [E=YLC:%1s%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^T]*)T(.*)$
+  RewriteRule ^ - [E=YLC:%1t%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^U]*)U(.*)$
+  RewriteRule ^ - [E=YLC:%1u%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^V]*)V(.*)$
+  RewriteRule ^ - [E=YLC:%1v%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^W]*)W(.*)$
+  RewriteRule ^ - [E=YLC:%1w%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^X]*)X(.*)$
+  RewriteRule ^ - [E=YLC:%1x%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Y]*)Y(.*)$
+  RewriteRule ^ - [E=YLC:%1y%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Z]*)Z(.*)$
+  RewriteRule ^ - [E=YLC:%1z%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^A]*)A(.*)$
+  RewriteRule ^ - [E=YLC:%1a%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^B]*)B(.*)$
+  RewriteRule ^ - [E=YLC:%1b%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^C]*)C(.*)$
+  RewriteRule ^ - [E=YLC:%1c%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^D]*)D(.*)$
+  RewriteRule ^ - [E=YLC:%1d%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^E]*)E(.*)$
+  RewriteRule ^ - [E=YLC:%1e%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^F]*)F(.*)$
+  RewriteRule ^ - [E=YLC:%1f%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^G]*)G(.*)$
+  RewriteRule ^ - [E=YLC:%1g%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^H]*)H(.*)$
+  RewriteRule ^ - [E=YLC:%1h%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^I]*)I(.*)$
+  RewriteRule ^ - [E=YLC:%1i%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^J]*)J(.*)$
+  RewriteRule ^ - [E=YLC:%1j%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^K]*)K(.*)$
+  RewriteRule ^ - [E=YLC:%1k%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^L]*)L(.*)$
+  RewriteRule ^ - [E=YLC:%1l%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^M]*)M(.*)$
+  RewriteRule ^ - [E=YLC:%1m%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^N]*)N(.*)$
+  RewriteRule ^ - [E=YLC:%1n%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^O]*)O(.*)$
+  RewriteRule ^ - [E=YLC:%1o%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^P]*)P(.*)$
+  RewriteRule ^ - [E=YLC:%1p%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Q]*)Q(.*)$
+  RewriteRule ^ - [E=YLC:%1q%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^R]*)R(.*)$
+  RewriteRule ^ - [E=YLC:%1r%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^S]*)S(.*)$
+  RewriteRule ^ - [E=YLC:%1s%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^T]*)T(.*)$
+  RewriteRule ^ - [E=YLC:%1t%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^U]*)U(.*)$
+  RewriteRule ^ - [E=YLC:%1u%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^V]*)V(.*)$
+  RewriteRule ^ - [E=YLC:%1v%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^W]*)W(.*)$
+  RewriteRule ^ - [E=YLC:%1w%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^X]*)X(.*)$
+  RewriteRule ^ - [E=YLC:%1x%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Y]*)Y(.*)$
+  RewriteRule ^ - [E=YLC:%1y%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Z]*)Z(.*)$
+  RewriteRule ^ - [E=YLC:%1z%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^A]*)A(.*)$
+  RewriteRule ^ - [E=YLC:%1a%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^B]*)B(.*)$
+  RewriteRule ^ - [E=YLC:%1b%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^C]*)C(.*)$
+  RewriteRule ^ - [E=YLC:%1c%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^D]*)D(.*)$
+  RewriteRule ^ - [E=YLC:%1d%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^E]*)E(.*)$
+  RewriteRule ^ - [E=YLC:%1e%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^F]*)F(.*)$
+  RewriteRule ^ - [E=YLC:%1f%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^G]*)G(.*)$
+  RewriteRule ^ - [E=YLC:%1g%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^H]*)H(.*)$
+  RewriteRule ^ - [E=YLC:%1h%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^I]*)I(.*)$
+  RewriteRule ^ - [E=YLC:%1i%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^J]*)J(.*)$
+  RewriteRule ^ - [E=YLC:%1j%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^K]*)K(.*)$
+  RewriteRule ^ - [E=YLC:%1k%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^L]*)L(.*)$
+  RewriteRule ^ - [E=YLC:%1l%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^M]*)M(.*)$
+  RewriteRule ^ - [E=YLC:%1m%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^N]*)N(.*)$
+  RewriteRule ^ - [E=YLC:%1n%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^O]*)O(.*)$
+  RewriteRule ^ - [E=YLC:%1o%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^P]*)P(.*)$
+  RewriteRule ^ - [E=YLC:%1p%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Q]*)Q(.*)$
+  RewriteRule ^ - [E=YLC:%1q%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^R]*)R(.*)$
+  RewriteRule ^ - [E=YLC:%1r%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^S]*)S(.*)$
+  RewriteRule ^ - [E=YLC:%1s%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^T]*)T(.*)$
+  RewriteRule ^ - [E=YLC:%1t%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^U]*)U(.*)$
+  RewriteRule ^ - [E=YLC:%1u%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^V]*)V(.*)$
+  RewriteRule ^ - [E=YLC:%1v%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^W]*)W(.*)$
+  RewriteRule ^ - [E=YLC:%1w%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^X]*)X(.*)$
+  RewriteRule ^ - [E=YLC:%1x%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Y]*)Y(.*)$
+  RewriteRule ^ - [E=YLC:%1y%2,E=YLD:1]
+  RewriteCond %{ENV:YLC} ^([^Z]*)Z(.*)$
+  RewriteRule ^ - [E=YLC:%1z%2,E=YLD:1]
+  # Fully lowercase: redirect once, adding the trailing slash.
+  RewriteCond %{ENV:YLC} ^/([^A-Z]*[^A-Z/])$
+  RewriteRule ^ https://yellodae.com/%1/ [R=301,L]
+  RewriteCond %{ENV:YLC} ^/([^A-Z]+)$
+  RewriteRule ^ https://yellodae.com/%1 [R=301,L]
+  # Very long all-capitals address: redirect the part done so far; the next
+  # request finishes it. Fires only when a letter really changed, so no loop.
+  RewriteCond %{ENV:YLD} =1
+  RewriteCond %{ENV:YLC} ^/(.+)$
+  RewriteRule ^ https://yellodae.com/%1 [R=301,L]
+</IfModule>
+
+# ============================================================================
 # 2) Permanent 301 legacy redirects
 #    Auto-generated from src/App.tsx <Navigate> and <LegacyCityRedirect>.
-#    No chains: every target resolves to a live page in a single hop.
+#    No chains: every target is the absolute canonical URL, so an old address
+#    reaches its live page in a single hop, including from the www host.
 #    Ordering: RedirectMatch runs before the SPA rewrite below so Apache
 #    issues a real 301 without loading index.html first.
 # ============================================================================
 
 # ---- Legacy 301 redirects (auto-generated from src/App.tsx <Navigate>) ----
-RedirectMatch 301 ^/blog/airport-transfers-international-transport/?$ /thailand/destination-guides/airport-transfers-international-transport/
-RedirectMatch 301 ^/thailand/bangkok/airport-transfers/safari-world-bkk/?$ /thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-suvarnabhumi-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/airport-transfers/safari-world-dmk/?$ /thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-don-mueang-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/chao-phraya-princess-with-transfer/?$ /thailand/bangkok-activities/chao-phraya-princess-dinner-cruise-with-transfer/
-RedirectMatch 301 ^/thailand/bangkok/airport-transfers/temple-tour-bkk/?$ /thailand/bangkok-airport-transfers/bangkok-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/airport-transfers/temple-tour-dmk/?$ /thailand/bangkok-airport-transfers/bangkok-hotel-two-temple-tour-to-don-mueang-airport-transfer/
-RedirectMatch 301 ^/thailand/krabi/four-islands-longtail-no-park-fee/?$ /thailand/krabi-activities/4-island-tour-longtail-boat-no-park-fee-with-transfer/
-RedirectMatch 301 ^/thailand/bangkok/chao-phraya-princess-valentine/?$ /thailand/bangkok-activities/chao-phraya-princess-valentine-dinner-cruise/
-RedirectMatch 301 ^/thailand/bangkok/chao-phraya-princess-private/?$ /thailand/bangkok-activities/chao-phraya-princess-dinner-cruise-with-private-transfer/
-RedirectMatch 301 ^/thailand/chiang-mai/budget-airport-transfers/?$ /thailand/chiang-mai-airport-transfers/
-RedirectMatch 301 ^/thailand/bangkok/chao-phraya-princess-dinner/?$ /thailand/bangkok-activities/chao-phraya-princess-dinner-cruise/
-RedirectMatch 301 ^/thailand/phuket/james-bond-island-sea-canoe/?$ /thailand/phuket-activities/james-bond-island-sea-canoe-tour-with-transfer/
-RedirectMatch 301 ^/thailand/phuket/phi-phi-maya-khai-speedboat/?$ /thailand/phuket-activities/phi-phi-maya-bay-khai-island-speedboat-tour-with-transfer/
-RedirectMatch 301 ^/thailand/bangkok/budget-airport-transfers/?$ /thailand/bangkok-airport-transfers/
-RedirectMatch 301 ^/thailand/pattaya/budget-airport-transfers/?$ /thailand/pattaya-transfers/
-RedirectMatch 301 ^/thailand/pattaya/safari-world-bkk-airport/?$ /thailand/pattaya-transfers/pattaya-hotel-safari-world-to-suvarnabhumi-airport-transfer/
-RedirectMatch 301 ^/thailand/pattaya/indra-square-dmk-airport/?$ /thailand/pattaya-transfers/pattaya-hotel-indra-square-shopping-to-don-mueang-airport-transfer/
-RedirectMatch 301 ^/thailand/krabi/phuket-kbv-airport-dropoff/?$ /thailand/krabi-airport-transfers/phuket-hotel-to-krabi-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/sea-life-madame-tussauds/?$ /thailand/bangkok-activities/sea-life-madame-tussauds-tickets/
-RedirectMatch 301 ^/thailand/bangkok/maeklong-floating-market/?$ /thailand/bangkok-activities/maeklong-floating-market-tour/
-RedirectMatch 301 ^/thailand/bangkok/safari-world-bkk-airport/?$ /thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-suvarnabhumi-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/safari-world-dmk-airport/?$ /thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-don-mueang-airport-transfer/
-RedirectMatch 301 ^/thailand/pattaya/temple-tour-bkk-airport/?$ /thailand/pattaya-transfers/pattaya-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/
-RedirectMatch 301 ^/thailand/pattaya/temple-tour-dmk-airport/?$ /thailand/pattaya-transfers/pattaya-hotel-two-temple-tour-to-don-mueang-airport-transfer/
-RedirectMatch 301 ^/thailand/krabi/kbv-airport-phuket-pickup/?$ /thailand/krabi-airport-transfers/krabi-airport-to-phuket-hotel-transfer/
-RedirectMatch 301 ^/thailand/krabi/krabi-hkt-airport-dropoff/?$ /thailand/krabi-airport-transfers/krabi-hotel-to-phuket-airport-transfer/
-RedirectMatch 301 ^/thailand/phuket/budget-airport-transfers/?$ /thailand/phuket-airport-transfers/
-RedirectMatch 301 ^/thailand/bangkok/ayutthaya-sunset-cruise/?$ /thailand/bangkok-activities/ayutthaya-sunset-river-cruise/
-RedirectMatch 301 ^/thailand/bangkok/temple-tour-dmk-airport/?$ /thailand/bangkok-airport-transfers/bangkok-hotel-two-temple-tour-to-don-mueang-airport-transfer/
-RedirectMatch 301 ^/thailand/phuket/hot-spring-emerald-pool/?$ /thailand/krabi-activities/full-day-emerald-pool-hot-springs-tiger-temple-tour-with-transfer/
-RedirectMatch 301 ^/thailand/pattaya/floating-market-guided/?$ /thailand/pattaya-activities/pattaya-floating-market-guided-tour/
-RedirectMatch 301 ^/thailand/pattaya/nightlife-walking-tour/?$ /thailand/pattaya-activities/pattaya-nightlife-walking-tour/
-RedirectMatch 301 ^/thailand/pattaya/bkk-tiger-topia-pickup/?$ /thailand/pattaya-transfers/suvarnabhumi-airport-tiger-topia-to-pattaya-hotel-transfer/
-RedirectMatch 301 ^/thailand/pattaya/dmk-tiger-topia-pickup/?$ /thailand/pattaya-transfers/don-mueang-airport-tiger-topia-to-pattaya-hotel-transfer/
-RedirectMatch 301 ^/thailand/krabi/budget-airport-transfers/?$ /thailand/krabi-airport-transfers/
-RedirectMatch 301 ^/thailand/krabi/hkt-airport-krabi-pickup/?$ /thailand/krabi-airport-transfers/phuket-airport-to-krabi-hotel-transfer/
-RedirectMatch 301 ^/thailand/phuket/james-bond-island-tour/?$ /thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/
-RedirectMatch 301 ^/thailand/phuket/selfie-with-tigers-atv/?$ /thailand/phuket-activities/tiger-kingdom-atv-experience-phuket-with-transfer/
-RedirectMatch 301 ^/thailand/krabi/seven-islands-speedboat/?$ /thailand/krabi-activities/7-islands-tour-speedboat-with-transfer/
-RedirectMatch 301 ^/thailand/krabi/krabi-hotel-kbv-airport/?$ /thailand/krabi-airport-transfers/krabi-hotel-to-krabi-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/ayutthaya-temple-tour/?$ /thailand/bangkok-activities/ayutthaya-day-tour-from-bangkok/
-RedirectMatch 301 ^/thailand/pattaya/floating-market-tour/?$ /thailand/pattaya-activities/pattaya-floating-market-tour/
-RedirectMatch 301 ^/thailand/krabi/hong-islands-speedboat/?$ /thailand/krabi-activities/hong-island-tour-speedboat-with-transfer/
-RedirectMatch 301 ^/thailand/krabi/seven-islands-longtail/?$ /thailand/krabi-activities/7-islands-tour-longtail-boat-with-transfer/
-RedirectMatch 301 ^/thailand/krabi/four-islands-speedboat/?$ /thailand/krabi-activities/4-island-tour-speedboat-with-transfer/
-RedirectMatch 301 ^/thailand/krabi/krabi-phuket-city-tour/?$ /thailand/krabi-airport-transfers/phuket-city-tour-to-phuket-hotel-transfer/
-RedirectMatch 301 ^/thailand/krabi/phuket-city-tour-krabi/?$ /thailand/phuket-airport-transfers/phuket-city-tour-to-krabi-hotel-transfer/
-RedirectMatch 301 ^/thailand/krabi/phuket-krabi-city-tour/?$ /thailand/phuket-airport-transfers/krabi-city-tour-to-krabi-hotel-transfer/
-RedirectMatch 301 ^/thailand/phuket/hkt-airport-city-tour/?$ /thailand/phuket-airport-transfers/phuket-airport-phuket-city-tour-to-phuket-hotel-transfer/
-RedirectMatch 301 ^/thailand/phuket/city-tour-hkt-airport/?$ /thailand/phuket-airport-transfers/phuket-city-tour-to-phuket-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/wat-arun-pho-traimit/?$ /thailand/bangkok-activities/wat-arun-wat-pho-golden-buddha-tour/
-RedirectMatch 301 ^/thailand/bangkok/golden-marble-buddha/?$ /thailand/bangkok-activities/golden-buddha-marble-temple-bangkok-city-tour/
-RedirectMatch 301 ^/thailand/bangkok/grand-palace-emerald/?$ /thailand/bangkok-activities/grand-palace-wat-phra-kaew-tour/
-RedirectMatch 301 ^/thailand/krabi/hong-islands-longtail/?$ /thailand/krabi-activities/hong-island-tour-longtail-boat-with-transfer/
-RedirectMatch 301 ^/thailand/krabi/four-islands-longtail/?$ /thailand/krabi-activities/4-island-tour-longtail-boat-with-transfer/
-RedirectMatch 301 ^/thailand/bangkok/bkk-airport-dropoff/?$ /thailand/bangkok-airport-transfers/bangkok-hotel-to-suvarnabhumi-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/dmk-airport-dropoff/?$ /thailand/bangkok-airport-transfers/bangkok-hotel-to-don-mueang-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/tiger-topia-pattaya/?$ /thailand/bangkok-airport-transfers/tiger-topia-sriracha-zoo-to-pattaya-hotel-transfer/
-RedirectMatch 301 ^/thailand/pattaya/bkk-airport-dropoff/?$ /thailand/pattaya-transfers/pattaya-hotel-to-suvarnabhumi-airport-transfer/
-RedirectMatch 301 ^/thailand/pattaya/dmk-airport-dropoff/?$ /thailand/pattaya-transfers/pattaya-hotel-to-don-mueang-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/viva-alangka-cruise/?$ /thailand/bangkok-activities/viva-alangka-dinner-cruise/
-RedirectMatch 301 ^/thailand/bangkok/temple-tour-airport/?$ /thailand/bangkok-airport-transfers/bangkok-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/
-RedirectMatch 301 ^/thailand/phuket/phi-phi-island-tour/?$ /thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/
-RedirectMatch 301 ^/thailand/bangkok/bkk-airport-pickup/?$ /thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/
-RedirectMatch 301 ^/thailand/bangkok/dmk-airport-pickup/?$ /thailand/bangkok-airport-transfers/don-mueang-airport-to-bangkok-hotel-transfer/
-RedirectMatch 301 ^/thailand/bangkok/city-hourly-rental/?$ /thailand/bangkok-activities/bangkok-hotel-to-hotel-transfer-4-hours/
-RedirectMatch 301 ^/thailand/pattaya/bkk-airport-pickup/?$ /thailand/pattaya-transfers/suvarnabhumi-airport-to-pattaya-hotel-transfer/
-RedirectMatch 301 ^/thailand/pattaya/dmk-airport-pickup/?$ /thailand/pattaya-transfers/don-mueang-airport-to-pattaya-hotel-transfer/
-RedirectMatch 301 ^/thailand/pattaya/city-hourly-rental/?$ /thailand/pattaya/pattaya-private-car-4-hours/
-RedirectMatch 301 ^/thailand/phuket/hkt-airport-dropoff/?$ /thailand/phuket-airport-transfers/phuket-hotel-to-phuket-airport-transfer/
-RedirectMatch 301 ^/singapore/universal-studios-weekday/?$ /singapore-activities/universal-studios-singapore-tickets-and-transfers/
-RedirectMatch 301 ^/singapore/universal-studios-singapore-weekday-tickets/?$ /singapore-activities/universal-studios-singapore-tickets-and-transfers/
-RedirectMatch 301 ^/singapore/universal-studios-singapore-tickets-and-transfers$ /singapore-activities/universal-studios-singapore-tickets-and-transfers/
-RedirectMatch 301 ^/singapore/universal-studios-weekend/?$ /singapore-activities/universal-studios-singapore-weekend-tickets/
-RedirectMatch 301 ^/thailand/bangkok/three-temples-tour/?$ /thailand/bangkok-activities/three-temples-bangkok-city-tour-with-transfer/
-RedirectMatch 301 ^/thailand/bangkok/wat-arun-chinatown/?$ /thailand/bangkok-activities/wat-arun-chinatown-tour/
-RedirectMatch 301 ^/thailand/bangkok/tuk-tuk-night-tour/?$ /thailand/bangkok-activities/tuk-tuk-night-tour-bangkok/
-RedirectMatch 301 ^/thailand/phuket/selfie-with-tigers/?$ /thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/
-RedirectMatch 301 ^/thailand/pattaya/nong-nooch-garden/?$ /thailand/pattaya-activities/nong-nooch-tropical-garden-tickets/
-RedirectMatch 301 ^/thailand/bangkok/city-tour-pattaya/?$ /thailand/bangkok-airport-transfers/bangkok-city-tour-to-pattaya-hotel-transfer/
-RedirectMatch 301 ^/thailand/phuket/hkt-airport-pickup/?$ /thailand/phuket-airport-transfers/phuket-airport-to-phuket-hotel-transfer/
-RedirectMatch 301 ^/thailand/phuket/city-hourly-rental/?$ /thailand/phuket-activities/phuket-hotel-to-hotel-transfer-4-hours/
-RedirectMatch 301 ^/thailand/bangkok/city-gems-gallery/?$ /thailand/bangkok-activities/gems-gallery-bangkok-tickets/
-RedirectMatch 301 ^/thailand/phuket/city-night-market/?$ /thailand/phuket-activities/phuket-night-market-tour-with-transfer/
-RedirectMatch 301 ^/thailand/phuket/phi-phi-royal-jet/?$ /thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/
-RedirectMatch 301 ^/thailand/budget-airport-transfers/?$ /thailand/airport-transfers/
-RedirectMatch 301 ^/four-islands-longtail-no-park-fee/?$ /thailand/krabi-activities/4-island-tour-longtail-boat-no-park-fee-with-transfer/
-RedirectMatch 301 ^/thailand/phuket/phi-phi-big-boat/?$ /thailand/phuket-activities/phi-phi-island-big-boat-tour-with-transfer/
-RedirectMatch 301 ^/thailand/pattaya/big-buddha-gems/?$ /thailand/pattaya-activities/big-buddha-gems-gallery-tour/
-RedirectMatch 301 ^/thailand/krabi/kbv-aonang-pickup/?$ /thailand/krabi-airport-transfers/krabi-airport-to-ao-nang-hotel-transfer/
-RedirectMatch 301 ^/thailand/bangkok/massage-coupons/?$ /thailand/bangkok-activities/thai-massage-spa-deals-bangkok/
-RedirectMatch 301 ^/chao-phraya-princess-no-transfer/?$ /thailand/bangkok-activities/chao-phraya-princess-dinner-cruise/
-RedirectMatch 301 ^/thailand/pattaya/imagine79-show/?$ /thailand/pattaya-activities/79-show-pattaya-with-transfer/
-RedirectMatch 301 ^/thailand/phuket/phuket-to-krabi/?$ /thailand/phuket-airport-transfers/phuket-hotel-to-krabi-hotel-transfer/
-RedirectMatch 301 ^/thailand/phuket/city-tour-krabi/?$ /thailand/phuket-airport-transfers/phuket-city-tour-to-krabi-hotel-transfer/
-RedirectMatch 301 ^/thailand/phuket/krabi-city-tour/?$ /thailand/phuket-airport-transfers/krabi-city-tour-to-krabi-hotel-transfer/
-RedirectMatch 301 ^/thailand/bangkok/city-boat-tour/?$ /thailand/bangkok-activities/chao-phraya-river-boat-bangkok-city-tour/
-RedirectMatch 301 ^/thailand/phuket/carnival-magic/?$ /thailand/phuket-activities/carnival-magic-show-tickets-with-transfer/
-RedirectMatch 301 ^/thailand/krabi/krabi-to-phuket/?$ /thailand/krabi-airport-transfers/krabi-hotel-to-phuket-hotel-transfer/
-RedirectMatch 301 ^/thailand/krabi/phuket-to-krabi/?$ /thailand/phuket-airport-transfers/phuket-hotel-to-krabi-hotel-transfer/
-RedirectMatch 301 ^/singapore/rainforest-wild-asia/?$ /singapore-activities/rainforest-wild-asia-tickets/
-RedirectMatch 301 ^/singapore/airport-night-pickup/?$ /singapore-budget-airport-transfers/singapore-airport-night-pickup/
-RedirectMatch 301 ^/chao-phraya-princess-valentine/?$ /thailand/bangkok-activities/chao-phraya-princess-valentine-dinner-cruise/
-RedirectMatch 301 ^/pattaya-floating-market-guided/?$ /thailand/pattaya-activities/pattaya-floating-market-guided-tour/
-RedirectMatch 301 ^/thailand/phuket/simon-cabaret/?$ /thailand/phuket-activities/simon-cabaret-show-with-transfer/
-RedirectMatch 301 ^/thailand/pattaya/coral-island/?$ /thailand/pattaya-activities/coral-island-tour-with-transfer-and-indian-lunch/
-RedirectMatch 301 ^/thailand/pattaya/dolphinarium/?$ /thailand/pattaya-activities/pattaya-dolphinarium-show-tickets/
-RedirectMatch 301 ^/thailand/pattaya/alcazar-show/?$ /thailand/pattaya-activities/alcazar-cabaret-show-with-transfer/
-RedirectMatch 301 ^/thailand/pattaya/big-eye-show/?$ /thailand/pattaya-activities/99-show-pattaya-big-eye-with-transfer/
-RedirectMatch 301 ^/singapore/sentosa-4d-2-rides/?$ /singapore-activities/sentosa-4d-adventureland-tickets/
-RedirectMatch 301 ^/singapore/sentosa-wings-time/?$ /singapore-activities/wings-of-time-show-sentosa-tickets/
-RedirectMatch 301 ^/singapore/gardens-by-the-bay/?$ /singapore-activities/gardens-by-the-bay-tickets-and-transfers/
-RedirectMatch 301 ^/thailand/bangkok/dream-world/?$ /thailand/bangkok-activities/dream-world-bangkok-tickets/
-RedirectMatch 301 ^/bangkok-wat-arun-pho-traimit/?$ /thailand/bangkok-activities/wat-arun-wat-pho-golden-buddha-tour/
-RedirectMatch 301 ^/bangkok-golden-marble-buddha/?$ /thailand/bangkok-activities/golden-buddha-marble-temple-bangkok-city-tour/
-RedirectMatch 301 ^/bangkok-grand-palace-emerald/?$ /thailand/bangkok-activities/grand-palace-wat-phra-kaew-tour/
-RedirectMatch 301 ^/chao-phraya-princess-private/?$ /thailand/bangkok-activities/chao-phraya-princess-dinner-cruise-with-private-transfer/
-RedirectMatch 301 ^/pattaya-floating-market-tour/?$ /thailand/pattaya-activities/pattaya-floating-market-tour/
-RedirectMatch 301 ^/thailand/phuket/dolphin-bay/?$ /thailand/phuket-activities/dolphin-show-phuket-with-transfer/
-RedirectMatch 301 ^/thailand/bangkok/to-pattaya/?$ /thailand/bangkok-airport-transfers/bangkok-hotel-to-pattaya-hotel-transfer/
-RedirectMatch 301 ^/singapore/sentosa-cable-car/?$ /singapore-activities/sentosa-cable-car-tickets-and-transfers/
-RedirectMatch 301 ^/singapore/sentosa-sky-helix/?$ /singapore-activities/skyhelix-sentosa-tickets/
-RedirectMatch 301 ^/james-bond-island-sea-canoe/?$ /thailand/phuket-activities/james-bond-island-sea-canoe-tour-with-transfer/
-RedirectMatch 301 ^/phuket-muslim-friendly-tour/?$ /thailand/phuket-activities/muslim-friendly-tour/
-RedirectMatch 301 ^/phi-phi-maya-khai-speedboat/?$ /thailand/phuket-activities/phi-phi-maya-bay-khai-island-speedboat-tour-with-transfer/
-RedirectMatch 301 ^/thailand/pattaya/muay-thai/?$ /thailand/pattaya-activities/muay-thai-boxing-show-pattaya/
-RedirectMatch 301 ^/thailand/pattaya/pub-crawl/?$ /thailand/pattaya-activities/pattaya-pub-crawl-night-tour/
-RedirectMatch 301 ^/singapore/big-bus-discover/?$ /singapore-activities/big-bus-hop-on-hop-off-singapore-city-tour/
-RedirectMatch 301 ^/bangkok-wat-arun-chinatown/?$ /thailand/bangkok-activities/wat-arun-chinatown-tour/
-RedirectMatch 301 ^/thailand/bangkok/transfers/?$ /thailand/bangkok-airport-transfers/
-RedirectMatch 301 ^/thailand/pattaya/transfers/?$ /thailand/pattaya-transfers/
-RedirectMatch 301 ^/singapore/airport-dropoff/?$ /singapore-budget-airport-transfers/singapore-airport-dropoff/
-RedirectMatch 301 ^/bangkok-city-gems-gallery/?$ /thailand/bangkok-activities/gems-gallery-bangkok-tickets/
-RedirectMatch 301 ^/chao-phraya-princess-join/?$ /thailand/bangkok-activities/chao-phraya-princess-dinner-cruise-with-transfer/
-RedirectMatch 301 ^/pattaya-nightlife-walking/?$ /thailand/pattaya-activities/pattaya-nightlife-walking-tour/
-RedirectMatch 301 ^/universal-studios-weekday/?$ /singapore-activities/universal-studios-singapore-tickets-and-transfers/
-RedirectMatch 301 ^/universal-studios-weekend/?$ /singapore-activities/universal-studios-singapore-weekend-tickets/
-RedirectMatch 301 ^/thailand/phuket/transfers/?$ /thailand/phuket-airport-transfers/
-RedirectMatch 301 ^/thailand/pattaya/show-69/?$ /thailand/pattaya-activities/69-show-pattaya-with-transfer/
-RedirectMatch 301 ^/thailand/pattaya/show-89/?$ /thailand/pattaya-activities/89-show-pattaya-with-transfer/
-RedirectMatch 301 ^/singapore/adventure-cove/?$ /singapore-activities/adventure-cove-waterpark-tickets/
-RedirectMatch 301 ^/singapore/airport-pickup/?$ /singapore-budget-airport-transfers/singapore-airport-pickup/
-RedirectMatch 301 ^/thailand/bangkok/skywalk/?$ /thailand/bangkok-activities/mahanakhon-skywalk-tickets/
-RedirectMatch 301 ^/sea-life-madame-tussauds/?$ /thailand/bangkok-activities/sea-life-madame-tussauds-tickets/
-RedirectMatch 301 ^/maeklong-floating-market/?$ /thailand/bangkok-activities/maeklong-floating-market-tour/
-RedirectMatch 301 ^/phuket-city-night-market/?$ /thailand/phuket-activities/phuket-night-market-tour-with-transfer/
-RedirectMatch 301 ^/dhow-cruise-marina-lower/?$ /dubai-activities/dhow-cruise-marina-lower-deck/
-RedirectMatch 301 ^/dhow-cruise-marina-upper/?$ /dubai-activities/dhow-cruise-marina-upper-deck/
-RedirectMatch 301 ^/thailand/krabi/transfers/?$ /thailand/krabi-airport-transfers/
-RedirectMatch 301 ^/singapore/big-bus-night/?$ /singapore-activities/big-bus-night-city-tour-singapore/
-RedirectMatch 301 ^/ayutthaya-sunset-cruise/?$ /thailand/bangkok-activities/ayutthaya-sunset-river-cruise/
-RedirectMatch 301 ^/hot-spring-emerald-pool/?$ /thailand/krabi-activities/full-day-emerald-pool-hot-springs-tiger-temple-tour-with-transfer/
-RedirectMatch 301 ^/pattaya-big-buddha-gems/?$ /thailand/pattaya-activities/big-buddha-gems-gallery-tour/
-RedirectMatch 301 ^/seven-islands-speedboat/?$ /thailand/krabi-activities/7-islands-tour-speedboat-with-transfer/
-RedirectMatch 301 ^/james-bond-island-krabi/?$ /thailand/krabi-activities/james-bond-island/
-RedirectMatch 301 ^/dhow-cruise-creek-lower/?$ /dubai-activities/dhow-cruise-creek-lower-deck/
-RedirectMatch 301 ^/dhow-cruise-creek-upper/?$ /dubai-activities/dhow-cruise-creek-upper-deck/
-RedirectMatch 301 ^/abu-dhabi-ferrari-world/?$ /dubai-activities/abu-dhabi-ferrari-world/
-RedirectMatch 301 ^/singapore/night-safari/?$ /singapore-activities/night-safari-singapore-tickets-and-transfers/
-RedirectMatch 301 ^/singapore/river-cruise/?$ /singapore-activities/singapore-river-cruise-tickets-and-transfers/
-RedirectMatch 301 ^/singapore/river-safari/?$ /singapore-activities/river-wonders-singapore-tickets/
-RedirectMatch 301 ^/bangkok-city-boat-tour/?$ /thailand/bangkok-activities/chao-phraya-river-boat-bangkok-city-tour/
-RedirectMatch 301 ^/imagine79-show-pattaya/?$ /thailand/pattaya-activities/79-show-pattaya-with-transfer/
-RedirectMatch 301 ^/hong-islands-speedboat/?$ /thailand/krabi-activities/hong-island-tour-speedboat-with-transfer/
-RedirectMatch 301 ^/seven-islands-longtail/?$ /thailand/krabi-activities/7-islands-tour-longtail-boat-with-transfer/
-RedirectMatch 301 ^/four-islands-speedboat/?$ /thailand/krabi-activities/4-island-tour-speedboat-with-transfer/
-RedirectMatch 301 ^/dubai-aquarium-penguin/?$ /dubai-activities/aquarium-penguin/
-RedirectMatch 301 ^/burj-khalifa-non-prime/?$ /dubai-activities/burj-khalifa-non-prime/
-RedirectMatch 301 ^/singapore-river-cruise/?$ /singapore-activities/singapore-river-cruise-tickets-and-transfers/
-RedirectMatch 301 ^/singapore-smart-guides/?$ /singapore/destination-guides/
-RedirectMatch 301 ^/bangkok-three-temples/?$ /thailand/bangkok-activities/three-temples-bangkok-city-tour-with-transfer/
-RedirectMatch 301 ^/ayutthaya-temple-tour/?$ /thailand/bangkok-activities/ayutthaya-day-tour-from-bangkok/
-RedirectMatch 301 ^/bangkok-tuk-tuk-night/?$ /thailand/bangkok-activities/tuk-tuk-night-tour-bangkok/
-RedirectMatch 301 ^/phuket-carnival-magic/?$ /thailand/phuket-activities/carnival-magic-show-tickets-with-transfer/
-RedirectMatch 301 ^/hong-islands-longtail/?$ /thailand/krabi-activities/hong-island-tour-longtail-boat-with-transfer/
-RedirectMatch 301 ^/four-islands-longtail/?$ /thailand/krabi-activities/4-island-tour-longtail-boat-with-transfer/
-RedirectMatch 301 ^/thailand-smart-guides/?$ /thailand/destination-guides/
-RedirectMatch 301 ^/desert-safari-sharing/?$ /dubai-activities/desert-safari-sharing/
-RedirectMatch 301 ^/night-safari-transfer/?$ /singapore/night-safari-transfer/
-RedirectMatch 301 ^/phuket-simon-cabaret/?$ /thailand/phuket-activities/simon-cabaret-show-with-transfer/
-RedirectMatch 301 ^/coral-island-pattaya/?$ /thailand/pattaya-activities/coral-island-tour-with-transfer-and-indian-lunch/
-RedirectMatch 301 ^/pattaya-dolphinarium/?$ /thailand/pattaya-activities/pattaya-dolphinarium-show-tickets/
-RedirectMatch 301 ^/alcazar-show-pattaya/?$ /thailand/pattaya-activities/alcazar-cabaret-show-with-transfer/
-RedirectMatch 301 ^/big-eye-show-pattaya/?$ /thailand/pattaya-activities/99-show-pattaya-big-eye-with-transfer/
-RedirectMatch 301 ^/desert-safari-shisha/?$ /dubai-activities/desert-safari-shisha/
-RedirectMatch 301 ^/dubai-city-tour-mall/?$ /dubai-activities/dubai-city-tour-with-dubai-mall/
-RedirectMatch 301 ^/global-village-dubai/?$ /dubai-activities/global-village/
-RedirectMatch 301 ^/miracle-garden-dubai/?$ /dubai-activities/miracle-garden/
-RedirectMatch 301 ^/night-safari-tickets/?$ /singapore-activities/night-safari-singapore-tickets-and-transfers/
-RedirectMatch 301 ^/rainforest-wild-asia/?$ /singapore-activities/rainforest-wild-asia-tickets/
-RedirectMatch 301 ^/singapore/city-tour/?$ /singapore-activities/singapore-city-tour/
-RedirectMatch 301 ^/viva-alangka-cruise/?$ /thailand/bangkok-activities/viva-alangka-dinner-cruise/
-RedirectMatch 301 ^/dream-world-bangkok/?$ /thailand/bangkok-activities/dream-world-bangkok-tickets/
-RedirectMatch 301 ^/abu-dhabi-city-tour/?$ /dubai-activities/abu-dhabi-city-tour/
-RedirectMatch 301 ^/dubai-fountain-show/?$ /dubai-activities/fountain-show/
-RedirectMatch 301 ^/singapore-city-tour/?$ /singapore-activities/singapore-city-tour/
-RedirectMatch 301 ^/night-safari-dinner/?$ /singapore-activities/night-safari-dinner/
-RedirectMatch 301 ^/singapore/transfers/?$ /singapore-budget-airport-transfers/
-RedirectMatch 301 ^/dolphin-bay-phuket/?$ /thailand/phuket-activities/dolphin-show-phuket-with-transfer/
-RedirectMatch 301 ^/burj-khalifa-prime/?$ /dubai-activities/burj-khalifa-prime/
-RedirectMatch 301 ^/dubai-dolphin-show/?$ /dubai-activities/dolphin-show/
-RedirectMatch 301 ^/dubai-smart-guides/?$ /dubai/destination-guides/
-RedirectMatch 301 ^/sentosa-4d-2-rides/?$ /singapore-activities/sentosa-4d-adventureland-tickets/
-RedirectMatch 301 ^/sentosa-4d-3-rides/?$ /singapore-activities/sentosa-4d-3-rides/
-RedirectMatch 301 ^/sentosa-wings-time/?$ /singapore-activities/wings-of-time-show-sentosa-tickets/
-RedirectMatch 301 ^/gardens-by-the-bay/?$ /singapore-activities/gardens-by-the-bay-tickets-and-transfers/
-RedirectMatch 301 ^/thailand/transfers/?$ /thailand/airport-transfers/
-RedirectMatch 301 ^/james-bond-island/?$ /thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/
-RedirectMatch 301 ^/selfie-tigers-atv/?$ /thailand/phuket-activities/tiger-kingdom-atv-experience-phuket-with-transfer/
-RedirectMatch 301 ^/phi-phi-royal-jet/?$ /thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/
-RedirectMatch 301 ^/nong-nooch-garden/?$ /thailand/pattaya-activities/nong-nooch-tropical-garden-tickets/
-RedirectMatch 301 ^/muay-thai-pattaya/?$ /thailand/pattaya-activities/muay-thai-boxing-show-pattaya/
-RedirectMatch 301 ^/pattaya-pub-crawl/?$ /thailand/pattaya-activities/pattaya-pub-crawl-night-tour/
-RedirectMatch 301 ^/esim-thailand-ais/?$ /thailand/esim-ais/
-RedirectMatch 301 ^/sentosa-cable-car/?$ /singapore-activities/sentosa-cable-car-tickets-and-transfers/
-RedirectMatch 301 ^/sentosa-sky-helix/?$ /singapore-activities/skyhelix-sentosa-tickets/
-RedirectMatch 301 ^/phi-phi-big-boat/?$ /thailand/phuket-activities/phi-phi-island-big-boat-tour-with-transfer/
-RedirectMatch 301 ^/big-bus-discover/?$ /singapore-activities/big-bus-hop-on-hop-off-singapore-city-tour/
-RedirectMatch 301 ^/singapore/flyer/?$ /singapore-activities/singapore-flyer-tickets-and-transfers/
-RedirectMatch 301 ^/bangkok-skywalk/?$ /thailand/bangkok-activities/mahanakhon-skywalk-tickets/
-RedirectMatch 301 ^/massage-coupons/?$ /thailand/bangkok-activities/thai-massage-spa-deals-bangkok/
-RedirectMatch 301 ^/elephant-safari/?$ /thailand/phuket-activities/elephant-safari/
-RedirectMatch 301 ^/show-69-pattaya/?$ /thailand/pattaya-activities/69-show-pattaya-with-transfer/
-RedirectMatch 301 ^/show-89-pattaya/?$ /thailand/pattaya-activities/89-show-pattaya-with-transfer/
-RedirectMatch 301 ^/dubai-city-tour/?$ /dubai-activities/city-tour/
-RedirectMatch 301 ^/singapore-flyer/?$ /singapore-activities/singapore-flyer-tickets-and-transfers/
-RedirectMatch 301 ^/dubai/transfers/?$ /dubai-budget-airport-transfers/
-RedirectMatch 301 ^/baiyoke-buffet/?$ /thailand/bangkok-activities/baiyoke-buffet/
-RedirectMatch 301 ^/phi-phi-island/?$ /thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/
-RedirectMatch 301 ^/adventure-cove/?$ /singapore-activities/adventure-cove-waterpark-tickets/
-RedirectMatch 301 ^/sentosa-island/?$ /singapore-activities/sentosa-island/
-RedirectMatch 301 ^/singapore/zoo/?$ /singapore-activities/singapore-zoo-tickets/
-RedirectMatch 301 ^/selfie-tigers/?$ /thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/
-RedirectMatch 301 ^/desert-safari/?$ /dubai-activities/desert-safari/
-RedirectMatch 301 ^/atlantis-palm/?$ /dubai-activities/atlantis-aquaventure/
-RedirectMatch 301 ^/singapore-zoo/?$ /singapore-activities/singapore-zoo-tickets/
-RedirectMatch 301 ^/big-bus-night/?$ /singapore-activities/big-bus-night-city-tour-singapore/
-RedirectMatch 301 ^/safari-world/?$ /thailand/bangkok-activities/safari-world/
-RedirectMatch 301 ^/dolphin-show/?$ /thailand/bangkok-activities/dolphin-show/
-RedirectMatch 301 ^/river-safari/?$ /singapore-activities/river-wonders-singapore-tickets/
-RedirectMatch 301 ^/dhow-cruise/?$ /dubai-activities/dhow-cruise/
-RedirectMatch 301 ^/hot-spring/?$ /thailand/krabi-activities/full-day-emerald-pool-hot-springs-tiger-temple-tour-with-transfer/
-RedirectMatch 301 ^/contact//?$ /contact-us/
-RedirectMatch 301 ^/contact/?$ /contact-us/
+RedirectMatch 301 ^/blog/airport-transfers-international-transport/?$ https://yellodae.com/thailand/destination-guides/airport-transfers-international-transport/
+RedirectMatch 301 ^/thailand/bangkok/airport-transfers/safari-world-bkk/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/airport-transfers/safari-world-dmk/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/chao-phraya-princess-with-transfer/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-dinner-cruise-with-transfer/
+RedirectMatch 301 ^/thailand/bangkok/airport-transfers/temple-tour-bkk/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/airport-transfers/temple-tour-dmk/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-two-temple-tour-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/thailand/krabi/four-islands-longtail-no-park-fee/?$ https://yellodae.com/thailand/krabi-activities/4-island-tour-longtail-boat-no-park-fee-with-transfer/
+RedirectMatch 301 ^/thailand/bangkok/chao-phraya-princess-valentine/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-valentine-dinner-cruise/
+RedirectMatch 301 ^/thailand/bangkok/chao-phraya-princess-private/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-dinner-cruise-with-private-transfer/
+RedirectMatch 301 ^/thailand/chiang-mai/budget-airport-transfers/?$ https://yellodae.com/thailand/chiang-mai-airport-transfers/
+RedirectMatch 301 ^/thailand/bangkok/chao-phraya-princess-dinner/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-dinner-cruise/
+RedirectMatch 301 ^/thailand/phuket/james-bond-island-sea-canoe/?$ https://yellodae.com/thailand/phuket-activities/james-bond-island-sea-canoe-tour-with-transfer/
+RedirectMatch 301 ^/thailand/phuket/phi-phi-maya-khai-speedboat/?$ https://yellodae.com/thailand/phuket-activities/phi-phi-maya-bay-khai-island-speedboat-tour-with-transfer/
+RedirectMatch 301 ^/thailand/bangkok/budget-airport-transfers/?$ https://yellodae.com/thailand/bangkok-airport-transfers/
+RedirectMatch 301 ^/thailand/pattaya/budget-airport-transfers/?$ https://yellodae.com/thailand/pattaya-transfers/
+RedirectMatch 301 ^/thailand/pattaya/safari-world-bkk-airport/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-safari-world-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/thailand/pattaya/indra-square-dmk-airport/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-indra-square-shopping-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/thailand/krabi/phuket-kbv-airport-dropoff/?$ https://yellodae.com/thailand/krabi-airport-transfers/phuket-hotel-to-krabi-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/sea-life-madame-tussauds/?$ https://yellodae.com/thailand/bangkok-activities/sea-life-madame-tussauds-tickets/
+RedirectMatch 301 ^/thailand/bangkok/maeklong-floating-market/?$ https://yellodae.com/thailand/bangkok-activities/maeklong-floating-market-tour/
+RedirectMatch 301 ^/thailand/bangkok/safari-world-bkk-airport/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/safari-world-dmk-airport/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/thailand/pattaya/temple-tour-bkk-airport/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/thailand/pattaya/temple-tour-dmk-airport/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-two-temple-tour-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/thailand/krabi/kbv-airport-phuket-pickup/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-airport-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/thailand/krabi/krabi-hkt-airport-dropoff/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-hotel-to-phuket-airport-transfer/
+RedirectMatch 301 ^/thailand/phuket/budget-airport-transfers/?$ https://yellodae.com/thailand/phuket-airport-transfers/
+RedirectMatch 301 ^/thailand/bangkok/ayutthaya-sunset-cruise/?$ https://yellodae.com/thailand/bangkok-activities/ayutthaya-sunset-river-cruise/
+RedirectMatch 301 ^/thailand/bangkok/temple-tour-dmk-airport/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-two-temple-tour-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/thailand/phuket/hot-spring-emerald-pool/?$ https://yellodae.com/thailand/krabi-activities/full-day-emerald-pool-hot-springs-tiger-temple-tour-with-transfer/
+RedirectMatch 301 ^/thailand/pattaya/floating-market-guided/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-floating-market-guided-tour/
+RedirectMatch 301 ^/thailand/pattaya/nightlife-walking-tour/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-nightlife-walking-tour/
+RedirectMatch 301 ^/thailand/pattaya/bkk-tiger-topia-pickup/?$ https://yellodae.com/thailand/pattaya-transfers/suvarnabhumi-airport-tiger-topia-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/thailand/pattaya/dmk-tiger-topia-pickup/?$ https://yellodae.com/thailand/pattaya-transfers/don-mueang-airport-tiger-topia-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/thailand/krabi/budget-airport-transfers/?$ https://yellodae.com/thailand/krabi-airport-transfers/
+RedirectMatch 301 ^/thailand/krabi/hkt-airport-krabi-pickup/?$ https://yellodae.com/thailand/krabi-airport-transfers/phuket-airport-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/thailand/phuket/james-bond-island-tour/?$ https://yellodae.com/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/
+RedirectMatch 301 ^/thailand/phuket/selfie-with-tigers-atv/?$ https://yellodae.com/thailand/phuket-activities/tiger-kingdom-atv-experience-phuket-with-transfer/
+RedirectMatch 301 ^/thailand/krabi/seven-islands-speedboat/?$ https://yellodae.com/thailand/krabi-activities/7-islands-tour-speedboat-with-transfer/
+RedirectMatch 301 ^/thailand/krabi/krabi-hotel-kbv-airport/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-hotel-to-krabi-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/ayutthaya-temple-tour/?$ https://yellodae.com/thailand/bangkok-activities/ayutthaya-day-tour-from-bangkok/
+RedirectMatch 301 ^/thailand/pattaya/floating-market-tour/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-floating-market-tour/
+RedirectMatch 301 ^/thailand/krabi/hong-islands-speedboat/?$ https://yellodae.com/thailand/krabi-activities/hong-island-tour-speedboat-with-transfer/
+RedirectMatch 301 ^/thailand/krabi/seven-islands-longtail/?$ https://yellodae.com/thailand/krabi-activities/7-islands-tour-longtail-boat-with-transfer/
+RedirectMatch 301 ^/thailand/krabi/four-islands-speedboat/?$ https://yellodae.com/thailand/krabi-activities/4-island-tour-speedboat-with-transfer/
+RedirectMatch 301 ^/thailand/krabi/krabi-phuket-city-tour/?$ https://yellodae.com/thailand/krabi-airport-transfers/phuket-city-tour-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/thailand/krabi/phuket-city-tour-krabi/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-city-tour-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/thailand/krabi/phuket-krabi-city-tour/?$ https://yellodae.com/thailand/phuket-airport-transfers/krabi-city-tour-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/thailand/phuket/hkt-airport-city-tour/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-airport-phuket-city-tour-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/thailand/phuket/city-tour-hkt-airport/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-city-tour-to-phuket-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/wat-arun-pho-traimit/?$ https://yellodae.com/thailand/bangkok-activities/wat-arun-wat-pho-golden-buddha-tour/
+RedirectMatch 301 ^/thailand/bangkok/golden-marble-buddha/?$ https://yellodae.com/thailand/bangkok-activities/golden-buddha-marble-temple-bangkok-city-tour/
+RedirectMatch 301 ^/thailand/bangkok/grand-palace-emerald/?$ https://yellodae.com/thailand/bangkok-activities/grand-palace-wat-phra-kaew-tour/
+RedirectMatch 301 ^/thailand/krabi/hong-islands-longtail/?$ https://yellodae.com/thailand/krabi-activities/hong-island-tour-longtail-boat-with-transfer/
+RedirectMatch 301 ^/thailand/krabi/four-islands-longtail/?$ https://yellodae.com/thailand/krabi-activities/4-island-tour-longtail-boat-with-transfer/
+RedirectMatch 301 ^/thailand/bangkok/bkk-airport-dropoff/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/dmk-airport-dropoff/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/tiger-topia-pattaya/?$ https://yellodae.com/thailand/bangkok-airport-transfers/tiger-topia-sriracha-zoo-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/thailand/pattaya/bkk-airport-dropoff/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/thailand/pattaya/dmk-airport-dropoff/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/viva-alangka-cruise/?$ https://yellodae.com/thailand/bangkok-activities/viva-alangka-dinner-cruise/
+RedirectMatch 301 ^/thailand/bangkok/temple-tour-airport/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/thailand/phuket/phi-phi-island-tour/?$ https://yellodae.com/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/
+RedirectMatch 301 ^/thailand/bangkok/bkk-airport-pickup/?$ https://yellodae.com/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/
+RedirectMatch 301 ^/thailand/bangkok/dmk-airport-pickup/?$ https://yellodae.com/thailand/bangkok-airport-transfers/don-mueang-airport-to-bangkok-hotel-transfer/
+RedirectMatch 301 ^/thailand/bangkok/city-hourly-rental/?$ https://yellodae.com/thailand/bangkok-activities/bangkok-hotel-to-hotel-transfer-4-hours/
+RedirectMatch 301 ^/thailand/pattaya/bkk-airport-pickup/?$ https://yellodae.com/thailand/pattaya-transfers/suvarnabhumi-airport-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/thailand/pattaya/dmk-airport-pickup/?$ https://yellodae.com/thailand/pattaya-transfers/don-mueang-airport-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/thailand/pattaya/city-hourly-rental/?$ https://yellodae.com/thailand/pattaya/pattaya-private-car-4-hours/
+RedirectMatch 301 ^/thailand/phuket/hkt-airport-dropoff/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-hotel-to-phuket-airport-transfer/
+RedirectMatch 301 ^/singapore/universal-studios-weekday/?$ https://yellodae.com/singapore-activities/universal-studios-singapore-tickets-and-transfers/
+RedirectMatch 301 ^/singapore/universal-studios-singapore-weekday-tickets/?$ https://yellodae.com/singapore-activities/universal-studios-singapore-tickets-and-transfers/
+RedirectMatch 301 ^/singapore/universal-studios-singapore-tickets-and-transfers$ https://yellodae.com/singapore-activities/universal-studios-singapore-tickets-and-transfers/
+RedirectMatch 301 ^/singapore/universal-studios-weekend/?$ https://yellodae.com/singapore-activities/universal-studios-singapore-weekend-tickets/
+RedirectMatch 301 ^/thailand/bangkok/three-temples-tour/?$ https://yellodae.com/thailand/bangkok-activities/three-temples-bangkok-city-tour-with-transfer/
+RedirectMatch 301 ^/thailand/bangkok/wat-arun-chinatown/?$ https://yellodae.com/thailand/bangkok-activities/wat-arun-chinatown-tour/
+RedirectMatch 301 ^/thailand/bangkok/tuk-tuk-night-tour/?$ https://yellodae.com/thailand/bangkok-activities/tuk-tuk-night-tour-bangkok/
+RedirectMatch 301 ^/thailand/phuket/selfie-with-tigers/?$ https://yellodae.com/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/
+RedirectMatch 301 ^/thailand/pattaya/nong-nooch-garden/?$ https://yellodae.com/thailand/pattaya-activities/nong-nooch-tropical-garden-tickets/
+RedirectMatch 301 ^/thailand/bangkok/city-tour-pattaya/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-city-tour-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/thailand/phuket/hkt-airport-pickup/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-airport-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/thailand/phuket/city-hourly-rental/?$ https://yellodae.com/thailand/phuket-activities/phuket-hotel-to-hotel-transfer-4-hours/
+RedirectMatch 301 ^/thailand/bangkok/city-gems-gallery/?$ https://yellodae.com/thailand/bangkok-activities/gems-gallery-bangkok-tickets/
+RedirectMatch 301 ^/thailand/phuket/city-night-market/?$ https://yellodae.com/thailand/phuket-activities/phuket-night-market-tour-with-transfer/
+RedirectMatch 301 ^/thailand/phuket/phi-phi-royal-jet/?$ https://yellodae.com/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/
+RedirectMatch 301 ^/thailand/budget-airport-transfers/?$ https://yellodae.com/thailand/airport-transfers/
+RedirectMatch 301 ^/four-islands-longtail-no-park-fee/?$ https://yellodae.com/thailand/krabi-activities/4-island-tour-longtail-boat-no-park-fee-with-transfer/
+RedirectMatch 301 ^/thailand/phuket/phi-phi-big-boat/?$ https://yellodae.com/thailand/phuket-activities/phi-phi-island-big-boat-tour-with-transfer/
+RedirectMatch 301 ^/thailand/pattaya/big-buddha-gems/?$ https://yellodae.com/thailand/pattaya-activities/big-buddha-gems-gallery-tour/
+RedirectMatch 301 ^/thailand/krabi/kbv-aonang-pickup/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-airport-to-ao-nang-hotel-transfer/
+RedirectMatch 301 ^/thailand/bangkok/massage-coupons/?$ https://yellodae.com/thailand/bangkok-activities/thai-massage-spa-deals-bangkok/
+RedirectMatch 301 ^/chao-phraya-princess-no-transfer/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-dinner-cruise/
+RedirectMatch 301 ^/thailand/pattaya/imagine79-show/?$ https://yellodae.com/thailand/pattaya-activities/79-show-pattaya-with-transfer/
+RedirectMatch 301 ^/thailand/phuket/phuket-to-krabi/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-hotel-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/thailand/phuket/city-tour-krabi/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-city-tour-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/thailand/phuket/krabi-city-tour/?$ https://yellodae.com/thailand/phuket-airport-transfers/krabi-city-tour-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/thailand/bangkok/city-boat-tour/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-river-boat-bangkok-city-tour/
+RedirectMatch 301 ^/thailand/phuket/carnival-magic/?$ https://yellodae.com/thailand/phuket-activities/carnival-magic-show-tickets-with-transfer/
+RedirectMatch 301 ^/thailand/krabi/krabi-to-phuket/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-hotel-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/thailand/krabi/phuket-to-krabi/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-hotel-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/singapore/rainforest-wild-asia/?$ https://yellodae.com/singapore-activities/rainforest-wild-asia-tickets/
+RedirectMatch 301 ^/singapore/airport-night-pickup/?$ https://yellodae.com/singapore-budget-airport-transfers/singapore-airport-night-pickup/
+RedirectMatch 301 ^/chao-phraya-princess-valentine/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-valentine-dinner-cruise/
+RedirectMatch 301 ^/pattaya-floating-market-guided/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-floating-market-guided-tour/
+RedirectMatch 301 ^/thailand/phuket/simon-cabaret/?$ https://yellodae.com/thailand/phuket-activities/simon-cabaret-show-with-transfer/
+RedirectMatch 301 ^/thailand/pattaya/coral-island/?$ https://yellodae.com/thailand/pattaya-activities/coral-island-tour-with-transfer-and-indian-lunch/
+RedirectMatch 301 ^/thailand/pattaya/dolphinarium/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-dolphinarium-show-tickets/
+RedirectMatch 301 ^/thailand/pattaya/alcazar-show/?$ https://yellodae.com/thailand/pattaya-activities/alcazar-cabaret-show-with-transfer/
+RedirectMatch 301 ^/thailand/pattaya/big-eye-show/?$ https://yellodae.com/thailand/pattaya-activities/99-show-pattaya-big-eye-with-transfer/
+RedirectMatch 301 ^/singapore/sentosa-4d-2-rides/?$ https://yellodae.com/singapore-activities/sentosa-4d-adventureland-tickets/
+RedirectMatch 301 ^/singapore/sentosa-wings-time/?$ https://yellodae.com/singapore-activities/wings-of-time-show-sentosa-tickets/
+RedirectMatch 301 ^/singapore/gardens-by-the-bay/?$ https://yellodae.com/singapore-activities/gardens-by-the-bay-tickets-and-transfers/
+RedirectMatch 301 ^/thailand/bangkok/dream-world/?$ https://yellodae.com/thailand/bangkok-activities/dream-world-bangkok-tickets/
+RedirectMatch 301 ^/bangkok-wat-arun-pho-traimit/?$ https://yellodae.com/thailand/bangkok-activities/wat-arun-wat-pho-golden-buddha-tour/
+RedirectMatch 301 ^/bangkok-golden-marble-buddha/?$ https://yellodae.com/thailand/bangkok-activities/golden-buddha-marble-temple-bangkok-city-tour/
+RedirectMatch 301 ^/bangkok-grand-palace-emerald/?$ https://yellodae.com/thailand/bangkok-activities/grand-palace-wat-phra-kaew-tour/
+RedirectMatch 301 ^/chao-phraya-princess-private/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-dinner-cruise-with-private-transfer/
+RedirectMatch 301 ^/pattaya-floating-market-tour/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-floating-market-tour/
+RedirectMatch 301 ^/thailand/phuket/dolphin-bay/?$ https://yellodae.com/thailand/phuket-activities/dolphin-show-phuket-with-transfer/
+RedirectMatch 301 ^/thailand/bangkok/to-pattaya/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/singapore/sentosa-cable-car/?$ https://yellodae.com/singapore-activities/sentosa-cable-car-tickets-and-transfers/
+RedirectMatch 301 ^/singapore/sentosa-sky-helix/?$ https://yellodae.com/singapore-activities/skyhelix-sentosa-tickets/
+RedirectMatch 301 ^/james-bond-island-sea-canoe/?$ https://yellodae.com/thailand/phuket-activities/james-bond-island-sea-canoe-tour-with-transfer/
+RedirectMatch 301 ^/phuket-muslim-friendly-tour/?$ https://yellodae.com/thailand/phuket-activities/muslim-friendly-tour/
+RedirectMatch 301 ^/phi-phi-maya-khai-speedboat/?$ https://yellodae.com/thailand/phuket-activities/phi-phi-maya-bay-khai-island-speedboat-tour-with-transfer/
+RedirectMatch 301 ^/thailand/pattaya/muay-thai/?$ https://yellodae.com/thailand/pattaya-activities/muay-thai-boxing-show-pattaya/
+RedirectMatch 301 ^/thailand/pattaya/pub-crawl/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-pub-crawl-night-tour/
+RedirectMatch 301 ^/singapore/big-bus-discover/?$ https://yellodae.com/singapore-activities/big-bus-hop-on-hop-off-singapore-city-tour/
+RedirectMatch 301 ^/bangkok-wat-arun-chinatown/?$ https://yellodae.com/thailand/bangkok-activities/wat-arun-chinatown-tour/
+RedirectMatch 301 ^/thailand/bangkok/transfers/?$ https://yellodae.com/thailand/bangkok-airport-transfers/
+RedirectMatch 301 ^/thailand/pattaya/transfers/?$ https://yellodae.com/thailand/pattaya-transfers/
+RedirectMatch 301 ^/singapore/airport-dropoff/?$ https://yellodae.com/singapore-budget-airport-transfers/singapore-airport-dropoff/
+RedirectMatch 301 ^/bangkok-city-gems-gallery/?$ https://yellodae.com/thailand/bangkok-activities/gems-gallery-bangkok-tickets/
+RedirectMatch 301 ^/chao-phraya-princess-join/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-dinner-cruise-with-transfer/
+RedirectMatch 301 ^/pattaya-nightlife-walking/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-nightlife-walking-tour/
+RedirectMatch 301 ^/universal-studios-weekday/?$ https://yellodae.com/singapore-activities/universal-studios-singapore-tickets-and-transfers/
+RedirectMatch 301 ^/universal-studios-weekend/?$ https://yellodae.com/singapore-activities/universal-studios-singapore-weekend-tickets/
+RedirectMatch 301 ^/thailand/phuket/transfers/?$ https://yellodae.com/thailand/phuket-airport-transfers/
+RedirectMatch 301 ^/thailand/pattaya/show-69/?$ https://yellodae.com/thailand/pattaya-activities/69-show-pattaya-with-transfer/
+RedirectMatch 301 ^/thailand/pattaya/show-89/?$ https://yellodae.com/thailand/pattaya-activities/89-show-pattaya-with-transfer/
+RedirectMatch 301 ^/singapore/adventure-cove/?$ https://yellodae.com/singapore-activities/adventure-cove-waterpark-tickets/
+RedirectMatch 301 ^/singapore/airport-pickup/?$ https://yellodae.com/singapore-budget-airport-transfers/singapore-airport-pickup/
+RedirectMatch 301 ^/thailand/bangkok/skywalk/?$ https://yellodae.com/thailand/bangkok-activities/mahanakhon-skywalk-tickets/
+RedirectMatch 301 ^/sea-life-madame-tussauds/?$ https://yellodae.com/thailand/bangkok-activities/sea-life-madame-tussauds-tickets/
+RedirectMatch 301 ^/maeklong-floating-market/?$ https://yellodae.com/thailand/bangkok-activities/maeklong-floating-market-tour/
+RedirectMatch 301 ^/phuket-city-night-market/?$ https://yellodae.com/thailand/phuket-activities/phuket-night-market-tour-with-transfer/
+RedirectMatch 301 ^/dhow-cruise-marina-lower/?$ https://yellodae.com/dubai-activities/dhow-cruise-marina-lower-deck/
+RedirectMatch 301 ^/dhow-cruise-marina-upper/?$ https://yellodae.com/dubai-activities/dhow-cruise-marina-upper-deck/
+RedirectMatch 301 ^/thailand/krabi/transfers/?$ https://yellodae.com/thailand/krabi-airport-transfers/
+RedirectMatch 301 ^/singapore/big-bus-night/?$ https://yellodae.com/singapore-activities/big-bus-night-city-tour-singapore/
+RedirectMatch 301 ^/ayutthaya-sunset-cruise/?$ https://yellodae.com/thailand/bangkok-activities/ayutthaya-sunset-river-cruise/
+RedirectMatch 301 ^/hot-spring-emerald-pool/?$ https://yellodae.com/thailand/krabi-activities/full-day-emerald-pool-hot-springs-tiger-temple-tour-with-transfer/
+RedirectMatch 301 ^/pattaya-big-buddha-gems/?$ https://yellodae.com/thailand/pattaya-activities/big-buddha-gems-gallery-tour/
+RedirectMatch 301 ^/seven-islands-speedboat/?$ https://yellodae.com/thailand/krabi-activities/7-islands-tour-speedboat-with-transfer/
+RedirectMatch 301 ^/james-bond-island-krabi/?$ https://yellodae.com/thailand/krabi-activities/james-bond-island/
+RedirectMatch 301 ^/dhow-cruise-creek-lower/?$ https://yellodae.com/dubai-activities/dhow-cruise-creek-lower-deck/
+RedirectMatch 301 ^/dhow-cruise-creek-upper/?$ https://yellodae.com/dubai-activities/dhow-cruise-creek-upper-deck/
+RedirectMatch 301 ^/abu-dhabi-ferrari-world/?$ https://yellodae.com/dubai-activities/abu-dhabi-ferrari-world/
+RedirectMatch 301 ^/singapore/night-safari/?$ https://yellodae.com/singapore-activities/night-safari-singapore-tickets-and-transfers/
+RedirectMatch 301 ^/singapore/river-cruise/?$ https://yellodae.com/singapore-activities/singapore-river-cruise-tickets-and-transfers/
+RedirectMatch 301 ^/singapore/river-safari/?$ https://yellodae.com/singapore-activities/river-wonders-singapore-tickets/
+RedirectMatch 301 ^/bangkok-city-boat-tour/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-river-boat-bangkok-city-tour/
+RedirectMatch 301 ^/imagine79-show-pattaya/?$ https://yellodae.com/thailand/pattaya-activities/79-show-pattaya-with-transfer/
+RedirectMatch 301 ^/hong-islands-speedboat/?$ https://yellodae.com/thailand/krabi-activities/hong-island-tour-speedboat-with-transfer/
+RedirectMatch 301 ^/seven-islands-longtail/?$ https://yellodae.com/thailand/krabi-activities/7-islands-tour-longtail-boat-with-transfer/
+RedirectMatch 301 ^/four-islands-speedboat/?$ https://yellodae.com/thailand/krabi-activities/4-island-tour-speedboat-with-transfer/
+RedirectMatch 301 ^/dubai-aquarium-penguin/?$ https://yellodae.com/dubai-activities/aquarium-penguin/
+RedirectMatch 301 ^/burj-khalifa-non-prime/?$ https://yellodae.com/dubai-activities/burj-khalifa-non-prime/
+RedirectMatch 301 ^/singapore-river-cruise/?$ https://yellodae.com/singapore-activities/singapore-river-cruise-tickets-and-transfers/
+RedirectMatch 301 ^/singapore-smart-guides/?$ https://yellodae.com/singapore/destination-guides/
+RedirectMatch 301 ^/bangkok-three-temples/?$ https://yellodae.com/thailand/bangkok-activities/three-temples-bangkok-city-tour-with-transfer/
+RedirectMatch 301 ^/ayutthaya-temple-tour/?$ https://yellodae.com/thailand/bangkok-activities/ayutthaya-day-tour-from-bangkok/
+RedirectMatch 301 ^/bangkok-tuk-tuk-night/?$ https://yellodae.com/thailand/bangkok-activities/tuk-tuk-night-tour-bangkok/
+RedirectMatch 301 ^/phuket-carnival-magic/?$ https://yellodae.com/thailand/phuket-activities/carnival-magic-show-tickets-with-transfer/
+RedirectMatch 301 ^/hong-islands-longtail/?$ https://yellodae.com/thailand/krabi-activities/hong-island-tour-longtail-boat-with-transfer/
+RedirectMatch 301 ^/four-islands-longtail/?$ https://yellodae.com/thailand/krabi-activities/4-island-tour-longtail-boat-with-transfer/
+RedirectMatch 301 ^/thailand-smart-guides/?$ https://yellodae.com/thailand/destination-guides/
+RedirectMatch 301 ^/desert-safari-sharing/?$ https://yellodae.com/dubai-activities/desert-safari-sharing/
+RedirectMatch 301 ^/night-safari-transfer/?$ https://yellodae.com/singapore/night-safari-transfer/
+RedirectMatch 301 ^/phuket-simon-cabaret/?$ https://yellodae.com/thailand/phuket-activities/simon-cabaret-show-with-transfer/
+RedirectMatch 301 ^/coral-island-pattaya/?$ https://yellodae.com/thailand/pattaya-activities/coral-island-tour-with-transfer-and-indian-lunch/
+RedirectMatch 301 ^/pattaya-dolphinarium/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-dolphinarium-show-tickets/
+RedirectMatch 301 ^/alcazar-show-pattaya/?$ https://yellodae.com/thailand/pattaya-activities/alcazar-cabaret-show-with-transfer/
+RedirectMatch 301 ^/big-eye-show-pattaya/?$ https://yellodae.com/thailand/pattaya-activities/99-show-pattaya-big-eye-with-transfer/
+RedirectMatch 301 ^/desert-safari-shisha/?$ https://yellodae.com/dubai-activities/desert-safari-shisha/
+RedirectMatch 301 ^/dubai-city-tour-mall/?$ https://yellodae.com/dubai-activities/dubai-city-tour-with-dubai-mall/
+RedirectMatch 301 ^/global-village-dubai/?$ https://yellodae.com/dubai-activities/global-village/
+RedirectMatch 301 ^/miracle-garden-dubai/?$ https://yellodae.com/dubai-activities/miracle-garden/
+RedirectMatch 301 ^/night-safari-tickets/?$ https://yellodae.com/singapore-activities/night-safari-singapore-tickets-and-transfers/
+RedirectMatch 301 ^/rainforest-wild-asia/?$ https://yellodae.com/singapore-activities/rainforest-wild-asia-tickets/
+RedirectMatch 301 ^/singapore/city-tour/?$ https://yellodae.com/singapore-activities/singapore-city-tour/
+RedirectMatch 301 ^/viva-alangka-cruise/?$ https://yellodae.com/thailand/bangkok-activities/viva-alangka-dinner-cruise/
+RedirectMatch 301 ^/dream-world-bangkok/?$ https://yellodae.com/thailand/bangkok-activities/dream-world-bangkok-tickets/
+RedirectMatch 301 ^/abu-dhabi-city-tour/?$ https://yellodae.com/dubai-activities/abu-dhabi-city-tour/
+RedirectMatch 301 ^/dubai-fountain-show/?$ https://yellodae.com/dubai-activities/fountain-show/
+RedirectMatch 301 ^/singapore-city-tour/?$ https://yellodae.com/singapore-activities/singapore-city-tour/
+RedirectMatch 301 ^/night-safari-dinner/?$ https://yellodae.com/singapore-activities/night-safari-dinner/
+RedirectMatch 301 ^/singapore/transfers/?$ https://yellodae.com/singapore-budget-airport-transfers/
+RedirectMatch 301 ^/dolphin-bay-phuket/?$ https://yellodae.com/thailand/phuket-activities/dolphin-show-phuket-with-transfer/
+RedirectMatch 301 ^/burj-khalifa-prime/?$ https://yellodae.com/dubai-activities/burj-khalifa-prime/
+RedirectMatch 301 ^/dubai-dolphin-show/?$ https://yellodae.com/dubai-activities/dolphin-show/
+RedirectMatch 301 ^/dubai-smart-guides/?$ https://yellodae.com/dubai/destination-guides/
+RedirectMatch 301 ^/sentosa-4d-2-rides/?$ https://yellodae.com/singapore-activities/sentosa-4d-adventureland-tickets/
+RedirectMatch 301 ^/sentosa-4d-3-rides/?$ https://yellodae.com/singapore-activities/sentosa-4d-3-rides/
+RedirectMatch 301 ^/sentosa-wings-time/?$ https://yellodae.com/singapore-activities/wings-of-time-show-sentosa-tickets/
+RedirectMatch 301 ^/gardens-by-the-bay/?$ https://yellodae.com/singapore-activities/gardens-by-the-bay-tickets-and-transfers/
+RedirectMatch 301 ^/thailand/transfers/?$ https://yellodae.com/thailand/airport-transfers/
+RedirectMatch 301 ^/james-bond-island/?$ https://yellodae.com/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/
+RedirectMatch 301 ^/selfie-tigers-atv/?$ https://yellodae.com/thailand/phuket-activities/tiger-kingdom-atv-experience-phuket-with-transfer/
+RedirectMatch 301 ^/phi-phi-royal-jet/?$ https://yellodae.com/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/
+RedirectMatch 301 ^/nong-nooch-garden/?$ https://yellodae.com/thailand/pattaya-activities/nong-nooch-tropical-garden-tickets/
+RedirectMatch 301 ^/muay-thai-pattaya/?$ https://yellodae.com/thailand/pattaya-activities/muay-thai-boxing-show-pattaya/
+RedirectMatch 301 ^/pattaya-pub-crawl/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-pub-crawl-night-tour/
+RedirectMatch 301 ^/esim-thailand-ais/?$ https://yellodae.com/thailand/esim-ais/
+RedirectMatch 301 ^/sentosa-cable-car/?$ https://yellodae.com/singapore-activities/sentosa-cable-car-tickets-and-transfers/
+RedirectMatch 301 ^/sentosa-sky-helix/?$ https://yellodae.com/singapore-activities/skyhelix-sentosa-tickets/
+RedirectMatch 301 ^/phi-phi-big-boat/?$ https://yellodae.com/thailand/phuket-activities/phi-phi-island-big-boat-tour-with-transfer/
+RedirectMatch 301 ^/big-bus-discover/?$ https://yellodae.com/singapore-activities/big-bus-hop-on-hop-off-singapore-city-tour/
+RedirectMatch 301 ^/singapore/flyer/?$ https://yellodae.com/singapore-activities/singapore-flyer-tickets-and-transfers/
+RedirectMatch 301 ^/bangkok-skywalk/?$ https://yellodae.com/thailand/bangkok-activities/mahanakhon-skywalk-tickets/
+RedirectMatch 301 ^/massage-coupons/?$ https://yellodae.com/thailand/bangkok-activities/thai-massage-spa-deals-bangkok/
+RedirectMatch 301 ^/elephant-safari/?$ https://yellodae.com/thailand/phuket-activities/elephant-safari/
+RedirectMatch 301 ^/show-69-pattaya/?$ https://yellodae.com/thailand/pattaya-activities/69-show-pattaya-with-transfer/
+RedirectMatch 301 ^/show-89-pattaya/?$ https://yellodae.com/thailand/pattaya-activities/89-show-pattaya-with-transfer/
+RedirectMatch 301 ^/dubai-city-tour/?$ https://yellodae.com/dubai-activities/city-tour/
+RedirectMatch 301 ^/singapore-flyer/?$ https://yellodae.com/singapore-activities/singapore-flyer-tickets-and-transfers/
+RedirectMatch 301 ^/dubai/transfers/?$ https://yellodae.com/dubai-budget-airport-transfers/
+RedirectMatch 301 ^/baiyoke-buffet/?$ https://yellodae.com/thailand/bangkok-activities/baiyoke-buffet/
+RedirectMatch 301 ^/phi-phi-island/?$ https://yellodae.com/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/
+RedirectMatch 301 ^/adventure-cove/?$ https://yellodae.com/singapore-activities/adventure-cove-waterpark-tickets/
+RedirectMatch 301 ^/sentosa-island/?$ https://yellodae.com/singapore-activities/sentosa-island/
+RedirectMatch 301 ^/singapore/zoo/?$ https://yellodae.com/singapore-activities/singapore-zoo-tickets/
+RedirectMatch 301 ^/selfie-tigers/?$ https://yellodae.com/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/
+RedirectMatch 301 ^/desert-safari/?$ https://yellodae.com/dubai/destination-guides/dubai-desert-safari-new-attractions-guide/
+RedirectMatch 301 ^/atlantis-palm/?$ https://yellodae.com/dubai-activities/atlantis-aquaventure/
+RedirectMatch 301 ^/singapore-zoo/?$ https://yellodae.com/singapore-activities/singapore-zoo-tickets/
+RedirectMatch 301 ^/big-bus-night/?$ https://yellodae.com/singapore-activities/big-bus-night-city-tour-singapore/
+RedirectMatch 301 ^/safari-world/?$ https://yellodae.com/thailand/bangkok-activities/safari-world/
+RedirectMatch 301 ^/dolphin-show/?$ https://yellodae.com/thailand/bangkok-activities/dolphin-show/
+RedirectMatch 301 ^/river-safari/?$ https://yellodae.com/singapore-activities/river-wonders-singapore-tickets/
+RedirectMatch 301 ^/dhow-cruise/?$ https://yellodae.com/dubai-activities/dhow-cruise/
+RedirectMatch 301 ^/hot-spring/?$ https://yellodae.com/thailand/krabi-activities/full-day-emerald-pool-hot-springs-tiger-temple-tour-with-transfer/
+RedirectMatch 301 ^/contact/?$ https://yellodae.com/contact-us/
+RedirectMatch 301 ^/contact/?$ https://yellodae.com/contact-us/
+
+# One-hop versions of the legacy city prefixes below: an old /bangkok/... address
+# whose /thailand/bangkok/... form has also moved goes straight to the final page.
+RedirectMatch 301 ^/bangkok/airport-transfers/safari-world-bkk/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/bangkok/airport-transfers/safari-world-dmk/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/bangkok/chao-phraya-princess-with-transfer/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-dinner-cruise-with-transfer/
+RedirectMatch 301 ^/bangkok/airport-transfers/temple-tour-bkk/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/bangkok/airport-transfers/temple-tour-dmk/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-two-temple-tour-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/krabi/four-islands-longtail-no-park-fee/?$ https://yellodae.com/thailand/krabi-activities/4-island-tour-longtail-boat-no-park-fee-with-transfer/
+RedirectMatch 301 ^/bangkok/chao-phraya-princess-valentine/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-valentine-dinner-cruise/
+RedirectMatch 301 ^/bangkok/chao-phraya-princess-private/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-dinner-cruise-with-private-transfer/
+RedirectMatch 301 ^/bangkok/chao-phraya-princess-dinner/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-dinner-cruise/
+RedirectMatch 301 ^/phuket/james-bond-island-sea-canoe/?$ https://yellodae.com/thailand/phuket-activities/james-bond-island-sea-canoe-tour-with-transfer/
+RedirectMatch 301 ^/phuket/phi-phi-maya-khai-speedboat/?$ https://yellodae.com/thailand/phuket-activities/phi-phi-maya-bay-khai-island-speedboat-tour-with-transfer/
+RedirectMatch 301 ^/bangkok/budget-airport-transfers/?$ https://yellodae.com/thailand/bangkok-airport-transfers/
+RedirectMatch 301 ^/pattaya/budget-airport-transfers/?$ https://yellodae.com/thailand/pattaya-transfers/
+RedirectMatch 301 ^/pattaya/safari-world-bkk-airport/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-safari-world-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/pattaya/indra-square-dmk-airport/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-indra-square-shopping-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/krabi/phuket-kbv-airport-dropoff/?$ https://yellodae.com/thailand/krabi-airport-transfers/phuket-hotel-to-krabi-airport-transfer/
+RedirectMatch 301 ^/bangkok/sea-life-madame-tussauds/?$ https://yellodae.com/thailand/bangkok-activities/sea-life-madame-tussauds-tickets/
+RedirectMatch 301 ^/bangkok/maeklong-floating-market/?$ https://yellodae.com/thailand/bangkok-activities/maeklong-floating-market-tour/
+RedirectMatch 301 ^/bangkok/safari-world-bkk-airport/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/bangkok/safari-world-dmk-airport/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/pattaya/temple-tour-bkk-airport/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/pattaya/temple-tour-dmk-airport/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-two-temple-tour-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/krabi/kbv-airport-phuket-pickup/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-airport-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/krabi/krabi-hkt-airport-dropoff/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-hotel-to-phuket-airport-transfer/
+RedirectMatch 301 ^/phuket/budget-airport-transfers/?$ https://yellodae.com/thailand/phuket-airport-transfers/
+RedirectMatch 301 ^/bangkok/ayutthaya-sunset-cruise/?$ https://yellodae.com/thailand/bangkok-activities/ayutthaya-sunset-river-cruise/
+RedirectMatch 301 ^/bangkok/temple-tour-dmk-airport/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-two-temple-tour-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/phuket/hot-spring-emerald-pool/?$ https://yellodae.com/thailand/krabi-activities/full-day-emerald-pool-hot-springs-tiger-temple-tour-with-transfer/
+RedirectMatch 301 ^/pattaya/floating-market-guided/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-floating-market-guided-tour/
+RedirectMatch 301 ^/pattaya/nightlife-walking-tour/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-nightlife-walking-tour/
+RedirectMatch 301 ^/pattaya/bkk-tiger-topia-pickup/?$ https://yellodae.com/thailand/pattaya-transfers/suvarnabhumi-airport-tiger-topia-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/pattaya/dmk-tiger-topia-pickup/?$ https://yellodae.com/thailand/pattaya-transfers/don-mueang-airport-tiger-topia-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/krabi/budget-airport-transfers/?$ https://yellodae.com/thailand/krabi-airport-transfers/
+RedirectMatch 301 ^/krabi/hkt-airport-krabi-pickup/?$ https://yellodae.com/thailand/krabi-airport-transfers/phuket-airport-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/phuket/james-bond-island-tour/?$ https://yellodae.com/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/
+RedirectMatch 301 ^/phuket/selfie-with-tigers-atv/?$ https://yellodae.com/thailand/phuket-activities/tiger-kingdom-atv-experience-phuket-with-transfer/
+RedirectMatch 301 ^/krabi/seven-islands-speedboat/?$ https://yellodae.com/thailand/krabi-activities/7-islands-tour-speedboat-with-transfer/
+RedirectMatch 301 ^/krabi/krabi-hotel-kbv-airport/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-hotel-to-krabi-airport-transfer/
+RedirectMatch 301 ^/bangkok/ayutthaya-temple-tour/?$ https://yellodae.com/thailand/bangkok-activities/ayutthaya-day-tour-from-bangkok/
+RedirectMatch 301 ^/pattaya/floating-market-tour/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-floating-market-tour/
+RedirectMatch 301 ^/krabi/hong-islands-speedboat/?$ https://yellodae.com/thailand/krabi-activities/hong-island-tour-speedboat-with-transfer/
+RedirectMatch 301 ^/krabi/seven-islands-longtail/?$ https://yellodae.com/thailand/krabi-activities/7-islands-tour-longtail-boat-with-transfer/
+RedirectMatch 301 ^/krabi/four-islands-speedboat/?$ https://yellodae.com/thailand/krabi-activities/4-island-tour-speedboat-with-transfer/
+RedirectMatch 301 ^/krabi/krabi-phuket-city-tour/?$ https://yellodae.com/thailand/krabi-airport-transfers/phuket-city-tour-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/krabi/phuket-city-tour-krabi/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-city-tour-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/krabi/phuket-krabi-city-tour/?$ https://yellodae.com/thailand/phuket-airport-transfers/krabi-city-tour-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/phuket/hkt-airport-city-tour/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-airport-phuket-city-tour-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/phuket/city-tour-hkt-airport/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-city-tour-to-phuket-airport-transfer/
+RedirectMatch 301 ^/bangkok/wat-arun-pho-traimit/?$ https://yellodae.com/thailand/bangkok-activities/wat-arun-wat-pho-golden-buddha-tour/
+RedirectMatch 301 ^/bangkok/golden-marble-buddha/?$ https://yellodae.com/thailand/bangkok-activities/golden-buddha-marble-temple-bangkok-city-tour/
+RedirectMatch 301 ^/bangkok/grand-palace-emerald/?$ https://yellodae.com/thailand/bangkok-activities/grand-palace-wat-phra-kaew-tour/
+RedirectMatch 301 ^/krabi/hong-islands-longtail/?$ https://yellodae.com/thailand/krabi-activities/hong-island-tour-longtail-boat-with-transfer/
+RedirectMatch 301 ^/krabi/four-islands-longtail/?$ https://yellodae.com/thailand/krabi-activities/4-island-tour-longtail-boat-with-transfer/
+RedirectMatch 301 ^/bangkok/bkk-airport-dropoff/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/bangkok/dmk-airport-dropoff/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/bangkok/tiger-topia-pattaya/?$ https://yellodae.com/thailand/bangkok-airport-transfers/tiger-topia-sriracha-zoo-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/pattaya/bkk-airport-dropoff/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/pattaya/dmk-airport-dropoff/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/bangkok/viva-alangka-cruise/?$ https://yellodae.com/thailand/bangkok-activities/viva-alangka-dinner-cruise/
+RedirectMatch 301 ^/bangkok/temple-tour-airport/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/phuket/phi-phi-island-tour/?$ https://yellodae.com/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/
+RedirectMatch 301 ^/bangkok/bkk-airport-pickup/?$ https://yellodae.com/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/
+RedirectMatch 301 ^/bangkok/dmk-airport-pickup/?$ https://yellodae.com/thailand/bangkok-airport-transfers/don-mueang-airport-to-bangkok-hotel-transfer/
+RedirectMatch 301 ^/bangkok/city-hourly-rental/?$ https://yellodae.com/thailand/bangkok-activities/bangkok-hotel-to-hotel-transfer-4-hours/
+RedirectMatch 301 ^/pattaya/bkk-airport-pickup/?$ https://yellodae.com/thailand/pattaya-transfers/suvarnabhumi-airport-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/pattaya/dmk-airport-pickup/?$ https://yellodae.com/thailand/pattaya-transfers/don-mueang-airport-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/pattaya/city-hourly-rental/?$ https://yellodae.com/thailand/pattaya/pattaya-private-car-4-hours/
+RedirectMatch 301 ^/phuket/hkt-airport-dropoff/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-hotel-to-phuket-airport-transfer/
+RedirectMatch 301 ^/bangkok/three-temples-tour/?$ https://yellodae.com/thailand/bangkok-activities/three-temples-bangkok-city-tour-with-transfer/
+RedirectMatch 301 ^/bangkok/wat-arun-chinatown/?$ https://yellodae.com/thailand/bangkok-activities/wat-arun-chinatown-tour/
+RedirectMatch 301 ^/bangkok/tuk-tuk-night-tour/?$ https://yellodae.com/thailand/bangkok-activities/tuk-tuk-night-tour-bangkok/
+RedirectMatch 301 ^/phuket/selfie-with-tigers/?$ https://yellodae.com/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/
+RedirectMatch 301 ^/pattaya/nong-nooch-garden/?$ https://yellodae.com/thailand/pattaya-activities/nong-nooch-tropical-garden-tickets/
+RedirectMatch 301 ^/bangkok/city-tour-pattaya/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-city-tour-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/phuket/hkt-airport-pickup/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-airport-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/phuket/city-hourly-rental/?$ https://yellodae.com/thailand/phuket-activities/phuket-hotel-to-hotel-transfer-4-hours/
+RedirectMatch 301 ^/bangkok/city-gems-gallery/?$ https://yellodae.com/thailand/bangkok-activities/gems-gallery-bangkok-tickets/
+RedirectMatch 301 ^/phuket/city-night-market/?$ https://yellodae.com/thailand/phuket-activities/phuket-night-market-tour-with-transfer/
+RedirectMatch 301 ^/phuket/phi-phi-royal-jet/?$ https://yellodae.com/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/
+RedirectMatch 301 ^/phuket/phi-phi-big-boat/?$ https://yellodae.com/thailand/phuket-activities/phi-phi-island-big-boat-tour-with-transfer/
+RedirectMatch 301 ^/pattaya/big-buddha-gems/?$ https://yellodae.com/thailand/pattaya-activities/big-buddha-gems-gallery-tour/
+RedirectMatch 301 ^/krabi/kbv-aonang-pickup/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-airport-to-ao-nang-hotel-transfer/
+RedirectMatch 301 ^/bangkok/massage-coupons/?$ https://yellodae.com/thailand/bangkok-activities/thai-massage-spa-deals-bangkok/
+RedirectMatch 301 ^/pattaya/imagine79-show/?$ https://yellodae.com/thailand/pattaya-activities/79-show-pattaya-with-transfer/
+RedirectMatch 301 ^/phuket/phuket-to-krabi/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-hotel-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/phuket/city-tour-krabi/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-city-tour-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/phuket/krabi-city-tour/?$ https://yellodae.com/thailand/phuket-airport-transfers/krabi-city-tour-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/bangkok/city-boat-tour/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-river-boat-bangkok-city-tour/
+RedirectMatch 301 ^/phuket/carnival-magic/?$ https://yellodae.com/thailand/phuket-activities/carnival-magic-show-tickets-with-transfer/
+RedirectMatch 301 ^/krabi/krabi-to-phuket/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-hotel-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/krabi/phuket-to-krabi/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-hotel-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/phuket/simon-cabaret/?$ https://yellodae.com/thailand/phuket-activities/simon-cabaret-show-with-transfer/
+RedirectMatch 301 ^/pattaya/coral-island/?$ https://yellodae.com/thailand/pattaya-activities/coral-island-tour-with-transfer-and-indian-lunch/
+RedirectMatch 301 ^/pattaya/dolphinarium/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-dolphinarium-show-tickets/
+RedirectMatch 301 ^/pattaya/alcazar-show/?$ https://yellodae.com/thailand/pattaya-activities/alcazar-cabaret-show-with-transfer/
+RedirectMatch 301 ^/pattaya/big-eye-show/?$ https://yellodae.com/thailand/pattaya-activities/99-show-pattaya-big-eye-with-transfer/
+RedirectMatch 301 ^/bangkok/dream-world/?$ https://yellodae.com/thailand/bangkok-activities/dream-world-bangkok-tickets/
+RedirectMatch 301 ^/phuket/dolphin-bay/?$ https://yellodae.com/thailand/phuket-activities/dolphin-show-phuket-with-transfer/
+RedirectMatch 301 ^/bangkok/to-pattaya/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/pattaya/muay-thai/?$ https://yellodae.com/thailand/pattaya-activities/muay-thai-boxing-show-pattaya/
+RedirectMatch 301 ^/pattaya/pub-crawl/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-pub-crawl-night-tour/
+RedirectMatch 301 ^/bangkok/transfers/?$ https://yellodae.com/thailand/bangkok-airport-transfers/
+RedirectMatch 301 ^/pattaya/transfers/?$ https://yellodae.com/thailand/pattaya-transfers/
+RedirectMatch 301 ^/phuket/transfers/?$ https://yellodae.com/thailand/phuket-airport-transfers/
+RedirectMatch 301 ^/pattaya/show-69/?$ https://yellodae.com/thailand/pattaya-activities/69-show-pattaya-with-transfer/
+RedirectMatch 301 ^/pattaya/show-89/?$ https://yellodae.com/thailand/pattaya-activities/89-show-pattaya-with-transfer/
+RedirectMatch 301 ^/bangkok/skywalk/?$ https://yellodae.com/thailand/bangkok-activities/mahanakhon-skywalk-tickets/
+RedirectMatch 301 ^/krabi/transfers/?$ https://yellodae.com/thailand/krabi-airport-transfers/
+RedirectMatch 301 ^/bangkok/?$ https://yellodae.com/thailand/bangkok-activities/
+RedirectMatch 301 ^/pattaya/?$ https://yellodae.com/thailand/pattaya-activities/
+RedirectMatch 301 ^/phuket/?$ https://yellodae.com/thailand/phuket-activities/
+RedirectMatch 301 ^/krabi/?$ https://yellodae.com/thailand/krabi-activities/
+RedirectMatch 301 ^/bangkok/ayutthaya-day-tour-from-bangkok/?$ https://yellodae.com/thailand/bangkok-activities/ayutthaya-day-tour-from-bangkok/
+RedirectMatch 301 ^/bangkok/ayutthaya-sunset-river-cruise/?$ https://yellodae.com/thailand/bangkok-activities/ayutthaya-sunset-river-cruise/
+RedirectMatch 301 ^/bangkok/baiyoke-buffet/?$ https://yellodae.com/thailand/bangkok-activities/baiyoke-buffet/
+RedirectMatch 301 ^/bangkok/bangkok-hotel-to-hotel-transfer-4-hours/?$ https://yellodae.com/thailand/bangkok-activities/bangkok-hotel-to-hotel-transfer-4-hours/
+RedirectMatch 301 ^/bangkok/chao-phraya-princess-dinner-cruise-with-transfer/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-dinner-cruise-with-transfer/
+RedirectMatch 301 ^/bangkok/chao-phraya-princess-dinner-cruise/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-dinner-cruise/
+RedirectMatch 301 ^/bangkok/chao-phraya-princess-valentine-dinner-cruise/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-valentine-dinner-cruise/
+RedirectMatch 301 ^/bangkok/chao-phraya-river-boat-bangkok-city-tour/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-river-boat-bangkok-city-tour/
+RedirectMatch 301 ^/bangkok/dolphin-show/?$ https://yellodae.com/thailand/bangkok-activities/dolphin-show/
+RedirectMatch 301 ^/bangkok/dream-world-bangkok-tickets/?$ https://yellodae.com/thailand/bangkok-activities/dream-world-bangkok-tickets/
+RedirectMatch 301 ^/bangkok/gems-gallery-bangkok-tickets/?$ https://yellodae.com/thailand/bangkok-activities/gems-gallery-bangkok-tickets/
+RedirectMatch 301 ^/bangkok/golden-buddha-marble-temple-bangkok-city-tour/?$ https://yellodae.com/thailand/bangkok-activities/golden-buddha-marble-temple-bangkok-city-tour/
+RedirectMatch 301 ^/bangkok/grand-palace-wat-phra-kaew-tour/?$ https://yellodae.com/thailand/bangkok-activities/grand-palace-wat-phra-kaew-tour/
+RedirectMatch 301 ^/bangkok/maeklong-floating-market-tour/?$ https://yellodae.com/thailand/bangkok-activities/maeklong-floating-market-tour/
+RedirectMatch 301 ^/bangkok/mahanakhon-skywalk-tickets/?$ https://yellodae.com/thailand/bangkok-activities/mahanakhon-skywalk-tickets/
+RedirectMatch 301 ^/bangkok/safari-world/?$ https://yellodae.com/thailand/bangkok-activities/safari-world/
+RedirectMatch 301 ^/bangkok/sea-life-madame-tussauds-tickets/?$ https://yellodae.com/thailand/bangkok-activities/sea-life-madame-tussauds-tickets/
+RedirectMatch 301 ^/bangkok/thai-massage-spa-deals-bangkok/?$ https://yellodae.com/thailand/bangkok-activities/thai-massage-spa-deals-bangkok/
+RedirectMatch 301 ^/bangkok/three-temples-bangkok-city-tour-with-transfer/?$ https://yellodae.com/thailand/bangkok-activities/three-temples-bangkok-city-tour-with-transfer/
+RedirectMatch 301 ^/bangkok/tuk-tuk-night-tour-bangkok/?$ https://yellodae.com/thailand/bangkok-activities/tuk-tuk-night-tour-bangkok/
+RedirectMatch 301 ^/bangkok/viva-alangka-dinner-cruise/?$ https://yellodae.com/thailand/bangkok-activities/viva-alangka-dinner-cruise/
+RedirectMatch 301 ^/bangkok/wat-arun-chinatown-tour/?$ https://yellodae.com/thailand/bangkok-activities/wat-arun-chinatown-tour/
+RedirectMatch 301 ^/bangkok/wat-arun-wat-pho-golden-buddha-tour/?$ https://yellodae.com/thailand/bangkok-activities/wat-arun-wat-pho-golden-buddha-tour/
+RedirectMatch 301 ^/krabi/4-island-tour-longtail-boat-no-park-fee-with-transfer/?$ https://yellodae.com/thailand/krabi-activities/4-island-tour-longtail-boat-no-park-fee-with-transfer/
+RedirectMatch 301 ^/krabi/4-island-tour-longtail-boat-with-transfer/?$ https://yellodae.com/thailand/krabi-activities/4-island-tour-longtail-boat-with-transfer/
+RedirectMatch 301 ^/krabi/4-island-tour-speedboat-with-transfer/?$ https://yellodae.com/thailand/krabi-activities/4-island-tour-speedboat-with-transfer/
+RedirectMatch 301 ^/krabi/7-islands-tour-longtail-boat-with-transfer/?$ https://yellodae.com/thailand/krabi-activities/7-islands-tour-longtail-boat-with-transfer/
+RedirectMatch 301 ^/krabi/7-islands-tour-speedboat-with-transfer/?$ https://yellodae.com/thailand/krabi-activities/7-islands-tour-speedboat-with-transfer/
+RedirectMatch 301 ^/krabi/full-day-emerald-pool-hot-springs-tiger-temple-tour-with-transfer/?$ https://yellodae.com/thailand/krabi-activities/full-day-emerald-pool-hot-springs-tiger-temple-tour-with-transfer/
+RedirectMatch 301 ^/krabi/hong-island-tour-longtail-boat-with-transfer/?$ https://yellodae.com/thailand/krabi-activities/hong-island-tour-longtail-boat-with-transfer/
+RedirectMatch 301 ^/krabi/hong-island-tour-speedboat-with-transfer/?$ https://yellodae.com/thailand/krabi-activities/hong-island-tour-speedboat-with-transfer/
+RedirectMatch 301 ^/krabi/james-bond-island/?$ https://yellodae.com/thailand/krabi-activities/james-bond-island/
+RedirectMatch 301 ^/krabi/phi-phi-island-tour-from-krabi-with-transfer/?$ https://yellodae.com/thailand/krabi-activities/phi-phi-island-tour-from-krabi-with-transfer/
+RedirectMatch 301 ^/pattaya/69-show-pattaya-with-transfer/?$ https://yellodae.com/thailand/pattaya-activities/69-show-pattaya-with-transfer/
+RedirectMatch 301 ^/pattaya/79-show-pattaya-with-transfer/?$ https://yellodae.com/thailand/pattaya-activities/79-show-pattaya-with-transfer/
+RedirectMatch 301 ^/pattaya/89-show-pattaya-with-transfer/?$ https://yellodae.com/thailand/pattaya-activities/89-show-pattaya-with-transfer/
+RedirectMatch 301 ^/pattaya/99-show-pattaya-big-eye-with-transfer/?$ https://yellodae.com/thailand/pattaya-activities/99-show-pattaya-big-eye-with-transfer/
+RedirectMatch 301 ^/pattaya/alcazar-cabaret-show-with-transfer/?$ https://yellodae.com/thailand/pattaya-activities/alcazar-cabaret-show-with-transfer/
+RedirectMatch 301 ^/pattaya/big-buddha-gems-gallery-tour/?$ https://yellodae.com/thailand/pattaya-activities/big-buddha-gems-gallery-tour/
+RedirectMatch 301 ^/pattaya/coral-island-tour-with-transfer-and-indian-lunch/?$ https://yellodae.com/thailand/pattaya-activities/coral-island-tour-with-transfer-and-indian-lunch/
+RedirectMatch 301 ^/pattaya/muay-thai-boxing-show-pattaya/?$ https://yellodae.com/thailand/pattaya-activities/muay-thai-boxing-show-pattaya/
+RedirectMatch 301 ^/pattaya/nong-nooch-tropical-garden-tickets/?$ https://yellodae.com/thailand/pattaya-activities/nong-nooch-tropical-garden-tickets/
+RedirectMatch 301 ^/pattaya/pattaya-dolphinarium-show-tickets/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-dolphinarium-show-tickets/
+RedirectMatch 301 ^/pattaya/pattaya-floating-market-guided-tour/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-floating-market-guided-tour/
+RedirectMatch 301 ^/pattaya/pattaya-floating-market-tour/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-floating-market-tour/
+RedirectMatch 301 ^/pattaya/pattaya-nightlife-walking-tour/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-nightlife-walking-tour/
+RedirectMatch 301 ^/pattaya/pattaya-pub-crawl-night-tour/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-pub-crawl-night-tour/
+RedirectMatch 301 ^/phuket/carnival-magic-show-tickets-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/carnival-magic-show-tickets-with-transfer/
+RedirectMatch 301 ^/phuket/dolphin-show-phuket-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/dolphin-show-phuket-with-transfer/
+RedirectMatch 301 ^/phuket/elephant-safari/?$ https://yellodae.com/thailand/phuket-activities/elephant-safari/
+RedirectMatch 301 ^/phuket/full-day-phi-phi-island-tour-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/
+RedirectMatch 301 ^/phuket/james-bond-island-sea-canoe-tour-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/james-bond-island-sea-canoe-tour-with-transfer/
+RedirectMatch 301 ^/phuket/james-bond-island-speed-boat-tour-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/
+RedirectMatch 301 ^/phuket/muslim-friendly-tour/?$ https://yellodae.com/thailand/phuket-activities/muslim-friendly-tour/
+RedirectMatch 301 ^/phuket/phi-phi-island-big-boat-tour-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/phi-phi-island-big-boat-tour-with-transfer/
+RedirectMatch 301 ^/phuket/phi-phi-island-premium-speedboat-tour-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/
+RedirectMatch 301 ^/phuket/phi-phi-maya-bay-khai-island-speedboat-tour-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/phi-phi-maya-bay-khai-island-speedboat-tour-with-transfer/
+RedirectMatch 301 ^/phuket/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/
+RedirectMatch 301 ^/phuket/phuket-hotel-to-hotel-transfer-4-hours/?$ https://yellodae.com/thailand/phuket-activities/phuket-hotel-to-hotel-transfer-4-hours/
+RedirectMatch 301 ^/phuket/phuket-night-market-tour-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/phuket-night-market-tour-with-transfer/
+RedirectMatch 301 ^/phuket/simon-cabaret-show-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/simon-cabaret-show-with-transfer/
+RedirectMatch 301 ^/phuket/tiger-kingdom-atv-experience-phuket-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/tiger-kingdom-atv-experience-phuket-with-transfer/
+RedirectMatch 301 ^/bangkok/chao-phraya-princess-dinner-cruise-with-private-transfer/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-dinner-cruise-with-private-transfer/
+RedirectMatch 301 ^/pattaya/pattaya-hotel-indra-square-shopping-to-don-mueang-airport-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-indra-square-shopping-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/bangkok/bangkok-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/pattaya/pattaya-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/bangkok/bangkok-hotel-two-temple-tour-to-don-mueang-airport-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-two-temple-tour-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/pattaya/pattaya-hotel-two-temple-tour-to-don-mueang-airport-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-two-temple-tour-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/bangkok/bangkok-hotel-safari-world-to-suvarnabhumi-airport-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/pattaya/pattaya-hotel-safari-world-to-suvarnabhumi-airport-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-safari-world-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/bangkok/suvarnabhumi-airport-tiger-topia-to-pattaya-hotel-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/suvarnabhumi-airport-tiger-topia-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/bangkok/bangkok-hotel-safari-world-to-don-mueang-airport-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/bangkok/don-mueang-airport-tiger-topia-to-pattaya-hotel-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/don-mueang-airport-tiger-topia-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/phuket/phuket-airport-phuket-city-tour-to-phuket-hotel-transfer/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-airport-phuket-city-tour-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/bangkok/bangkok-hotel-safari-world-to-pattaya-hotel-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/bangkok/tiger-topia-sriracha-zoo-to-pattaya-hotel-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/tiger-topia-sriracha-zoo-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/pattaya/pattaya-to-bangkok-city-tour-and-hotel-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-to-bangkok-city-tour-and-hotel-transfer/
+RedirectMatch 301 ^/bangkok/bangkok-hotel-to-suvarnabhumi-airport-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/bangkok/suvarnabhumi-airport-to-bangkok-hotel-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/
+RedirectMatch 301 ^/bangkok/suvarnabhumi-airport-to-pattaya-hotel-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/suvarnabhumi-airport-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/pattaya/pattaya-hotel-to-suvarnabhumi-airport-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/bangkok/bangkok-hotel-to-don-mueang-airport-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/bangkok/don-mueang-airport-to-bangkok-hotel-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/don-mueang-airport-to-bangkok-hotel-transfer/
+RedirectMatch 301 ^/bangkok/don-mueang-airport-to-pattaya-hotel-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/don-mueang-airport-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/pattaya/pattaya-hotel-to-don-mueang-airport-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/bangkok/bangkok-city-tour-to-pattaya-hotel-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-city-tour-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/phuket/phuket-city-tour-to-phuket-airport-transfer/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-city-tour-to-phuket-airport-transfer/
+RedirectMatch 301 ^/pattaya/u-tapao-airport-to-pattaya-hotel-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/u-tapao-airport-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/bangkok/bangkok-hotel-to-pattaya-hotel-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/krabi/phuket-city-tour-to-phuket-hotel-transfer/?$ https://yellodae.com/thailand/krabi-airport-transfers/phuket-city-tour-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/pattaya/pattaya-hotel-to-bangkok-hotel-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-to-bangkok-hotel-transfer/
+RedirectMatch 301 ^/phuket/phuket-city-tour-to-krabi-hotel-transfer/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-city-tour-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/phuket/krabi-city-tour-to-krabi-hotel-transfer/?$ https://yellodae.com/thailand/phuket-airport-transfers/krabi-city-tour-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/phuket/phuket-airport-to-phuket-hotel-transfer/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-airport-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/phuket/phuket-hotel-to-phuket-airport-transfer/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-hotel-to-phuket-airport-transfer/
+RedirectMatch 301 ^/krabi/krabi-airport-to-ao-nang-hotel-transfer/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-airport-to-ao-nang-hotel-transfer/
+RedirectMatch 301 ^/phuket/phuket-airport-to-krabi-hotel-transfer/?$ https://yellodae.com/thailand/krabi-airport-transfers/phuket-airport-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/phuket/phuket-hotel-to-krabi-airport-transfer/?$ https://yellodae.com/thailand/krabi-airport-transfers/phuket-hotel-to-krabi-airport-transfer/
+RedirectMatch 301 ^/krabi/krabi-airport-to-phuket-hotel-transfer/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-airport-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/krabi/krabi-hotel-to-phuket-airport-transfer/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-hotel-to-phuket-airport-transfer/
+RedirectMatch 301 ^/krabi/krabi-hotel-to-krabi-airport-transfer/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-hotel-to-krabi-airport-transfer/
+RedirectMatch 301 ^/phuket/phuket-hotel-to-krabi-hotel-transfer/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-hotel-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/krabi/krabi-hotel-to-phuket-hotel-transfer/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-hotel-to-phuket-hotel-transfer/
 
 # ---- Legacy city wildcard redirects ----
-RedirectMatch 301 ^/bangkok(/.*)?$ /thailand/bangkok$1
-RedirectMatch 301 ^/pattaya(/.*)?$ /thailand/pattaya$1
-RedirectMatch 301 ^/phuket(/.*)?$ /thailand/phuket$1
-RedirectMatch 301 ^/krabi(/.*)?$ /thailand/krabi$1
+RedirectMatch 301 ^/bangkok(/.*)?$ https://yellodae.com/thailand/bangkok$1
+RedirectMatch 301 ^/pattaya(/.*)?$ https://yellodae.com/thailand/pattaya$1
+RedirectMatch 301 ^/phuket(/.*)?$ https://yellodae.com/thailand/phuket$1
+RedirectMatch 301 ^/krabi(/.*)?$ https://yellodae.com/thailand/krabi$1
 
 <IfModule mod_rewrite.c>
   # ------------------------------------------------------------------
@@ -292,200 +974,201 @@ RedirectMatch 301 ^/krabi(/.*)?$ /thailand/krabi$1
   RewriteRule ^ index.html [L]
 </IfModule>
 
-Redirect 301 /blog/movies-filmed-in-thailand/ /thailand/phuket/destination-guides/activity/movies-filmed-in-thailand/
-Redirect 301 /thailand/phuket/destination-guides/price-cost/phuket-food-cost-guide/ /thailand/phuket/destination-guides/price-cost/phuket-street-food-guide-indian-travellers/
-Redirect 301 /dubai/desert-safari/ /dubai/destination-guides/dubai-desert-safari-new-attractions-guide/
+Redirect 301 /blog/movies-filmed-in-thailand/ https://yellodae.com/thailand/phuket/destination-guides/activity/movies-filmed-in-thailand/
+Redirect 301 /thailand/phuket/destination-guides/price-cost/phuket-food-cost-guide/ https://yellodae.com/thailand/phuket/destination-guides/price-cost/phuket-street-food-guide-indian-travellers/
+Redirect 301 /dubai/desert-safari/ https://yellodae.com/dubai/destination-guides/dubai-desert-safari-new-attractions-guide/
 
 # Dubai blogs moved under the Dubai destination guides silo (301)
-RedirectMatch 301 ^/blog/best-dubai-activities/?$ /dubai/destination-guides/best-dubai-activities/
-RedirectMatch 301 ^/blog/airport-transfer-booking-dubai/?$ /dubai/destination-guides/airport-transfer-booking-dubai/
-RedirectMatch 301 ^/blog/desert-safari-deals-dubai/?$ /dubai/destination-guides/desert-safari-deals-dubai/
-RedirectMatch 301 ^/blog/dubai-marina-cruise/?$ /dubai/destination-guides/dubai-marina-cruise/
-RedirectMatch 301 ^/blog/burj-khalifa-tickets-dubai/?$ /dubai/destination-guides/burj-khalifa-tickets-dubai/
-RedirectMatch 301 ^/blog/dubai-shopping-tours/?$ /dubai/destination-guides/dubai-shopping-tours/
-RedirectMatch 301 ^/blog/dubai-food-experiences/?$ /dubai/destination-guides/dubai-food-experiences/
-RedirectMatch 301 ^/blog/dubai-desert-safari-new-attractions-guide/?$ /dubai/destination-guides/dubai-desert-safari-new-attractions-guide/
+RedirectMatch 301 ^/blog/best-dubai-activities/?$ https://yellodae.com/dubai/destination-guides/best-dubai-activities/
+RedirectMatch 301 ^/blog/airport-transfer-booking-dubai/?$ https://yellodae.com/dubai/destination-guides/airport-transfer-booking-dubai/
+RedirectMatch 301 ^/blog/desert-safari-deals-dubai/?$ https://yellodae.com/dubai/destination-guides/desert-safari-deals-dubai/
+RedirectMatch 301 ^/blog/dubai-marina-cruise/?$ https://yellodae.com/dubai/destination-guides/dubai-marina-cruise/
+RedirectMatch 301 ^/blog/burj-khalifa-tickets-dubai/?$ https://yellodae.com/dubai/destination-guides/burj-khalifa-tickets-dubai/
+RedirectMatch 301 ^/blog/dubai-shopping-tours/?$ https://yellodae.com/dubai/destination-guides/dubai-shopping-tours/
+RedirectMatch 301 ^/blog/dubai-food-experiences/?$ https://yellodae.com/dubai/destination-guides/dubai-food-experiences/
+RedirectMatch 301 ^/blog/dubai-desert-safari-new-attractions-guide/?$ https://yellodae.com/dubai/destination-guides/dubai-desert-safari-new-attractions-guide/
 
 # City activity listing pages moved to -activities slugs (301)
-RedirectMatch 301 ^/thailand/bangkok/?$ /thailand/bangkok-activities/
-RedirectMatch 301 ^/thailand/pattaya/?$ /thailand/pattaya-activities/
-RedirectMatch 301 ^/thailand/phuket/?$ /thailand/phuket-activities/
-RedirectMatch 301 ^/thailand/krabi/?$ /thailand/krabi-activities/
-RedirectMatch 301 ^/thailand/koh-samui/?$ /thailand/koh-samui-activities/
-RedirectMatch 301 ^/thailand/chiang-mai/?$ /thailand/chiang-mai-activities/
-RedirectMatch 301 ^/dubai/?$ /dubai-activities/
-RedirectMatch 301 ^/singapore/?$ /singapore-activities/
+RedirectMatch 301 ^/thailand/bangkok/?$ https://yellodae.com/thailand/bangkok-activities/
+RedirectMatch 301 ^/thailand/pattaya/?$ https://yellodae.com/thailand/pattaya-activities/
+RedirectMatch 301 ^/thailand/phuket/?$ https://yellodae.com/thailand/phuket-activities/
+RedirectMatch 301 ^/thailand/krabi/?$ https://yellodae.com/thailand/krabi-activities/
+RedirectMatch 301 ^/thailand/koh-samui/?$ https://yellodae.com/thailand/koh-samui-activities/
+RedirectMatch 301 ^/thailand/chiang-mai/?$ https://yellodae.com/thailand/chiang-mai-activities/
+RedirectMatch 301 ^/dubai/?$ https://yellodae.com/dubai-activities/
+RedirectMatch 301 ^/singapore/?$ https://yellodae.com/singapore-activities/
 
 # Activity detail pages moved under -activities city slugs (301)
-RedirectMatch 301 ^/dubai/abu-dhabi-city-tour/?$ /dubai-activities/abu-dhabi-city-tour/
-RedirectMatch 301 ^/dubai/abu-dhabi-ferrari-world/?$ /dubai-activities/abu-dhabi-ferrari-world/
-RedirectMatch 301 ^/dubai/aquarium-penguin/?$ /dubai-activities/aquarium-penguin/
-RedirectMatch 301 ^/dubai/atlantis-aquaventure/?$ /dubai-activities/atlantis-aquaventure/
-RedirectMatch 301 ^/dubai/burj-khalifa-non-prime/?$ /dubai-activities/burj-khalifa-non-prime/
-RedirectMatch 301 ^/dubai/burj-khalifa-prime/?$ /dubai-activities/burj-khalifa-prime/
-RedirectMatch 301 ^/dubai/city-tour-mall/?$ /dubai-activities/dubai-city-tour-with-dubai-mall/
-RedirectMatch 301 ^/dubai-activities/city-tour-mall/?$ /dubai-activities/dubai-city-tour-with-dubai-mall/
-RedirectMatch 301 ^/dubai/city-tour/?$ /dubai-activities/city-tour/
-RedirectMatch 301 ^/dubai/desert-safari-sharing/?$ /dubai-activities/desert-safari-sharing/
-RedirectMatch 301 ^/dubai/desert-safari-shisha/?$ /dubai-activities/desert-safari-shisha/
-RedirectMatch 301 ^/dubai/desert-safari/?$ /dubai-activities/desert-safari/
-RedirectMatch 301 ^/dubai/dhow-cruise-creek-lower-deck/?$ /dubai-activities/dhow-cruise-creek-lower-deck/
-RedirectMatch 301 ^/dubai/dhow-cruise-creek-upper-deck/?$ /dubai-activities/dhow-cruise-creek-upper-deck/
-RedirectMatch 301 ^/dubai/dhow-cruise-marina-lower-deck/?$ /dubai-activities/dhow-cruise-marina-lower-deck/
-RedirectMatch 301 ^/dubai/dhow-cruise-marina-upper-deck/?$ /dubai-activities/dhow-cruise-marina-upper-deck/
-RedirectMatch 301 ^/dubai/dhow-cruise/?$ /dubai-activities/dhow-cruise/
-RedirectMatch 301 ^/dubai/dolphin-show/?$ /dubai-activities/dolphin-show/
-RedirectMatch 301 ^/dubai/fountain-show/?$ /dubai-activities/fountain-show/
-RedirectMatch 301 ^/dubai/global-village/?$ /dubai-activities/global-village/
-RedirectMatch 301 ^/dubai/miracle-garden/?$ /dubai-activities/miracle-garden/
-RedirectMatch 301 ^/singapore/adventure-cove-waterpark-tickets/?$ /singapore-activities/adventure-cove-waterpark-tickets/
-RedirectMatch 301 ^/singapore/big-bus-hop-on-hop-off-singapore-city-tour/?$ /singapore-activities/big-bus-hop-on-hop-off-singapore-city-tour/
-RedirectMatch 301 ^/singapore/big-bus-night-city-tour-singapore/?$ /singapore-activities/big-bus-night-city-tour-singapore/
-RedirectMatch 301 ^/singapore/gardens-by-the-bay-tickets-and-transfers/?$ /singapore-activities/gardens-by-the-bay-tickets-and-transfers/
-RedirectMatch 301 ^/singapore/night-safari-dinner/?$ /singapore-activities/night-safari-dinner/
-RedirectMatch 301 ^/singapore/night-safari-singapore-tickets-and-transfers/?$ /singapore-activities/night-safari-singapore-tickets-and-transfers/
-RedirectMatch 301 ^/singapore/rainforest-wild-asia-tickets/?$ /singapore-activities/rainforest-wild-asia-tickets/
-RedirectMatch 301 ^/singapore/river-wonders-singapore-tickets/?$ /singapore-activities/river-wonders-singapore-tickets/
-RedirectMatch 301 ^/singapore/sentosa-4d-3-rides/?$ /singapore-activities/sentosa-4d-3-rides/
-RedirectMatch 301 ^/singapore/sentosa-4d-adventureland-tickets/?$ /singapore-activities/sentosa-4d-adventureland-tickets/
-RedirectMatch 301 ^/singapore/sentosa-cable-car-tickets-and-transfers/?$ /singapore-activities/sentosa-cable-car-tickets-and-transfers/
-RedirectMatch 301 ^/singapore/sentosa-island/?$ /singapore-activities/sentosa-island/
-RedirectMatch 301 ^/singapore/singapore-city-tour/?$ /singapore-activities/singapore-city-tour/
-RedirectMatch 301 ^/singapore/singapore-flyer-tickets-and-transfers/?$ /singapore-activities/singapore-flyer-tickets-and-transfers/
-RedirectMatch 301 ^/singapore/singapore-river-cruise-tickets-and-transfers/?$ /singapore-activities/singapore-river-cruise-tickets-and-transfers/
-RedirectMatch 301 ^/singapore/singapore-zoo-tickets/?$ /singapore-activities/singapore-zoo-tickets/
-RedirectMatch 301 ^/singapore/skyhelix-sentosa-tickets/?$ /singapore-activities/skyhelix-sentosa-tickets/
-RedirectMatch 301 ^/singapore/universal-studios-singapore-tickets-and-transfers/?$ /singapore-activities/universal-studios-singapore-tickets-and-transfers/
-RedirectMatch 301 ^/singapore/universal-studios-singapore-weekend-tickets/?$ /singapore-activities/universal-studios-singapore-weekend-tickets/
-RedirectMatch 301 ^/singapore/wings-of-time-show-sentosa-tickets/?$ /singapore-activities/wings-of-time-show-sentosa-tickets/
-RedirectMatch 301 ^/thailand/bangkok/ayutthaya-day-tour-from-bangkok/?$ /thailand/bangkok-activities/ayutthaya-day-tour-from-bangkok/
-RedirectMatch 301 ^/thailand/bangkok/ayutthaya-sunset-river-cruise/?$ /thailand/bangkok-activities/ayutthaya-sunset-river-cruise/
-RedirectMatch 301 ^/thailand/bangkok/baiyoke-buffet/?$ /thailand/bangkok-activities/baiyoke-buffet/
-RedirectMatch 301 ^/thailand/bangkok/bangkok-hotel-to-hotel-transfer-4-hours/?$ /thailand/bangkok-activities/bangkok-hotel-to-hotel-transfer-4-hours/
-RedirectMatch 301 ^/thailand/bangkok/chao-phraya-princess-dinner-cruise-with-transfer/?$ /thailand/bangkok-activities/chao-phraya-princess-dinner-cruise-with-transfer/
-RedirectMatch 301 ^/thailand/bangkok/chao-phraya-princess-dinner-cruise/?$ /thailand/bangkok-activities/chao-phraya-princess-dinner-cruise/
-RedirectMatch 301 ^/thailand/bangkok/chao-phraya-princess-valentine-dinner-cruise/?$ /thailand/bangkok-activities/chao-phraya-princess-valentine-dinner-cruise/
-RedirectMatch 301 ^/thailand/bangkok/chao-phraya-river-boat-bangkok-city-tour/?$ /thailand/bangkok-activities/chao-phraya-river-boat-bangkok-city-tour/
-RedirectMatch 301 ^/thailand/bangkok/dolphin-show/?$ /thailand/bangkok-activities/dolphin-show/
-RedirectMatch 301 ^/thailand/bangkok/dream-world-bangkok-tickets/?$ /thailand/bangkok-activities/dream-world-bangkok-tickets/
-RedirectMatch 301 ^/thailand/bangkok/gems-gallery-bangkok-tickets/?$ /thailand/bangkok-activities/gems-gallery-bangkok-tickets/
-RedirectMatch 301 ^/thailand/bangkok/golden-buddha-marble-temple-bangkok-city-tour/?$ /thailand/bangkok-activities/golden-buddha-marble-temple-bangkok-city-tour/
-RedirectMatch 301 ^/thailand/bangkok/grand-palace-wat-phra-kaew-tour/?$ /thailand/bangkok-activities/grand-palace-wat-phra-kaew-tour/
-RedirectMatch 301 ^/thailand/bangkok/maeklong-floating-market-tour/?$ /thailand/bangkok-activities/maeklong-floating-market-tour/
-RedirectMatch 301 ^/thailand/bangkok/mahanakhon-skywalk-tickets/?$ /thailand/bangkok-activities/mahanakhon-skywalk-tickets/
-RedirectMatch 301 ^/thailand/bangkok/safari-world/?$ /thailand/bangkok-activities/safari-world/
-RedirectMatch 301 ^/thailand/bangkok/sea-life-madame-tussauds-tickets/?$ /thailand/bangkok-activities/sea-life-madame-tussauds-tickets/
-RedirectMatch 301 ^/thailand/bangkok/thai-massage-spa-deals-bangkok/?$ /thailand/bangkok-activities/thai-massage-spa-deals-bangkok/
-RedirectMatch 301 ^/thailand/bangkok/three-temples-bangkok-city-tour-with-transfer/?$ /thailand/bangkok-activities/three-temples-bangkok-city-tour-with-transfer/
-RedirectMatch 301 ^/thailand/bangkok/tuk-tuk-night-tour-bangkok/?$ /thailand/bangkok-activities/tuk-tuk-night-tour-bangkok/
-RedirectMatch 301 ^/thailand/bangkok/viva-alangka-dinner-cruise/?$ /thailand/bangkok-activities/viva-alangka-dinner-cruise/
-RedirectMatch 301 ^/thailand/bangkok/wat-arun-chinatown-tour/?$ /thailand/bangkok-activities/wat-arun-chinatown-tour/
-RedirectMatch 301 ^/thailand/bangkok/wat-arun-wat-pho-golden-buddha-tour/?$ /thailand/bangkok-activities/wat-arun-wat-pho-golden-buddha-tour/
-RedirectMatch 301 ^/thailand/chiang-mai/chiang-rai-golden-triangle-long-neck-tribe-day-trip/?$ /thailand/chiang-mai-activities/chiang-rai-golden-triangle-long-neck-tribe-day-trip/
-RedirectMatch 301 ^/thailand/chiang-mai/city-temple-tour-doi-suthep-chedi-luang-pha-lat-with-transfer/?$ /thailand/chiang-mai-activities/city-temple-tour-doi-suthep-chedi-luang-pha-lat-with-transfer/
-RedirectMatch 301 ^/thailand/chiang-mai/doi-inthanon-national-park-full-day-tour/?$ /thailand/chiang-mai-activities/doi-inthanon-national-park-full-day-tour/
-RedirectMatch 301 ^/thailand/koh-samui/full-moon-party-koh-phangan-with-transfer/?$ /thailand/koh-samui-activities/full-moon-party-koh-phangan-with-transfer/
-RedirectMatch 301 ^/thailand/koh-samui/white-orchid-river-cruise-loy-krathong-festival/?$ /thailand/koh-samui-activities/white-orchid-river-cruise-loy-krathong-festival/
-RedirectMatch 301 ^/thailand/krabi/4-island-tour-longtail-boat-no-park-fee-with-transfer/?$ /thailand/krabi-activities/4-island-tour-longtail-boat-no-park-fee-with-transfer/
-RedirectMatch 301 ^/thailand/krabi/4-island-tour-longtail-boat-with-transfer/?$ /thailand/krabi-activities/4-island-tour-longtail-boat-with-transfer/
-RedirectMatch 301 ^/thailand/krabi/4-island-tour-speedboat-with-transfer/?$ /thailand/krabi-activities/4-island-tour-speedboat-with-transfer/
-RedirectMatch 301 ^/thailand/krabi/7-islands-tour-longtail-boat-with-transfer/?$ /thailand/krabi-activities/7-islands-tour-longtail-boat-with-transfer/
-RedirectMatch 301 ^/thailand/krabi/7-islands-tour-speedboat-with-transfer/?$ /thailand/krabi-activities/7-islands-tour-speedboat-with-transfer/
-RedirectMatch 301 ^/thailand/krabi/full-day-emerald-pool-hot-springs-tiger-temple-tour-with-transfer/?$ /thailand/krabi-activities/full-day-emerald-pool-hot-springs-tiger-temple-tour-with-transfer/
-RedirectMatch 301 ^/thailand/krabi/hong-island-tour-longtail-boat-with-transfer/?$ /thailand/krabi-activities/hong-island-tour-longtail-boat-with-transfer/
-RedirectMatch 301 ^/thailand/krabi/hong-island-tour-speedboat-with-transfer/?$ /thailand/krabi-activities/hong-island-tour-speedboat-with-transfer/
-RedirectMatch 301 ^/thailand/krabi/james-bond-island/?$ /thailand/krabi-activities/james-bond-island/
-RedirectMatch 301 ^/thailand/krabi/phi-phi-island-tour-from-krabi-with-transfer/?$ /thailand/krabi-activities/phi-phi-island-tour-from-krabi-with-transfer/
-RedirectMatch 301 ^/thailand/pattaya/69-show-pattaya-with-transfer/?$ /thailand/pattaya-activities/69-show-pattaya-with-transfer/
-RedirectMatch 301 ^/thailand/pattaya/79-show-pattaya-with-transfer/?$ /thailand/pattaya-activities/79-show-pattaya-with-transfer/
-RedirectMatch 301 ^/thailand/pattaya/89-show-pattaya-with-transfer/?$ /thailand/pattaya-activities/89-show-pattaya-with-transfer/
-RedirectMatch 301 ^/thailand/pattaya/99-show-pattaya-big-eye-with-transfer/?$ /thailand/pattaya-activities/99-show-pattaya-big-eye-with-transfer/
-RedirectMatch 301 ^/thailand/pattaya/alcazar-cabaret-show-with-transfer/?$ /thailand/pattaya-activities/alcazar-cabaret-show-with-transfer/
-RedirectMatch 301 ^/thailand/pattaya/big-buddha-gems-gallery-tour/?$ /thailand/pattaya-activities/big-buddha-gems-gallery-tour/
-RedirectMatch 301 ^/thailand/pattaya/coral-island-tour-with-transfer-and-indian-lunch/?$ /thailand/pattaya-activities/coral-island-tour-with-transfer-and-indian-lunch/
-RedirectMatch 301 ^/thailand/pattaya/muay-thai-boxing-show-pattaya/?$ /thailand/pattaya-activities/muay-thai-boxing-show-pattaya/
-RedirectMatch 301 ^/thailand/pattaya/nong-nooch-tropical-garden-tickets/?$ /thailand/pattaya-activities/nong-nooch-tropical-garden-tickets/
-RedirectMatch 301 ^/thailand/pattaya/pattaya-dolphinarium-show-tickets/?$ /thailand/pattaya-activities/pattaya-dolphinarium-show-tickets/
-RedirectMatch 301 ^/thailand/pattaya/pattaya-floating-market-guided-tour/?$ /thailand/pattaya-activities/pattaya-floating-market-guided-tour/
-RedirectMatch 301 ^/thailand/pattaya/pattaya-floating-market-tour/?$ /thailand/pattaya-activities/pattaya-floating-market-tour/
-RedirectMatch 301 ^/thailand/pattaya/pattaya-nightlife-walking-tour/?$ /thailand/pattaya-activities/pattaya-nightlife-walking-tour/
-RedirectMatch 301 ^/thailand/pattaya/pattaya-pub-crawl-night-tour/?$ /thailand/pattaya-activities/pattaya-pub-crawl-night-tour/
-RedirectMatch 301 ^/thailand/phuket/carnival-magic-show-tickets-with-transfer/?$ /thailand/phuket-activities/carnival-magic-show-tickets-with-transfer/
-RedirectMatch 301 ^/thailand/phuket/dolphin-show-phuket-with-transfer/?$ /thailand/phuket-activities/dolphin-show-phuket-with-transfer/
-RedirectMatch 301 ^/thailand/phuket/elephant-safari/?$ /thailand/phuket-activities/elephant-safari/
-RedirectMatch 301 ^/thailand/phuket/full-day-phi-phi-island-tour-with-transfer/?$ /thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/
-RedirectMatch 301 ^/thailand/phuket/james-bond-island-sea-canoe-tour-with-transfer/?$ /thailand/phuket-activities/james-bond-island-sea-canoe-tour-with-transfer/
-RedirectMatch 301 ^/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer/?$ /thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/
-RedirectMatch 301 ^/thailand/phuket/muslim-friendly-tour/?$ /thailand/phuket-activities/muslim-friendly-tour/
-RedirectMatch 301 ^/thailand/phuket/phi-phi-island-big-boat-tour-with-transfer/?$ /thailand/phuket-activities/phi-phi-island-big-boat-tour-with-transfer/
-RedirectMatch 301 ^/thailand/phuket/phi-phi-island-premium-speedboat-tour-with-transfer/?$ /thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/
-RedirectMatch 301 ^/thailand/phuket/phi-phi-maya-bay-khai-island-speedboat-tour-with-transfer/?$ /thailand/phuket-activities/phi-phi-maya-bay-khai-island-speedboat-tour-with-transfer/
-RedirectMatch 301 ^/thailand/phuket/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/?$ /thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/
-RedirectMatch 301 ^/thailand/phuket/phuket-hotel-to-hotel-transfer-4-hours/?$ /thailand/phuket-activities/phuket-hotel-to-hotel-transfer-4-hours/
-RedirectMatch 301 ^/thailand/phuket/phuket-night-market-tour-with-transfer/?$ /thailand/phuket-activities/phuket-night-market-tour-with-transfer/
-RedirectMatch 301 ^/thailand/phuket/simon-cabaret-show-with-transfer/?$ /thailand/phuket-activities/simon-cabaret-show-with-transfer/
-RedirectMatch 301 ^/thailand/phuket/tiger-kingdom-atv-experience-phuket-with-transfer/?$ /thailand/phuket-activities/tiger-kingdom-atv-experience-phuket-with-transfer/
-RedirectMatch 301 ^/thailand/bangkok/chao-phraya-princess-dinner-cruise-with-private-transfer/?$ /thailand/bangkok-activities/chao-phraya-princess-dinner-cruise-with-private-transfer/
+RedirectMatch 301 ^/dubai/abu-dhabi-city-tour/?$ https://yellodae.com/dubai-activities/abu-dhabi-city-tour/
+RedirectMatch 301 ^/dubai/abu-dhabi-ferrari-world/?$ https://yellodae.com/dubai-activities/abu-dhabi-ferrari-world/
+RedirectMatch 301 ^/dubai/aquarium-penguin/?$ https://yellodae.com/dubai-activities/aquarium-penguin/
+RedirectMatch 301 ^/dubai/atlantis-aquaventure/?$ https://yellodae.com/dubai-activities/atlantis-aquaventure/
+RedirectMatch 301 ^/dubai/burj-khalifa-non-prime/?$ https://yellodae.com/dubai-activities/burj-khalifa-non-prime/
+RedirectMatch 301 ^/dubai/burj-khalifa-prime/?$ https://yellodae.com/dubai-activities/burj-khalifa-prime/
+RedirectMatch 301 ^/dubai/city-tour-mall/?$ https://yellodae.com/dubai-activities/dubai-city-tour-with-dubai-mall/
+RedirectMatch 301 ^/dubai-activities/city-tour-mall/?$ https://yellodae.com/dubai-activities/dubai-city-tour-with-dubai-mall/
+RedirectMatch 301 ^/dubai/city-tour/?$ https://yellodae.com/dubai-activities/city-tour/
+RedirectMatch 301 ^/dubai/desert-safari-sharing/?$ https://yellodae.com/dubai-activities/desert-safari-sharing/
+RedirectMatch 301 ^/dubai/desert-safari-shisha/?$ https://yellodae.com/dubai-activities/desert-safari-shisha/
+RedirectMatch 301 ^/dubai/desert-safari/?$ https://yellodae.com/dubai/destination-guides/dubai-desert-safari-new-attractions-guide/
+RedirectMatch 301 ^/dubai-activities/desert-safari/?$ https://yellodae.com/dubai/destination-guides/dubai-desert-safari-new-attractions-guide/
+RedirectMatch 301 ^/dubai/dhow-cruise-creek-lower-deck/?$ https://yellodae.com/dubai-activities/dhow-cruise-creek-lower-deck/
+RedirectMatch 301 ^/dubai/dhow-cruise-creek-upper-deck/?$ https://yellodae.com/dubai-activities/dhow-cruise-creek-upper-deck/
+RedirectMatch 301 ^/dubai/dhow-cruise-marina-lower-deck/?$ https://yellodae.com/dubai-activities/dhow-cruise-marina-lower-deck/
+RedirectMatch 301 ^/dubai/dhow-cruise-marina-upper-deck/?$ https://yellodae.com/dubai-activities/dhow-cruise-marina-upper-deck/
+RedirectMatch 301 ^/dubai/dhow-cruise/?$ https://yellodae.com/dubai-activities/dhow-cruise/
+RedirectMatch 301 ^/dubai/dolphin-show/?$ https://yellodae.com/dubai-activities/dolphin-show/
+RedirectMatch 301 ^/dubai/fountain-show/?$ https://yellodae.com/dubai-activities/fountain-show/
+RedirectMatch 301 ^/dubai/global-village/?$ https://yellodae.com/dubai-activities/global-village/
+RedirectMatch 301 ^/dubai/miracle-garden/?$ https://yellodae.com/dubai-activities/miracle-garden/
+RedirectMatch 301 ^/singapore/adventure-cove-waterpark-tickets/?$ https://yellodae.com/singapore-activities/adventure-cove-waterpark-tickets/
+RedirectMatch 301 ^/singapore/big-bus-hop-on-hop-off-singapore-city-tour/?$ https://yellodae.com/singapore-activities/big-bus-hop-on-hop-off-singapore-city-tour/
+RedirectMatch 301 ^/singapore/big-bus-night-city-tour-singapore/?$ https://yellodae.com/singapore-activities/big-bus-night-city-tour-singapore/
+RedirectMatch 301 ^/singapore/gardens-by-the-bay-tickets-and-transfers/?$ https://yellodae.com/singapore-activities/gardens-by-the-bay-tickets-and-transfers/
+RedirectMatch 301 ^/singapore/night-safari-dinner/?$ https://yellodae.com/singapore-activities/night-safari-dinner/
+RedirectMatch 301 ^/singapore/night-safari-singapore-tickets-and-transfers/?$ https://yellodae.com/singapore-activities/night-safari-singapore-tickets-and-transfers/
+RedirectMatch 301 ^/singapore/rainforest-wild-asia-tickets/?$ https://yellodae.com/singapore-activities/rainforest-wild-asia-tickets/
+RedirectMatch 301 ^/singapore/river-wonders-singapore-tickets/?$ https://yellodae.com/singapore-activities/river-wonders-singapore-tickets/
+RedirectMatch 301 ^/singapore/sentosa-4d-3-rides/?$ https://yellodae.com/singapore-activities/sentosa-4d-3-rides/
+RedirectMatch 301 ^/singapore/sentosa-4d-adventureland-tickets/?$ https://yellodae.com/singapore-activities/sentosa-4d-adventureland-tickets/
+RedirectMatch 301 ^/singapore/sentosa-cable-car-tickets-and-transfers/?$ https://yellodae.com/singapore-activities/sentosa-cable-car-tickets-and-transfers/
+RedirectMatch 301 ^/singapore/sentosa-island/?$ https://yellodae.com/singapore-activities/sentosa-island/
+RedirectMatch 301 ^/singapore/singapore-city-tour/?$ https://yellodae.com/singapore-activities/singapore-city-tour/
+RedirectMatch 301 ^/singapore/singapore-flyer-tickets-and-transfers/?$ https://yellodae.com/singapore-activities/singapore-flyer-tickets-and-transfers/
+RedirectMatch 301 ^/singapore/singapore-river-cruise-tickets-and-transfers/?$ https://yellodae.com/singapore-activities/singapore-river-cruise-tickets-and-transfers/
+RedirectMatch 301 ^/singapore/singapore-zoo-tickets/?$ https://yellodae.com/singapore-activities/singapore-zoo-tickets/
+RedirectMatch 301 ^/singapore/skyhelix-sentosa-tickets/?$ https://yellodae.com/singapore-activities/skyhelix-sentosa-tickets/
+RedirectMatch 301 ^/singapore/universal-studios-singapore-tickets-and-transfers/?$ https://yellodae.com/singapore-activities/universal-studios-singapore-tickets-and-transfers/
+RedirectMatch 301 ^/singapore/universal-studios-singapore-weekend-tickets/?$ https://yellodae.com/singapore-activities/universal-studios-singapore-weekend-tickets/
+RedirectMatch 301 ^/singapore/wings-of-time-show-sentosa-tickets/?$ https://yellodae.com/singapore-activities/wings-of-time-show-sentosa-tickets/
+RedirectMatch 301 ^/thailand/bangkok/ayutthaya-day-tour-from-bangkok/?$ https://yellodae.com/thailand/bangkok-activities/ayutthaya-day-tour-from-bangkok/
+RedirectMatch 301 ^/thailand/bangkok/ayutthaya-sunset-river-cruise/?$ https://yellodae.com/thailand/bangkok-activities/ayutthaya-sunset-river-cruise/
+RedirectMatch 301 ^/thailand/bangkok/baiyoke-buffet/?$ https://yellodae.com/thailand/bangkok-activities/baiyoke-buffet/
+RedirectMatch 301 ^/thailand/bangkok/bangkok-hotel-to-hotel-transfer-4-hours/?$ https://yellodae.com/thailand/bangkok-activities/bangkok-hotel-to-hotel-transfer-4-hours/
+RedirectMatch 301 ^/thailand/bangkok/chao-phraya-princess-dinner-cruise-with-transfer/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-dinner-cruise-with-transfer/
+RedirectMatch 301 ^/thailand/bangkok/chao-phraya-princess-dinner-cruise/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-dinner-cruise/
+RedirectMatch 301 ^/thailand/bangkok/chao-phraya-princess-valentine-dinner-cruise/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-valentine-dinner-cruise/
+RedirectMatch 301 ^/thailand/bangkok/chao-phraya-river-boat-bangkok-city-tour/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-river-boat-bangkok-city-tour/
+RedirectMatch 301 ^/thailand/bangkok/dolphin-show/?$ https://yellodae.com/thailand/bangkok-activities/dolphin-show/
+RedirectMatch 301 ^/thailand/bangkok/dream-world-bangkok-tickets/?$ https://yellodae.com/thailand/bangkok-activities/dream-world-bangkok-tickets/
+RedirectMatch 301 ^/thailand/bangkok/gems-gallery-bangkok-tickets/?$ https://yellodae.com/thailand/bangkok-activities/gems-gallery-bangkok-tickets/
+RedirectMatch 301 ^/thailand/bangkok/golden-buddha-marble-temple-bangkok-city-tour/?$ https://yellodae.com/thailand/bangkok-activities/golden-buddha-marble-temple-bangkok-city-tour/
+RedirectMatch 301 ^/thailand/bangkok/grand-palace-wat-phra-kaew-tour/?$ https://yellodae.com/thailand/bangkok-activities/grand-palace-wat-phra-kaew-tour/
+RedirectMatch 301 ^/thailand/bangkok/maeklong-floating-market-tour/?$ https://yellodae.com/thailand/bangkok-activities/maeklong-floating-market-tour/
+RedirectMatch 301 ^/thailand/bangkok/mahanakhon-skywalk-tickets/?$ https://yellodae.com/thailand/bangkok-activities/mahanakhon-skywalk-tickets/
+RedirectMatch 301 ^/thailand/bangkok/safari-world/?$ https://yellodae.com/thailand/bangkok-activities/safari-world/
+RedirectMatch 301 ^/thailand/bangkok/sea-life-madame-tussauds-tickets/?$ https://yellodae.com/thailand/bangkok-activities/sea-life-madame-tussauds-tickets/
+RedirectMatch 301 ^/thailand/bangkok/thai-massage-spa-deals-bangkok/?$ https://yellodae.com/thailand/bangkok-activities/thai-massage-spa-deals-bangkok/
+RedirectMatch 301 ^/thailand/bangkok/three-temples-bangkok-city-tour-with-transfer/?$ https://yellodae.com/thailand/bangkok-activities/three-temples-bangkok-city-tour-with-transfer/
+RedirectMatch 301 ^/thailand/bangkok/tuk-tuk-night-tour-bangkok/?$ https://yellodae.com/thailand/bangkok-activities/tuk-tuk-night-tour-bangkok/
+RedirectMatch 301 ^/thailand/bangkok/viva-alangka-dinner-cruise/?$ https://yellodae.com/thailand/bangkok-activities/viva-alangka-dinner-cruise/
+RedirectMatch 301 ^/thailand/bangkok/wat-arun-chinatown-tour/?$ https://yellodae.com/thailand/bangkok-activities/wat-arun-chinatown-tour/
+RedirectMatch 301 ^/thailand/bangkok/wat-arun-wat-pho-golden-buddha-tour/?$ https://yellodae.com/thailand/bangkok-activities/wat-arun-wat-pho-golden-buddha-tour/
+RedirectMatch 301 ^/thailand/chiang-mai/chiang-rai-golden-triangle-long-neck-tribe-day-trip/?$ https://yellodae.com/thailand/chiang-mai-activities/chiang-rai-golden-triangle-long-neck-tribe-day-trip/
+RedirectMatch 301 ^/thailand/chiang-mai/city-temple-tour-doi-suthep-chedi-luang-pha-lat-with-transfer/?$ https://yellodae.com/thailand/chiang-mai-activities/city-temple-tour-doi-suthep-chedi-luang-pha-lat-with-transfer/
+RedirectMatch 301 ^/thailand/chiang-mai/doi-inthanon-national-park-full-day-tour/?$ https://yellodae.com/thailand/chiang-mai-activities/doi-inthanon-national-park-full-day-tour/
+RedirectMatch 301 ^/thailand/koh-samui/full-moon-party-koh-phangan-with-transfer/?$ https://yellodae.com/thailand/koh-samui-activities/full-moon-party-koh-phangan-with-transfer/
+RedirectMatch 301 ^/thailand/koh-samui/white-orchid-river-cruise-loy-krathong-festival/?$ https://yellodae.com/thailand/koh-samui-activities/white-orchid-river-cruise-loy-krathong-festival/
+RedirectMatch 301 ^/thailand/krabi/4-island-tour-longtail-boat-no-park-fee-with-transfer/?$ https://yellodae.com/thailand/krabi-activities/4-island-tour-longtail-boat-no-park-fee-with-transfer/
+RedirectMatch 301 ^/thailand/krabi/4-island-tour-longtail-boat-with-transfer/?$ https://yellodae.com/thailand/krabi-activities/4-island-tour-longtail-boat-with-transfer/
+RedirectMatch 301 ^/thailand/krabi/4-island-tour-speedboat-with-transfer/?$ https://yellodae.com/thailand/krabi-activities/4-island-tour-speedboat-with-transfer/
+RedirectMatch 301 ^/thailand/krabi/7-islands-tour-longtail-boat-with-transfer/?$ https://yellodae.com/thailand/krabi-activities/7-islands-tour-longtail-boat-with-transfer/
+RedirectMatch 301 ^/thailand/krabi/7-islands-tour-speedboat-with-transfer/?$ https://yellodae.com/thailand/krabi-activities/7-islands-tour-speedboat-with-transfer/
+RedirectMatch 301 ^/thailand/krabi/full-day-emerald-pool-hot-springs-tiger-temple-tour-with-transfer/?$ https://yellodae.com/thailand/krabi-activities/full-day-emerald-pool-hot-springs-tiger-temple-tour-with-transfer/
+RedirectMatch 301 ^/thailand/krabi/hong-island-tour-longtail-boat-with-transfer/?$ https://yellodae.com/thailand/krabi-activities/hong-island-tour-longtail-boat-with-transfer/
+RedirectMatch 301 ^/thailand/krabi/hong-island-tour-speedboat-with-transfer/?$ https://yellodae.com/thailand/krabi-activities/hong-island-tour-speedboat-with-transfer/
+RedirectMatch 301 ^/thailand/krabi/james-bond-island/?$ https://yellodae.com/thailand/krabi-activities/james-bond-island/
+RedirectMatch 301 ^/thailand/krabi/phi-phi-island-tour-from-krabi-with-transfer/?$ https://yellodae.com/thailand/krabi-activities/phi-phi-island-tour-from-krabi-with-transfer/
+RedirectMatch 301 ^/thailand/pattaya/69-show-pattaya-with-transfer/?$ https://yellodae.com/thailand/pattaya-activities/69-show-pattaya-with-transfer/
+RedirectMatch 301 ^/thailand/pattaya/79-show-pattaya-with-transfer/?$ https://yellodae.com/thailand/pattaya-activities/79-show-pattaya-with-transfer/
+RedirectMatch 301 ^/thailand/pattaya/89-show-pattaya-with-transfer/?$ https://yellodae.com/thailand/pattaya-activities/89-show-pattaya-with-transfer/
+RedirectMatch 301 ^/thailand/pattaya/99-show-pattaya-big-eye-with-transfer/?$ https://yellodae.com/thailand/pattaya-activities/99-show-pattaya-big-eye-with-transfer/
+RedirectMatch 301 ^/thailand/pattaya/alcazar-cabaret-show-with-transfer/?$ https://yellodae.com/thailand/pattaya-activities/alcazar-cabaret-show-with-transfer/
+RedirectMatch 301 ^/thailand/pattaya/big-buddha-gems-gallery-tour/?$ https://yellodae.com/thailand/pattaya-activities/big-buddha-gems-gallery-tour/
+RedirectMatch 301 ^/thailand/pattaya/coral-island-tour-with-transfer-and-indian-lunch/?$ https://yellodae.com/thailand/pattaya-activities/coral-island-tour-with-transfer-and-indian-lunch/
+RedirectMatch 301 ^/thailand/pattaya/muay-thai-boxing-show-pattaya/?$ https://yellodae.com/thailand/pattaya-activities/muay-thai-boxing-show-pattaya/
+RedirectMatch 301 ^/thailand/pattaya/nong-nooch-tropical-garden-tickets/?$ https://yellodae.com/thailand/pattaya-activities/nong-nooch-tropical-garden-tickets/
+RedirectMatch 301 ^/thailand/pattaya/pattaya-dolphinarium-show-tickets/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-dolphinarium-show-tickets/
+RedirectMatch 301 ^/thailand/pattaya/pattaya-floating-market-guided-tour/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-floating-market-guided-tour/
+RedirectMatch 301 ^/thailand/pattaya/pattaya-floating-market-tour/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-floating-market-tour/
+RedirectMatch 301 ^/thailand/pattaya/pattaya-nightlife-walking-tour/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-nightlife-walking-tour/
+RedirectMatch 301 ^/thailand/pattaya/pattaya-pub-crawl-night-tour/?$ https://yellodae.com/thailand/pattaya-activities/pattaya-pub-crawl-night-tour/
+RedirectMatch 301 ^/thailand/phuket/carnival-magic-show-tickets-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/carnival-magic-show-tickets-with-transfer/
+RedirectMatch 301 ^/thailand/phuket/dolphin-show-phuket-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/dolphin-show-phuket-with-transfer/
+RedirectMatch 301 ^/thailand/phuket/elephant-safari/?$ https://yellodae.com/thailand/phuket-activities/elephant-safari/
+RedirectMatch 301 ^/thailand/phuket/full-day-phi-phi-island-tour-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/
+RedirectMatch 301 ^/thailand/phuket/james-bond-island-sea-canoe-tour-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/james-bond-island-sea-canoe-tour-with-transfer/
+RedirectMatch 301 ^/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/
+RedirectMatch 301 ^/thailand/phuket/muslim-friendly-tour/?$ https://yellodae.com/thailand/phuket-activities/muslim-friendly-tour/
+RedirectMatch 301 ^/thailand/phuket/phi-phi-island-big-boat-tour-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/phi-phi-island-big-boat-tour-with-transfer/
+RedirectMatch 301 ^/thailand/phuket/phi-phi-island-premium-speedboat-tour-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/
+RedirectMatch 301 ^/thailand/phuket/phi-phi-maya-bay-khai-island-speedboat-tour-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/phi-phi-maya-bay-khai-island-speedboat-tour-with-transfer/
+RedirectMatch 301 ^/thailand/phuket/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/
+RedirectMatch 301 ^/thailand/phuket/phuket-hotel-to-hotel-transfer-4-hours/?$ https://yellodae.com/thailand/phuket-activities/phuket-hotel-to-hotel-transfer-4-hours/
+RedirectMatch 301 ^/thailand/phuket/phuket-night-market-tour-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/phuket-night-market-tour-with-transfer/
+RedirectMatch 301 ^/thailand/phuket/simon-cabaret-show-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/simon-cabaret-show-with-transfer/
+RedirectMatch 301 ^/thailand/phuket/tiger-kingdom-atv-experience-phuket-with-transfer/?$ https://yellodae.com/thailand/phuket-activities/tiger-kingdom-atv-experience-phuket-with-transfer/
+RedirectMatch 301 ^/thailand/bangkok/chao-phraya-princess-dinner-cruise-with-private-transfer/?$ https://yellodae.com/thailand/bangkok-activities/chao-phraya-princess-dinner-cruise-with-private-transfer/
 
 # Approved course consolidation and preserved Japan guide destination
-RedirectMatch 301 ^/free-digital-marketing-course-for-businesses/?$ /free-business-course/free-digital-marketing-course-for-businesses/
-RedirectMatch 301 ^/japan/?$ /japan/destination-guides/
+RedirectMatch 301 ^/free-digital-marketing-course-for-businesses/?$ https://yellodae.com/free-business-course/free-digital-marketing-course-for-businesses/
+RedirectMatch 301 ^/japan/?$ https://yellodae.com/japan/destination-guides/
 
-RedirectMatch 301 ^/thailand/pattaya/pattaya-hotel-indra-square-shopping-to-don-mueang-airport-transfer//?$ /thailand/pattaya-transfers/pattaya-hotel-indra-square-shopping-to-don-mueang-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/bangkok-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer//?$ /thailand/bangkok-airport-transfers/bangkok-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/
-RedirectMatch 301 ^/thailand/pattaya/pattaya-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer//?$ /thailand/pattaya-transfers/pattaya-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/bangkok-hotel-two-temple-tour-to-don-mueang-airport-transfer//?$ /thailand/bangkok-airport-transfers/bangkok-hotel-two-temple-tour-to-don-mueang-airport-transfer/
-RedirectMatch 301 ^/thailand/pattaya/pattaya-hotel-two-temple-tour-to-don-mueang-airport-transfer//?$ /thailand/pattaya-transfers/pattaya-hotel-two-temple-tour-to-don-mueang-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/bangkok-hotel-safari-world-to-suvarnabhumi-airport-transfer//?$ /thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-suvarnabhumi-airport-transfer/
-RedirectMatch 301 ^/thailand/pattaya/pattaya-hotel-safari-world-to-suvarnabhumi-airport-transfer//?$ /thailand/pattaya-transfers/pattaya-hotel-safari-world-to-suvarnabhumi-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/suvarnabhumi-airport-tiger-topia-to-pattaya-hotel-transfer//?$ /thailand/pattaya-transfers/suvarnabhumi-airport-tiger-topia-to-pattaya-hotel-transfer/
-RedirectMatch 301 ^/thailand/bangkok/bangkok-hotel-safari-world-to-don-mueang-airport-transfer//?$ /thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-don-mueang-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/don-mueang-airport-tiger-topia-to-pattaya-hotel-transfer//?$ /thailand/pattaya-transfers/don-mueang-airport-tiger-topia-to-pattaya-hotel-transfer/
-RedirectMatch 301 ^/thailand/phuket/phuket-airport-phuket-city-tour-to-phuket-hotel-transfer//?$ /thailand/phuket-airport-transfers/phuket-airport-phuket-city-tour-to-phuket-hotel-transfer/
-RedirectMatch 301 ^/thailand/bangkok/bangkok-hotel-safari-world-to-pattaya-hotel-transfer//?$ /thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-pattaya-hotel-transfer/
-RedirectMatch 301 ^/thailand/bangkok/tiger-topia-sriracha-zoo-to-pattaya-hotel-transfer//?$ /thailand/bangkok-airport-transfers/tiger-topia-sriracha-zoo-to-pattaya-hotel-transfer/
-RedirectMatch 301 ^/thailand/pattaya/pattaya-to-bangkok-city-tour-and-hotel-transfer//?$ /thailand/pattaya-transfers/pattaya-to-bangkok-city-tour-and-hotel-transfer/
-RedirectMatch 301 ^/thailand/bangkok/bangkok-hotel-to-suvarnabhumi-airport-transfer//?$ /thailand/bangkok-airport-transfers/bangkok-hotel-to-suvarnabhumi-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/suvarnabhumi-airport-to-bangkok-hotel-transfer//?$ /thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/
-RedirectMatch 301 ^/thailand/bangkok/suvarnabhumi-airport-to-pattaya-hotel-transfer//?$ /thailand/pattaya-transfers/suvarnabhumi-airport-to-pattaya-hotel-transfer/
-RedirectMatch 301 ^/thailand/pattaya/pattaya-hotel-to-suvarnabhumi-airport-transfer//?$ /thailand/pattaya-transfers/pattaya-hotel-to-suvarnabhumi-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/bangkok-hotel-to-don-mueang-airport-transfer//?$ /thailand/bangkok-airport-transfers/bangkok-hotel-to-don-mueang-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/don-mueang-airport-to-bangkok-hotel-transfer//?$ /thailand/bangkok-airport-transfers/don-mueang-airport-to-bangkok-hotel-transfer/
-RedirectMatch 301 ^/thailand/bangkok/don-mueang-airport-to-pattaya-hotel-transfer//?$ /thailand/pattaya-transfers/don-mueang-airport-to-pattaya-hotel-transfer/
-RedirectMatch 301 ^/thailand/pattaya/pattaya-hotel-to-don-mueang-airport-transfer//?$ /thailand/pattaya-transfers/pattaya-hotel-to-don-mueang-airport-transfer/
-RedirectMatch 301 ^/thailand/bangkok/bangkok-city-tour-to-pattaya-hotel-transfer//?$ /thailand/bangkok-airport-transfers/bangkok-city-tour-to-pattaya-hotel-transfer/
-RedirectMatch 301 ^/thailand/phuket/phuket-city-tour-to-phuket-airport-transfer//?$ /thailand/phuket-airport-transfers/phuket-city-tour-to-phuket-airport-transfer/
-RedirectMatch 301 ^/thailand/pattaya/u-tapao-airport-to-pattaya-hotel-transfer//?$ /thailand/pattaya-transfers/u-tapao-airport-to-pattaya-hotel-transfer/
-RedirectMatch 301 ^/thailand/bangkok/bangkok-hotel-to-pattaya-hotel-transfer//?$ /thailand/bangkok-airport-transfers/bangkok-hotel-to-pattaya-hotel-transfer/
-RedirectMatch 301 ^/thailand/krabi/phuket-city-tour-to-phuket-hotel-transfer//?$ /thailand/krabi-airport-transfers/phuket-city-tour-to-phuket-hotel-transfer/
-RedirectMatch 301 ^/thailand/pattaya/pattaya-hotel-to-bangkok-hotel-transfer//?$ /thailand/pattaya-transfers/pattaya-hotel-to-bangkok-hotel-transfer/
-RedirectMatch 301 ^/thailand/phuket/phuket-city-tour-to-krabi-hotel-transfer//?$ /thailand/phuket-airport-transfers/phuket-city-tour-to-krabi-hotel-transfer/
-RedirectMatch 301 ^/thailand/phuket/krabi-city-tour-to-krabi-hotel-transfer//?$ /thailand/phuket-airport-transfers/krabi-city-tour-to-krabi-hotel-transfer/
-RedirectMatch 301 ^/thailand/phuket/phuket-airport-to-phuket-hotel-transfer//?$ /thailand/phuket-airport-transfers/phuket-airport-to-phuket-hotel-transfer/
-RedirectMatch 301 ^/thailand/phuket/phuket-hotel-to-phuket-airport-transfer//?$ /thailand/phuket-airport-transfers/phuket-hotel-to-phuket-airport-transfer/
-RedirectMatch 301 ^/thailand/krabi/krabi-airport-to-ao-nang-hotel-transfer//?$ /thailand/krabi-airport-transfers/krabi-airport-to-ao-nang-hotel-transfer/
-RedirectMatch 301 ^/thailand/phuket/phuket-airport-to-krabi-hotel-transfer//?$ /thailand/krabi-airport-transfers/phuket-airport-to-krabi-hotel-transfer/
-RedirectMatch 301 ^/thailand/phuket/phuket-hotel-to-krabi-airport-transfer//?$ /thailand/krabi-airport-transfers/phuket-hotel-to-krabi-airport-transfer/
-RedirectMatch 301 ^/thailand/krabi/krabi-airport-to-phuket-hotel-transfer//?$ /thailand/krabi-airport-transfers/krabi-airport-to-phuket-hotel-transfer/
-RedirectMatch 301 ^/thailand/krabi/krabi-hotel-to-phuket-airport-transfer//?$ /thailand/krabi-airport-transfers/krabi-hotel-to-phuket-airport-transfer/
-RedirectMatch 301 ^/thailand/krabi/krabi-hotel-to-krabi-airport-transfer//?$ /thailand/krabi-airport-transfers/krabi-hotel-to-krabi-airport-transfer/
-RedirectMatch 301 ^/thailand/phuket/phuket-hotel-to-krabi-hotel-transfer//?$ /thailand/phuket-airport-transfers/phuket-hotel-to-krabi-hotel-transfer/
-RedirectMatch 301 ^/thailand/krabi/krabi-hotel-to-phuket-hotel-transfer//?$ /thailand/krabi-airport-transfers/krabi-hotel-to-phuket-hotel-transfer/
-RedirectMatch 301 ^/singapore/singapore-airport-night-pickup//?$ /singapore-budget-airport-transfers/singapore-airport-night-pickup/
-RedirectMatch 301 ^/singapore/singapore-airport-dropoff//?$ /singapore-budget-airport-transfers/singapore-airport-dropoff/
-RedirectMatch 301 ^/singapore/singapore-airport-pickup//?$ /singapore-budget-airport-transfers/singapore-airport-pickup/
-RedirectMatch 301 ^/dubai/airport-dropoff-zone1//?$ /dubai-budget-airport-transfers/airport-dropoff-zone1/
-RedirectMatch 301 ^/dubai/airport-dropoff-zone2//?$ /dubai-budget-airport-transfers/airport-dropoff-zone2/
-RedirectMatch 301 ^/dubai/airport-dropoff-zone3//?$ /dubai-budget-airport-transfers/airport-dropoff-zone3/
-RedirectMatch 301 ^/dubai/airport-dropoff-zone4//?$ /dubai-budget-airport-transfers/airport-dropoff-zone4/
-RedirectMatch 301 ^/dubai/airport-dropoff-zone5//?$ /dubai-budget-airport-transfers/airport-dropoff-zone5/
-RedirectMatch 301 ^/dubai/airport-pickup-zone1//?$ /dubai-budget-airport-transfers/airport-pickup-zone1/
-RedirectMatch 301 ^/dubai/airport-pickup-zone2//?$ /dubai-budget-airport-transfers/airport-pickup-zone2/
-RedirectMatch 301 ^/dubai/airport-pickup-zone3//?$ /dubai-budget-airport-transfers/airport-pickup-zone3/
-RedirectMatch 301 ^/dubai/airport-pickup-zone4//?$ /dubai-budget-airport-transfers/airport-pickup-zone4/
-RedirectMatch 301 ^/dubai/airport-pickup-zone5//?$ /dubai-budget-airport-transfers/airport-pickup-zone5/
+RedirectMatch 301 ^/thailand/pattaya/pattaya-hotel-indra-square-shopping-to-don-mueang-airport-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-indra-square-shopping-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/bangkok-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/thailand/pattaya/pattaya-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-two-temple-tour-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/bangkok-hotel-two-temple-tour-to-don-mueang-airport-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-two-temple-tour-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/thailand/pattaya/pattaya-hotel-two-temple-tour-to-don-mueang-airport-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-two-temple-tour-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/bangkok-hotel-safari-world-to-suvarnabhumi-airport-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/thailand/pattaya/pattaya-hotel-safari-world-to-suvarnabhumi-airport-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-safari-world-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/suvarnabhumi-airport-tiger-topia-to-pattaya-hotel-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/suvarnabhumi-airport-tiger-topia-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/thailand/bangkok/bangkok-hotel-safari-world-to-don-mueang-airport-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/don-mueang-airport-tiger-topia-to-pattaya-hotel-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/don-mueang-airport-tiger-topia-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/thailand/phuket/phuket-airport-phuket-city-tour-to-phuket-hotel-transfer/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-airport-phuket-city-tour-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/thailand/bangkok/bangkok-hotel-safari-world-to-pattaya-hotel-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-safari-world-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/thailand/bangkok/tiger-topia-sriracha-zoo-to-pattaya-hotel-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/tiger-topia-sriracha-zoo-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/thailand/pattaya/pattaya-to-bangkok-city-tour-and-hotel-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-to-bangkok-city-tour-and-hotel-transfer/
+RedirectMatch 301 ^/thailand/bangkok/bangkok-hotel-to-suvarnabhumi-airport-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/suvarnabhumi-airport-to-bangkok-hotel-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/
+RedirectMatch 301 ^/thailand/bangkok/suvarnabhumi-airport-to-pattaya-hotel-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/suvarnabhumi-airport-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/thailand/pattaya/pattaya-hotel-to-suvarnabhumi-airport-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-to-suvarnabhumi-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/bangkok-hotel-to-don-mueang-airport-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/don-mueang-airport-to-bangkok-hotel-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/don-mueang-airport-to-bangkok-hotel-transfer/
+RedirectMatch 301 ^/thailand/bangkok/don-mueang-airport-to-pattaya-hotel-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/don-mueang-airport-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/thailand/pattaya/pattaya-hotel-to-don-mueang-airport-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-to-don-mueang-airport-transfer/
+RedirectMatch 301 ^/thailand/bangkok/bangkok-city-tour-to-pattaya-hotel-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-city-tour-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/thailand/phuket/phuket-city-tour-to-phuket-airport-transfer/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-city-tour-to-phuket-airport-transfer/
+RedirectMatch 301 ^/thailand/pattaya/u-tapao-airport-to-pattaya-hotel-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/u-tapao-airport-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/thailand/bangkok/bangkok-hotel-to-pattaya-hotel-transfer/?$ https://yellodae.com/thailand/bangkok-airport-transfers/bangkok-hotel-to-pattaya-hotel-transfer/
+RedirectMatch 301 ^/thailand/krabi/phuket-city-tour-to-phuket-hotel-transfer/?$ https://yellodae.com/thailand/krabi-airport-transfers/phuket-city-tour-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/thailand/pattaya/pattaya-hotel-to-bangkok-hotel-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-to-bangkok-hotel-transfer/
+RedirectMatch 301 ^/thailand/phuket/phuket-city-tour-to-krabi-hotel-transfer/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-city-tour-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/thailand/phuket/krabi-city-tour-to-krabi-hotel-transfer/?$ https://yellodae.com/thailand/phuket-airport-transfers/krabi-city-tour-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/thailand/phuket/phuket-airport-to-phuket-hotel-transfer/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-airport-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/thailand/phuket/phuket-hotel-to-phuket-airport-transfer/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-hotel-to-phuket-airport-transfer/
+RedirectMatch 301 ^/thailand/krabi/krabi-airport-to-ao-nang-hotel-transfer/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-airport-to-ao-nang-hotel-transfer/
+RedirectMatch 301 ^/thailand/phuket/phuket-airport-to-krabi-hotel-transfer/?$ https://yellodae.com/thailand/krabi-airport-transfers/phuket-airport-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/thailand/phuket/phuket-hotel-to-krabi-airport-transfer/?$ https://yellodae.com/thailand/krabi-airport-transfers/phuket-hotel-to-krabi-airport-transfer/
+RedirectMatch 301 ^/thailand/krabi/krabi-airport-to-phuket-hotel-transfer/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-airport-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/thailand/krabi/krabi-hotel-to-phuket-airport-transfer/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-hotel-to-phuket-airport-transfer/
+RedirectMatch 301 ^/thailand/krabi/krabi-hotel-to-krabi-airport-transfer/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-hotel-to-krabi-airport-transfer/
+RedirectMatch 301 ^/thailand/phuket/phuket-hotel-to-krabi-hotel-transfer/?$ https://yellodae.com/thailand/phuket-airport-transfers/phuket-hotel-to-krabi-hotel-transfer/
+RedirectMatch 301 ^/thailand/krabi/krabi-hotel-to-phuket-hotel-transfer/?$ https://yellodae.com/thailand/krabi-airport-transfers/krabi-hotel-to-phuket-hotel-transfer/
+RedirectMatch 301 ^/singapore/singapore-airport-night-pickup/?$ https://yellodae.com/singapore-budget-airport-transfers/singapore-airport-night-pickup/
+RedirectMatch 301 ^/singapore/singapore-airport-dropoff/?$ https://yellodae.com/singapore-budget-airport-transfers/singapore-airport-dropoff/
+RedirectMatch 301 ^/singapore/singapore-airport-pickup/?$ https://yellodae.com/singapore-budget-airport-transfers/singapore-airport-pickup/
+RedirectMatch 301 ^/dubai/airport-dropoff-zone1/?$ https://yellodae.com/dubai-budget-airport-transfers/airport-dropoff-zone1/
+RedirectMatch 301 ^/dubai/airport-dropoff-zone2/?$ https://yellodae.com/dubai-budget-airport-transfers/airport-dropoff-zone2/
+RedirectMatch 301 ^/dubai/airport-dropoff-zone3/?$ https://yellodae.com/dubai-budget-airport-transfers/airport-dropoff-zone3/
+RedirectMatch 301 ^/dubai/airport-dropoff-zone4/?$ https://yellodae.com/dubai-budget-airport-transfers/airport-dropoff-zone4/
+RedirectMatch 301 ^/dubai/airport-dropoff-zone5/?$ https://yellodae.com/dubai-budget-airport-transfers/airport-dropoff-zone5/
+RedirectMatch 301 ^/dubai/airport-pickup-zone1/?$ https://yellodae.com/dubai-budget-airport-transfers/airport-pickup-zone1/
+RedirectMatch 301 ^/dubai/airport-pickup-zone2/?$ https://yellodae.com/dubai-budget-airport-transfers/airport-pickup-zone2/
+RedirectMatch 301 ^/dubai/airport-pickup-zone3/?$ https://yellodae.com/dubai-budget-airport-transfers/airport-pickup-zone3/
+RedirectMatch 301 ^/dubai/airport-pickup-zone4/?$ https://yellodae.com/dubai-budget-airport-transfers/airport-pickup-zone4/
+RedirectMatch 301 ^/dubai/airport-pickup-zone5/?$ https://yellodae.com/dubai-budget-airport-transfers/airport-pickup-zone5/
 # Dubai/Singapore transfer listings flattened (Nov 2026)
-RedirectMatch 301 ^/dubai/budget-airport-transfers/?$ /dubai-budget-airport-transfers/
-RedirectMatch 301 ^/dubai/budget-airport-transfers/([^/]+)/?$ /dubai-budget-airport-transfers/$1/
-RedirectMatch 301 ^/singapore/budget-airport-transfers/?$ /singapore-budget-airport-transfers/
-RedirectMatch 301 ^/singapore/budget-airport-transfers/([^/]+)/?$ /singapore-budget-airport-transfers/$1/
+RedirectMatch 301 ^/dubai/budget-airport-transfers/?$ https://yellodae.com/dubai-budget-airport-transfers/
+RedirectMatch 301 ^/dubai/budget-airport-transfers/([^/]+)/?$ https://yellodae.com/dubai-budget-airport-transfers/$1/
+RedirectMatch 301 ^/singapore/budget-airport-transfers/?$ https://yellodae.com/singapore-budget-airport-transfers/
+RedirectMatch 301 ^/singapore/budget-airport-transfers/([^/]+)/?$ https://yellodae.com/singapore-budget-airport-transfers/$1/

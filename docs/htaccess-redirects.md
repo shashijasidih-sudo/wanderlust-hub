@@ -106,3 +106,14 @@ Paste the output into section 2 of `public/.htaccess`.
 - `public/_redirects` (Netlify/Cloudflare Pages format) is retained but unused on Hostinger. Safe to delete in a future cleanup.
 - `public/sitemap.xml`, canonical tags, page titles, meta descriptions, slugs — all untouched per sprint scope.
 - `NotFound.tsx` still emits `noindex` + `prerender-status-code: 404` for genuinely unknown paths (from the previous sprint).
+
+---
+
+## Stage 1 address clean-up (Dec 2026)
+
+- Every `Redirect`/`RedirectMatch` target is now the absolute `https://yellodae.com/.../` URL, so an old address requested on the `www` host lands on the final page without an extra host hop.
+- Old `/bangkok|pattaya|phuket|krabi/...` addresses whose `/thailand/<city>/...` form has also moved have their own direct rule ahead of the city wildcard (previously two hops).
+- Old-address rules written as `//?$` now use `/?$`, so the version without a trailing slash is redirected by the server too.
+- Section 1b (mod_rewrite) redirects `/index.html`, repeated slashes and uppercase page paths to the canonical lowercase trailing-slash URL. Real files, paths with a file extension, `/assets/`, `/lovable-uploads/` and `/booking/` are excluded. Each rule strictly shortens or lowercases the path, so none can redirect to itself.
+- Not fixable in this file: the `http://` → `https://` hop is issued by Cloudflare before the request reaches the server, so an `http://` old address always takes that hop first.
+- `src/test/url-normalisation.test.ts` checks that targets are absolute, never chain, and never capture a sitemap URL.

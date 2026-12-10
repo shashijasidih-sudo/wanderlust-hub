@@ -92,7 +92,7 @@ describe("nested transfer detail URLs", () => {
 
   it("redirects the old URL permanently at the web-server level", () => {
     for (const [flat, nested] of TRANSFER_URLS) {
-      expect(apache).toContain(`RedirectMatch 301 ^${flat}/?$ ${nested}`);
+      expect(apache).toContain(`RedirectMatch 301 ^${flat.replace(/\/$/, "")}/?$ https://yellodae.com${nested}`);
       expect(netlify).toContain(`${flat.replace(/\/$$/, "")} ${nested} 301!`);
     }
   });
@@ -103,7 +103,7 @@ describe("nested transfer detail URLs", () => {
       "/thailand/bangkok-airport-transfers/don-mueang-airport-to-bangkok-hotel-transfer/";
     expect(app).toContain(`path="${nested}" element={<BangkokDmkAirportPickup />} />`);
     expect(app).toContain(`Navigate to="${nested}"`);
-    expect(apache).toContain(`RedirectMatch 301 ^${flat}/?$ ${nested}`);
+    expect(apache).toContain(`RedirectMatch 301 ^${flat.replace(/\/$/, "")}/?$ https://yellodae.com${nested}`);
   });
 
   it("leaves the pinned hourly car-hire product routes untouched", () => {
