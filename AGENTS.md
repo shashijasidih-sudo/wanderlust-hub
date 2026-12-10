@@ -25,3 +25,4 @@
 - Keep unexecuted booking SQL review scripts outside automatic migrations; deploying requires separately approved SQL, compatible frontend/functions and verified service-role-only RPC privileges.
 - Refunds are owner-only and manual in Razorpay: the Admin Panel shows no refund actions and refund-payment always returns 403, so admins cannot initiate refunds via UI or API.
 - Write every .htaccess redirect target as the absolute canonical URL of a live sitemap page and keep path clean-up rules (index.html, repeated slashes, uppercase) strictly reducing and scoped away from files, assets and booking references, so old addresses resolve in one hop and can never loop.
+- Keep the 20 moved guides' old and new addresses, titles and hub in src/data/migratedGuides.ts and build the /destination-guides/ directory from the hub data lists, skipping retired or non-guide links, so breadcrumbs, the directory and later redirects share one map and never list a dead page.

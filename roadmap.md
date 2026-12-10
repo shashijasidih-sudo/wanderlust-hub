@@ -48,3 +48,7 @@
 - [x] Leave issue 7, pricing, checkout, payments, and booking backend unchanged.
 - [ ] Verify authenticated checkout and payment completion: production booking requires sign-in; no usable production session available and no charge attempted.
 - [ ] Verify initial-HTML canonical enhancement after the next production deployment: rendered canonicals pass, but current live initial HTML does not yet contain the added prerender tags.
+## Blog to destination-guide migration
+- [x] Phase A: 20 guides served at their destination-guide addresses, /destination-guides/ directory (incl. Netherlands), hub breadcrumbs; old /blog/ addresses untouched.
+- [ ] Phase B (waits on owner approval): 301 the 21 old /blog/ addresses, retarget internal links and hub cards, add missing guides to hubs, drop /blog/ from sitemap, remove the blog listing page.
+- [ ] Deployment (waits on owner approval; do not deploy Phase A on its own — old and new addresses both carry the same article until Phase B).

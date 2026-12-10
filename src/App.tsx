@@ -408,6 +408,7 @@ const BlogChiangRaiDayTripForIndians = lazy(() => import("./pages/BlogChiangRaiD
 const BlogVisitDoiSuthepWithoutSteps = lazy(() => import("./pages/BlogVisitDoiSuthepWithoutSteps"));
 const PhuketDestinationGuides = lazy(() => import("./pages/PhuketDestinationGuides"));
 const JapanDestinationGuides = lazy(() => import("./pages/JapanDestinationGuides"));
+const DestinationGuidesDirectory = lazy(() => import("./pages/DestinationGuidesDirectory"));
 const BlogMountFujiDayTourFromTokyo = lazy(() => import("./pages/BlogMountFujiDayTourFromTokyo"));
 const BlogTokyoCityTourGuide = lazy(() => import("./pages/BlogTokyoCityTourGuide"));
 const BlogKyotoTempleTourGuide = lazy(() => import("./pages/BlogKyotoTempleTourGuide"));
@@ -484,6 +485,28 @@ const App = () => (
           <Suspense fallback={<InitialShellFallback />}><Routes>
           <Route path="/" element={<Index />} />
           <Route path="/blog/" element={<TravelBlog />} />
+          <Route path="/destination-guides/" element={<DestinationGuidesDirectory />} />
+            {/* Guides also reachable at their destination-guide address (original /blog/ addresses unchanged) */}
+            <Route path="/thailand/destination-guides/airport-transfer-booking-thailand/" element={<BlogAirportTransferThailand />} />
+            <Route path="/thailand/destination-guides/best-thailand-activities/" element={<BlogBestThailandActivities />} />
+            <Route path="/thailand/destination-guides/thailand-adventure-activities-2026/" element={<BlogThailandAdventureActivities2026 />} />
+            <Route path="/thailand/destination-guides/thailand-food-experiences/" element={<BlogThailandFoodExperiences />} />
+            <Route path="/thailand/destination-guides/thailand-island-combos/" element={<BlogThailandIslandCombos />} />
+            <Route path="/thailand/destination-guides/thailand-trip-cost-from-india/" element={<BlogThailandTripCostFromIndia />} />
+            <Route path="/thailand/bangkok/destination-guides/activity/bangkok-activities-guide/" element={<BlogBangkokActivitiesGuide />} />
+            <Route path="/thailand/pattaya/destination-guides/activity/best-pattaya-activities/" element={<BlogBestPattayaActivities />} />
+            <Route path="/thailand/phuket/destination-guides/activity/top-phuket-island-tours/" element={<BlogTopPhuketTours />} />
+            <Route path="/thailand/phuket/destination-guides/activity/phi-phi-island-tours-thailand/" element={<BlogPhiPhiIslandTours />} />
+            <Route path="/thailand/phuket/destination-guides/activity/phuket-city-tour-tiger-kingdom-transfer-guide/" element={<BlogPhuketCityTourTigerKingdomTransferGuide />} />
+            <Route path="/singapore/destination-guides/activity/airport-transfer-booking-singapore/" element={<BlogSingaporeAirportTransfer />} />
+            <Route path="/singapore/destination-guides/activity/best-singapore-attractions/" element={<BlogBestSingaporeAttractions />} />
+            <Route path="/singapore/destination-guides/activity/top-things-singapore/" element={<BlogTopThingsSingapore />} />
+            <Route path="/singapore/destination-guides/activity/sentosa-activities-singapore/" element={<BlogSentosaActivities />} />
+            <Route path="/singapore/destination-guides/activity/singapore-combo-pass/" element={<BlogSingaporeComboPass />} />
+            <Route path="/singapore/destination-guides/activity/singapore-food-experiences/" element={<BlogSingaporeFoodExperiences />} />
+            <Route path="/singapore/destination-guides/activity/singapore-summer-activities/" element={<BlogSingaporeSummerActivities />} />
+            <Route path="/singapore/destination-guides/activity/night-safari-singapore-booking-guide/" element={<BlogNightSafariSingapore />} />
+            <Route path="/singapore/destination-guides/activity/universal-studios-singapore-ticket-guide/" element={<BlogUniversalStudiosSingapore />} />
           <Route path="/japan/" element={<Navigate to="/japan/destination-guides/" replace />} />
           <Route path="/auth/callback/" element={<AuthCallback />} />
           {/* Thailand routes */}

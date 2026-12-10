@@ -1,6 +1,7 @@
 import SafeImage from "@/components/SafeImage";
 import React, { useEffect } from "react";
 import Seo from "@/components/seo/Seo";
+import { migratedGuideCrumbs } from "@/data/migratedGuides";
 
 import { Link } from "react-router-dom";
 import { Calendar, Clock, User, ArrowLeft, Share2 } from "lucide-react";
@@ -185,13 +186,18 @@ const BlogArticleLayout = ({
   title, metaTitle, metaDescription, autoVideo = true, description, heroImage, heroAlt, heroContain = false, largeLinkImages = false, author, date,
   readTime, category, keywords, sections, inlineImages, relatedLinks,
   relatedActivities: relatedActivitiesProp, cityHub,
-  guidesLink = "/thailand/destination-guides", guidesLabel = "Thailand Guides",
-  subCategory, comparisonItems, internalLinks: internalLinksProp,
+  guidesLink: guidesLinkProp = "/thailand/destination-guides", guidesLabel: guidesLabelProp = "Thailand Guides",
+  subCategory: subCategoryProp, comparisonItems, internalLinks: internalLinksProp,
   bodyClassName,
   children,
 }: BlogArticleProps) => {
   // Auto-derive internal links for Bangkok hub pages when not explicitly passed
   const currentPath = typeof window !== "undefined" ? window.location.pathname : "";
+  // A guide opened at its destination-guide address trails back to that destination's hub.
+  const hubCrumbs = migratedGuideCrumbs(currentPath);
+  const guidesLink = hubCrumbs?.guidesLink ?? guidesLinkProp;
+  const guidesLabel = hubCrumbs?.guidesLabel ?? guidesLabelProp;
+  const subCategory = hubCrumbs ? hubCrumbs.subCategory : subCategoryProp;
   const deriveHubLinks = (path: string) => {
     if (path.startsWith("/thailand/bangkok/destination-guides/")) return getBangkokInternalLinks(path);
     if (path.startsWith("/thailand/krabi/destination-guides/")) return getKrabiFullInternalLinks(path);

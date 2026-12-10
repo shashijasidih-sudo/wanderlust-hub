@@ -25,6 +25,7 @@
   <url><loc>https://yellodae.com/blog/universal-studios-singapore-guide/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yellodae.com/contact-us/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://yellodae.com/cookie-policy/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://yellodae.com/destination-guides/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://yellodae.com/disclaimer/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://yellodae.com/dubai-activities/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://yellodae.com/dubai-activities/abu-dhabi-city-tour/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -46,17 +47,17 @@
   <url><loc>https://yellodae.com/dubai-activities/fountain-show/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yellodae.com/dubai-activities/global-village/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yellodae.com/dubai-activities/miracle-garden/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-dropoff-zone1/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-dropoff-zone2/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-dropoff-zone3/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-dropoff-zone4/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-dropoff-zone5/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-pickup-zone1/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-pickup-zone2/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-pickup-zone3/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-pickup-zone4/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-pickup-zone5/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-dropoff-zone1/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-dropoff-zone2/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-dropoff-zone3/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-dropoff-zone4/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-dropoff-zone5/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-pickup-zone1/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-pickup-zone2/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-pickup-zone3/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-pickup-zone4/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yellodae.com/dubai-budget-airport-transfers/airport-pickup-zone5/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yellodae.com/dubai/destination-guides/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yellodae.com/dubai/destination-guides/airport-transfer-booking-dubai/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/dubai/destination-guides/best-dubai-activities/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -100,21 +101,30 @@
   <url><loc>https://yellodae.com/singapore-activities/universal-studios-singapore-tickets-and-transfers/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yellodae.com/singapore-activities/universal-studios-singapore-weekend-tickets/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yellodae.com/singapore-activities/wings-of-time-show-sentosa-tickets/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yellodae.com/singapore-budget-airport-transfers/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yellodae.com/singapore-budget-airport-transfers/singapore-airport-dropoff/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://yellodae.com/singapore-budget-airport-transfers/singapore-airport-night-pickup/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://yellodae.com/singapore-budget-airport-transfers/singapore-airport-pickup/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/singapore-budget-airport-transfers/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://yellodae.com/singapore-budget-airport-transfers/singapore-airport-dropoff/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yellodae.com/singapore-budget-airport-transfers/singapore-airport-night-pickup/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yellodae.com/singapore-budget-airport-transfers/singapore-airport-pickup/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yellodae.com/singapore/destination-guides/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yellodae.com/singapore/destination-guides/activity/airport-transfer-booking-singapore/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/singapore/destination-guides/activity/best-singapore-attractions/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/singapore/destination-guides/activity/big-bus-singapore-hop-on-hop-off/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/singapore/destination-guides/activity/gardens-by-the-bay-guide/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/singapore/destination-guides/activity/night-safari-singapore-booking-guide/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/singapore/destination-guides/activity/night-safari-singapore-guide/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/singapore/destination-guides/activity/sentosa-4d-adventureland-guide/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/singapore/destination-guides/activity/sentosa-activities-singapore/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/singapore/destination-guides/activity/sentosa-cable-car-mount-faber-line/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/singapore/destination-guides/activity/singapore-airport-pickup-guide-indian-travellers/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/singapore/destination-guides/activity/singapore-city-tour-with-shared-transfer/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/singapore/destination-guides/activity/singapore-combo-pass/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/singapore/destination-guides/activity/singapore-flyer-observation-wheel/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/singapore/destination-guides/activity/singapore-food-experiences/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/singapore/destination-guides/activity/singapore-river-cruise-guide/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/singapore/destination-guides/activity/singapore-summer-activities/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/singapore/destination-guides/activity/top-things-singapore/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/singapore/destination-guides/activity/universal-studios-singapore-guide/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/singapore/destination-guides/activity/universal-studios-singapore-ticket-guide/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/singapore/destination-guides/activity/why-everyone-goes-to-marina-bay-sands-12-local-experiences-instead/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/singapore/destination-guides/activity/wings-of-time-singapore-show/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/singapore/destination-guides/comparison/gardens-by-the-bay-vs-singapore-botanic-gardens/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -174,6 +184,7 @@
   <url><loc>https://yellodae.com/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/bangkok-airport-transfers/tiger-topia-sriracha-zoo-to-pattaya-hotel-transfer/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/bangkok/destination-guides/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/thailand/bangkok/destination-guides/activity/bangkok-activities-guide/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/bangkok/destination-guides/activity/bangkok-temple-tour-half-vs-full-day/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/bangkok/destination-guides/activity/best-dinner-cruises-bangkok-couples/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/bangkok/destination-guides/activity/chao-phraya-princess-cruise-review/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -236,7 +247,13 @@
   <url><loc>https://yellodae.com/thailand/chiang-mai/destination-guides/activity/visit-doi-suthep-without-climbing-steps/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/chiang-mai/things-to-do/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/destination-guides/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yellodae.com/thailand/destination-guides/airport-transfer-booking-thailand/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/destination-guides/airport-transfers-international-transport/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/thailand/destination-guides/best-thailand-activities/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/thailand/destination-guides/thailand-adventure-activities-2026/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/thailand/destination-guides/thailand-food-experiences/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/thailand/destination-guides/thailand-island-combos/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/thailand/destination-guides/thailand-trip-cost-from-india/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/esim-ais/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yellodae.com/thailand/koh-samui-activities/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yellodae.com/thailand/koh-samui-activities/full-moon-party-koh-phangan-with-transfer/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -329,6 +346,7 @@
   <url><loc>https://yellodae.com/thailand/pattaya/adultshows/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/pattaya/destination-guides/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/pattaya/destination-guides/activity/alcazar-show-pattaya-guide/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/thailand/pattaya/destination-guides/activity/best-pattaya-activities/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/pattaya/destination-guides/activity/coral-island-pattaya-guide/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/pattaya/destination-guides/activity/nong-nooch-garden-guide/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/pattaya/destination-guides/activity/pattaya-floating-market-guide/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -406,8 +424,11 @@
   <url><loc>https://yellodae.com/thailand/phuket/destination-guides/activity/james-bond-island-tour-guide/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/phuket/destination-guides/activity/maya-bay-tour-guide/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/phuket/destination-guides/activity/movies-filmed-in-thailand/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/thailand/phuket/destination-guides/activity/phi-phi-island-tours-thailand/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/phuket/destination-guides/activity/phuket-city-tour-guide/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/thailand/phuket/destination-guides/activity/phuket-city-tour-tiger-kingdom-transfer-guide/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/phuket/destination-guides/activity/snorkeling-in-phuket-guide/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yellodae.com/thailand/phuket/destination-guides/activity/top-phuket-island-tours/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/phuket/destination-guides/comparison/phuket-vs-bali/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/phuket/destination-guides/indian-audience/phuket-honeymoon-for-indian-couples/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://yellodae.com/thailand/phuket/destination-guides/itinerary/phuket-4-days-itinerary/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
