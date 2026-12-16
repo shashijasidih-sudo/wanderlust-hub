@@ -117,3 +117,8 @@ Paste the output into section 2 of `public/.htaccess`.
 - Section 1b (mod_rewrite) redirects `/index.html`, repeated slashes and uppercase page paths to the canonical lowercase trailing-slash URL. Real files, paths with a file extension, `/assets/`, `/lovable-uploads/` and `/booking/` are excluded. Each rule strictly shortens or lowercases the path, so none can redirect to itself.
 - Not fixable in this file: the `http://` → `https://` hop is issued by Cloudflare before the request reaches the server, so an `http://` old address always takes that hop first.
 - `src/test/url-normalisation.test.ts` checks that targets are absolute, never chain, and never capture a sitemap URL.
+
+
+## Blog retirement (Dec 2026)
+
+The 20 `/blog/<slug>/` articles, the `/blog/` listing and two old aliases (`/blog/airport-transfer-thailand/`, `/blog/top-phuket-tours/`) each have one `RedirectMatch 301 ^/blog/<slug>/?$` rule pointing at the absolute destination-guide URL (listing -> `/destination-guides/`). The map lives in `src/data/migratedGuides.ts`; `src/test/blog-retirement.test.ts` pins the rules, the sitemap and the absence of internal `/blog/` links.

@@ -72,7 +72,7 @@ const BlogBangkokFoodCost = () => (
       ]},
       { type: "heading", content: "Final Verdict" },
       { type: "paragraph", content: "₹1,500/day per person comfortably covers 3 meals + drinks across street food and casual dining in Bangkok. Add ₹3,000–₹5,000 for one rooftop night during the trip." },
-      { type: "cta", content: "Explore Bangkok food experiences", link: "/blog/thailand-food-experiences/", linkText: "Read Food Guide" },
+      { type: "cta", content: "Explore Bangkok food experiences", link: "/thailand/destination-guides/thailand-food-experiences/", linkText: "Read Food Guide" },
     ]}
     relatedLinks={[
       { title: "Bangkok 3 Day Itinerary 2026", link: "/thailand/bangkok/destination-guides/itinerary/bangkok-3-day-itinerary/" },

@@ -283,7 +283,7 @@ const BlogPhuketCityTourTigerKingdomTransferGuide = () => (
       { title: "Phuket Hotel to Krabi Hotel Transfer", link: "/thailand/phuket-airport-transfers/phuket-hotel-to-krabi-hotel-transfer/" },
       { title: "Krabi Hotel to Phuket Hotel Transfer", link: "/thailand/krabi-airport-transfers/krabi-hotel-to-phuket-hotel-transfer/" },
     ]}
-    internalLinks={getPhuketInternalLinks("/blog/phuket-city-tour-tiger-kingdom-transfer-guide/")}
+    internalLinks={getPhuketInternalLinks("/thailand/phuket/destination-guides/activity/phuket-city-tour-tiger-kingdom-transfer-guide/")}
   >
     <FaqJsonLd faqs={faqs} id="phuket-city-tour-tiger-kingdom-faq" />
   </BlogArticleLayout>

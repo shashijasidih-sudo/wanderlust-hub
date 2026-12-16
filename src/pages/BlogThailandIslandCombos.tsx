@@ -88,10 +88,10 @@ const BlogThailandIslandCombos = () => {
       guidesLink="/thailand/destination-guides"
       guidesLabel="Thailand Guides"
       relatedLinks={[
-        { title: "Best Thailand Activities to Book Online", link: "/blog/best-thailand-activities/" },
-        { title: "Top Phuket Island Tours Guide", link: "/blog/top-phuket-island-tours/" },
-        { title: "Phi Phi Island Tours Complete Guide", link: "/blog/phi-phi-island-tours-thailand/" },
-        { title: "Bangkok Activities Booking Guide", link: "/blog/bangkok-activities-guide/" },
+        { title: "Best Thailand Activities to Book Online", link: "/thailand/destination-guides/best-thailand-activities/" },
+        { title: "Top Phuket Island Tours Guide", link: "/thailand/phuket/destination-guides/activity/top-phuket-island-tours/" },
+        { title: "Phi Phi Island Tours Complete Guide", link: "/thailand/phuket/destination-guides/activity/phi-phi-island-tours-thailand/" },
+        { title: "Bangkok Activities Booking Guide", link: "/thailand/bangkok/destination-guides/activity/bangkok-activities-guide/" },
       ]}
       sections={[
         { type: "paragraph", content: "Thailand is a paradise of turquoise waters, white sandy beaches, vibrant nightlife, and breathtaking islands. If you're planning a tropical escape, Thailand island combos booking is the smartest way to explore multiple destinations in one trip. From lively beach parties to peaceful sunsets, the best Thailand island combos offer something for every traveller." },

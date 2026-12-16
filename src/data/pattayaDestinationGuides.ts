@@ -21,6 +21,7 @@ import imgBkkAirportTransfer from "@/assets/blog-bkk-airport-transfer.webp";
 import imgDmkAirportTransfer from "@/assets/blog-dmk-airport-transfer.webp";
 import imgPrivateTransfer from "@/assets/blog-bangkok-private-transfer.webp";
 
+
 export type PattayaBlogCategory =
   | "activity"
   | "price-cost"
@@ -493,6 +494,12 @@ export const pattayaBlogs: PattayaBlogEntry[] = [
     date: "May 8, 2026",
     readTime: "9 min read",
     link: "/thailand/pattaya/destination-guides/transfer/private-vs-shared-transfers-pattaya/",
+  },
+  {
+    title: "Best Pattaya Activities for First-Time Visitors — 2026 Guide",
+    description: "Discover the top 15 Pattaya activities for first-time visitors. From Coral Island tours to Alcazar Show, floating markets to nightlife, plan your perfect Pattaya trip.",
+    category: "activity", image: imgPattayaActivityPrices, date: "Mar 5, 2026", readTime: "13 min read",
+    link: "/thailand/pattaya/destination-guides/activity/best-pattaya-activities/",
   },
 ];
 

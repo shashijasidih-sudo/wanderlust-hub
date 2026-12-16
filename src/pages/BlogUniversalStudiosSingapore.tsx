@@ -88,10 +88,10 @@ const BlogUniversalStudiosSingapore = () => {
     guidesLink="/singapore/smart-guides"
     guidesLabel="Singapore Guides"
     relatedLinks={[
-      { title: "Best Singapore Attraction Tickets for Indian Travelers", link: "/blog/best-singapore-attractions/" },
-      { title: "Top Things to Do in Singapore", link: "/blog/top-things-singapore/" },
-      { title: "Singapore Night Safari Booking Guide", link: "/blog/night-safari-singapore-guide/" },
-      { title: "Sentosa Island Activities Guide", link: "/blog/sentosa-activities-singapore/" },
+      { title: "Best Singapore Attraction Tickets for Indian Travelers", link: "/singapore/destination-guides/activity/best-singapore-attractions/" },
+      { title: "Top Things to Do in Singapore", link: "/singapore/destination-guides/activity/top-things-singapore/" },
+      { title: "Singapore Night Safari Booking Guide", link: "/singapore/destination-guides/activity/night-safari-singapore-booking-guide/" },
+      { title: "Sentosa Island Activities Guide", link: "/singapore/destination-guides/activity/sentosa-activities-singapore/" },
     ]}
     sections={[
       { type: "paragraph", content: "Universal Studios Singapore (USS) is Southeast Asia's only Universal Studios theme park and one of the most popular attractions in Singapore. Located on Sentosa Island, USS features 24 rides, shows, and attractions across 7 uniquely themed zones. This comprehensive guide covers everything you need to know to plan your visit." },

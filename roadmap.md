@@ -50,5 +50,5 @@
 - [ ] Verify initial-HTML canonical enhancement after the next production deployment: rendered canonicals pass, but current live initial HTML does not yet contain the added prerender tags.
 ## Blog to destination-guide migration
 - [x] Phase A: 20 guides served at their destination-guide addresses, /destination-guides/ directory (incl. Netherlands), hub breadcrumbs; old /blog/ addresses untouched.
-- [ ] Phase B (waits on owner approval): 301 the 21 old /blog/ addresses, retarget internal links and hub cards, add missing guides to hubs, drop /blog/ from sitemap, remove the blog listing page.
-- [ ] Deployment (waits on owner approval; do not deploy Phase A on its own — old and new addresses both carry the same article until Phase B).
+- [x] Phase B (approved 16 Dec 2026): 23 old /blog/ addresses 301 in one hop, internal links and hub cards retargeted, moved guides listed on their hubs, /blog/ out of the sitemap (424 URLs), blog listing page removed; local Apache, browser and 124 tests pass.
+- [ ] Deployment of Phase A + B together (waits on owner approval); afterwards re-check the 23 redirects on the live LiteSpeed host and resubmit the sitemap.

@@ -31,7 +31,7 @@ const bangkokGuides: BangkokGuide[] = [
     image: bangkokCity1,
     date: "Mar 1, 2026",
     readTime: "9 min read",
-    link: "/blog/bangkok-activities-guide/",
+    link: "/thailand/bangkok/destination-guides/activity/bangkok-activities-guide/",
   },
   {
     title: "Airport Transfer Booking Guide Thailand",
@@ -41,7 +41,7 @@ const bangkokGuides: BangkokGuide[] = [
     image: bangkokSkywalk,
     date: "Feb 19, 2026",
     readTime: "8 min read",
-    link: "/blog/airport-transfer-booking-thailand/",
+    link: "/thailand/destination-guides/airport-transfer-booking-thailand/",
   },
   {
     title: "Best Thailand Activities to Book Online",
@@ -51,7 +51,7 @@ const bangkokGuides: BangkokGuide[] = [
     image: grandPalaceWatArun,
     date: "Feb 25, 2026",
     readTime: "10 min read",
-    link: "/blog/best-thailand-activities/",
+    link: "/thailand/destination-guides/best-thailand-activities/",
   },
   {
     title: "Complete Guide to Thailand Food Experiences",
@@ -61,7 +61,7 @@ const bangkokGuides: BangkokGuide[] = [
     image: floatingMarket1,
     date: "Mar 5, 2026",
     readTime: "11 min read",
-    link: "/blog/thailand-food-experiences/",
+    link: "/thailand/destination-guides/thailand-food-experiences/",
   },
   {
     title: "Bangkok's Iconic Temple Trail",
@@ -101,7 +101,7 @@ const bangkokGuides: BangkokGuide[] = [
     image: bangkokRiverside,
     date: "Feb 12, 2026",
     readTime: "8 min read",
-    link: "/blog/bangkok-activities-guide/",
+    link: "/thailand/bangkok/destination-guides/activity/bangkok-activities-guide/",
   },
 ];
 

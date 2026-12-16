@@ -30,7 +30,7 @@ const BlogAirportTransferThailand = () => {
         "Yellodae transfers",
       ]}
       relatedLinks={[
-        { title: "Phi Phi Island Tours Guide", link: "/blog/phi-phi-island-tours-thailand/" },
+        { title: "Phi Phi Island Tours Guide", link: "/thailand/phuket/destination-guides/activity/phi-phi-island-tours-thailand/" },
         { title: "Bangkok Transfers", link: "/thailand/bangkok-airport-transfers/" },
         { title: "Phuket Transfers", link: "/thailand/phuket-airport-transfers/" },
         { title: "Krabi Transfers", link: "/thailand/krabi-airport-transfers/" },

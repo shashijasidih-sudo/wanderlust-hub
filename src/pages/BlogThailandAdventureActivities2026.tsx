@@ -47,19 +47,19 @@ const BlogThailandAdventureActivities2026 = () => {
         relatedLinks={[
           {
             title: "Best Things to Do in Thailand for Indian Travelers",
-            link: "/blog/best-thailand-activities/",
+            link: "/thailand/destination-guides/best-thailand-activities/",
           },
           {
             title: "Top Phuket Tours & Phi Phi Island Experiences",
-            link: "/blog/top-phuket-tours/",
+            link: "/thailand/phuket/destination-guides/activity/top-phuket-island-tours/",
           },
           {
             title: "Thailand Island Combo Itineraries",
-            link: "/blog/thailand-island-combos/",
+            link: "/thailand/destination-guides/thailand-island-combos/",
           },
           {
             title: "Thailand Airport Transfers — Bangkok, Phuket & Krabi",
-            link: "/blog/airport-transfer-thailand/",
+            link: "/thailand/destination-guides/airport-transfer-booking-thailand/",
           },
         ]}
         sections={[

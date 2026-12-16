@@ -284,6 +284,54 @@ http://yellodae.com/*         https://yellodae.com/:splat    301!
 /blog/airport-transfers-international-transport/    /thailand/destination-guides/airport-transfers-international-transport/    301!
 /blog/airport-transfers-international-transport    /thailand/destination-guides/airport-transfers-international-transport/    301!
 
+# Blog articles moved to destination-guide addresses
+/blog/    /destination-guides/    301!
+/blog    /destination-guides/    301!
+/blog/airport-transfer-booking-thailand/    /thailand/destination-guides/airport-transfer-booking-thailand/    301!
+/blog/airport-transfer-booking-thailand    /thailand/destination-guides/airport-transfer-booking-thailand/    301!
+/blog/best-thailand-activities/    /thailand/destination-guides/best-thailand-activities/    301!
+/blog/best-thailand-activities    /thailand/destination-guides/best-thailand-activities/    301!
+/blog/thailand-adventure-activities-2026/    /thailand/destination-guides/thailand-adventure-activities-2026/    301!
+/blog/thailand-adventure-activities-2026    /thailand/destination-guides/thailand-adventure-activities-2026/    301!
+/blog/thailand-food-experiences/    /thailand/destination-guides/thailand-food-experiences/    301!
+/blog/thailand-food-experiences    /thailand/destination-guides/thailand-food-experiences/    301!
+/blog/thailand-island-combos/    /thailand/destination-guides/thailand-island-combos/    301!
+/blog/thailand-island-combos    /thailand/destination-guides/thailand-island-combos/    301!
+/blog/thailand-trip-cost-from-india/    /thailand/destination-guides/thailand-trip-cost-from-india/    301!
+/blog/thailand-trip-cost-from-india    /thailand/destination-guides/thailand-trip-cost-from-india/    301!
+/blog/bangkok-activities-guide/    /thailand/bangkok/destination-guides/activity/bangkok-activities-guide/    301!
+/blog/bangkok-activities-guide    /thailand/bangkok/destination-guides/activity/bangkok-activities-guide/    301!
+/blog/best-pattaya-activities/    /thailand/pattaya/destination-guides/activity/best-pattaya-activities/    301!
+/blog/best-pattaya-activities    /thailand/pattaya/destination-guides/activity/best-pattaya-activities/    301!
+/blog/top-phuket-island-tours/    /thailand/phuket/destination-guides/activity/top-phuket-island-tours/    301!
+/blog/top-phuket-island-tours    /thailand/phuket/destination-guides/activity/top-phuket-island-tours/    301!
+/blog/phi-phi-island-tours-thailand/    /thailand/phuket/destination-guides/activity/phi-phi-island-tours-thailand/    301!
+/blog/phi-phi-island-tours-thailand    /thailand/phuket/destination-guides/activity/phi-phi-island-tours-thailand/    301!
+/blog/phuket-city-tour-tiger-kingdom-transfer-guide/    /thailand/phuket/destination-guides/activity/phuket-city-tour-tiger-kingdom-transfer-guide/    301!
+/blog/phuket-city-tour-tiger-kingdom-transfer-guide    /thailand/phuket/destination-guides/activity/phuket-city-tour-tiger-kingdom-transfer-guide/    301!
+/blog/airport-transfer-booking-singapore/    /singapore/destination-guides/activity/airport-transfer-booking-singapore/    301!
+/blog/airport-transfer-booking-singapore    /singapore/destination-guides/activity/airport-transfer-booking-singapore/    301!
+/blog/best-singapore-attractions/    /singapore/destination-guides/activity/best-singapore-attractions/    301!
+/blog/best-singapore-attractions    /singapore/destination-guides/activity/best-singapore-attractions/    301!
+/blog/top-things-singapore/    /singapore/destination-guides/activity/top-things-singapore/    301!
+/blog/top-things-singapore    /singapore/destination-guides/activity/top-things-singapore/    301!
+/blog/sentosa-activities-singapore/    /singapore/destination-guides/activity/sentosa-activities-singapore/    301!
+/blog/sentosa-activities-singapore    /singapore/destination-guides/activity/sentosa-activities-singapore/    301!
+/blog/singapore-combo-pass/    /singapore/destination-guides/activity/singapore-combo-pass/    301!
+/blog/singapore-combo-pass    /singapore/destination-guides/activity/singapore-combo-pass/    301!
+/blog/singapore-food-experiences/    /singapore/destination-guides/activity/singapore-food-experiences/    301!
+/blog/singapore-food-experiences    /singapore/destination-guides/activity/singapore-food-experiences/    301!
+/blog/singapore-summer-activities/    /singapore/destination-guides/activity/singapore-summer-activities/    301!
+/blog/singapore-summer-activities    /singapore/destination-guides/activity/singapore-summer-activities/    301!
+/blog/night-safari-singapore-guide/    /singapore/destination-guides/activity/night-safari-singapore-booking-guide/    301!
+/blog/night-safari-singapore-guide    /singapore/destination-guides/activity/night-safari-singapore-booking-guide/    301!
+/blog/universal-studios-singapore-guide/    /singapore/destination-guides/activity/universal-studios-singapore-ticket-guide/    301!
+/blog/universal-studios-singapore-guide    /singapore/destination-guides/activity/universal-studios-singapore-ticket-guide/    301!
+/blog/airport-transfer-thailand/    /thailand/destination-guides/airport-transfer-booking-thailand/    301!
+/blog/airport-transfer-thailand    /thailand/destination-guides/airport-transfer-booking-thailand/    301!
+/blog/top-phuket-tours/    /thailand/phuket/destination-guides/activity/top-phuket-island-tours/    301!
+/blog/top-phuket-tours    /thailand/phuket/destination-guides/activity/top-phuket-island-tours/    301!
+
 # 4) SPA fallback — every other path serves index.html (no redirect chain)
 /*    /index.html    200
 

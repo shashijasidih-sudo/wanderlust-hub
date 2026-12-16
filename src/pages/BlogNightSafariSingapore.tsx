@@ -88,10 +88,10 @@ const BlogNightSafariSingapore = () => {
     guidesLink="/singapore/smart-guides"
     guidesLabel="Singapore Guides"
     relatedLinks={[
-      { title: "Best Singapore Attraction Tickets for Indian Travelers", link: "/blog/best-singapore-attractions/" },
-      { title: "Top Things to Do in Singapore", link: "/blog/top-things-singapore/" },
-      { title: "Universal Studios Singapore Ticket Guide", link: "/blog/universal-studios-singapore-guide/" },
-      { title: "Sentosa Island Activities Guide", link: "/blog/sentosa-activities-singapore/" },
+      { title: "Best Singapore Attraction Tickets for Indian Travelers", link: "/singapore/destination-guides/activity/best-singapore-attractions/" },
+      { title: "Top Things to Do in Singapore", link: "/singapore/destination-guides/activity/top-things-singapore/" },
+      { title: "Universal Studios Singapore Ticket Guide", link: "/singapore/destination-guides/activity/universal-studios-singapore-ticket-guide/" },
+      { title: "Sentosa Island Activities Guide", link: "/singapore/destination-guides/activity/sentosa-activities-singapore/" },
     ]}
     sections={[
       { type: "paragraph", content: "Singapore Night Safari is the world's first nocturnal wildlife park and one of Singapore's most unique attractions. Home to over 900 animals from 100 species, the Night Safari lets you observe creatures in their natural nighttime behavior — something you simply can't experience at a regular zoo. It's a must-visit for every traveler to Singapore." },

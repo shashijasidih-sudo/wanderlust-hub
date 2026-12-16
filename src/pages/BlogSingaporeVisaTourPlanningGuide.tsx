@@ -34,7 +34,7 @@ const Blog = () => (
       { type: "list", items: ["February – April: pleasant weather, less rain — best overall","July – September: Great Singapore Sale + festivals","November – January: Christmas lights and Marina Bay countdown","Avoid: Heaviest monsoon spells in late Nov–Dec"] },
       { type: "heading", content: "Where to Stay in Singapore" },
       { type: "list", items: ["Little India — budget-friendly, Indian food everywhere, MRT-connected","Bugis — mid-range, central, lively street markets","Orchard Road — shopping district, mid-to-luxury hotels","Marina Bay — luxury, iconic views","Sentosa — resort stays, ideal for families with USS days"] },
-      { type: "cta", content: "Pre-book your Changi airport transfer to start the trip stress-free", link: "/blog/airport-transfer-booking-singapore/", linkText: "Book Airport Transfer" },
+      { type: "cta", content: "Pre-book your Changi airport transfer to start the trip stress-free", link: "/singapore/destination-guides/activity/airport-transfer-booking-singapore/", linkText: "Book Airport Transfer" },
       { type: "heading", content: "Sample 4-Day Singapore Plan (Perfect for First-Timers)" },
       { type: "list", items: ["Day 1: Arrival + City Tour + Marina Bay + Gardens by the Bay light show","Day 2: Universal Studios Singapore (full day at Sentosa)","Day 3: Singapore Zoo + Night Safari","Day 4: Sentosa Cable Car + Shopping (Orchard / Mustafa)"] },
       { type: "mid-activities", destination: "singapore", heading: "Must-Book Singapore Experiences" },

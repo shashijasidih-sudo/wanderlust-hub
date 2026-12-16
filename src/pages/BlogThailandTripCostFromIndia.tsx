@@ -30,10 +30,10 @@ const BlogThailandTripCostFromIndia = () => {
       guidesLink="/thailand/destination-guides/"
       guidesLabel="Thailand Guides"
       relatedLinks={[
-        { title: "Complete Guide to Thailand Island Combos", link: "/blog/thailand-island-combos/" },
-        { title: "Complete Guide to Thailand Food Experiences", link: "/blog/thailand-food-experiences/" },
-        { title: "Airport Transfer Booking Guide", link: "/blog/airport-transfer-booking-thailand/" },
-        { title: "Phi Phi Island Tours Complete Guide", link: "/blog/phi-phi-island-tours-thailand/" },
+        { title: "Complete Guide to Thailand Island Combos", link: "/thailand/destination-guides/thailand-island-combos/" },
+        { title: "Complete Guide to Thailand Food Experiences", link: "/thailand/destination-guides/thailand-food-experiences/" },
+        { title: "Airport Transfer Booking Guide", link: "/thailand/destination-guides/airport-transfer-booking-thailand/" },
+        { title: "Phi Phi Island Tours Complete Guide", link: "/thailand/phuket/destination-guides/activity/phi-phi-island-tours-thailand/" },
       ]}
       sections={[
         { type: "paragraph", content: "One of the most sought-after foreign vacation destinations for Indian tourists has always been Thailand. With stunning beaches, exciting nightlife, mouthwatering cuisine, first-rate shopping, and reasonable transport, it suits families, honeymooners, solo travelers, and groups of friends alike." },

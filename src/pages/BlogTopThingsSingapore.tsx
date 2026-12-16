@@ -90,10 +90,10 @@ const BlogTopThingsSingapore = () => {
     guidesLink="/singapore/smart-guides"
     guidesLabel="Singapore Guides"
     relatedLinks={[
-      { title: "Best Singapore Attraction Tickets for Indian Travelers", link: "/blog/best-singapore-attractions/" },
-      { title: "Universal Studios Singapore Ticket Guide", link: "/blog/universal-studios-singapore-guide/" },
-      { title: "Singapore Night Safari Booking Guide", link: "/blog/night-safari-singapore-guide/" },
-      { title: "Sentosa Island Activities Guide", link: "/blog/sentosa-activities-singapore/" },
+      { title: "Best Singapore Attraction Tickets for Indian Travelers", link: "/singapore/destination-guides/activity/best-singapore-attractions/" },
+      { title: "Universal Studios Singapore Ticket Guide", link: "/singapore/destination-guides/activity/universal-studios-singapore-ticket-guide/" },
+      { title: "Singapore Night Safari Booking Guide", link: "/singapore/destination-guides/activity/night-safari-singapore-booking-guide/" },
+      { title: "Sentosa Island Activities Guide", link: "/singapore/destination-guides/activity/sentosa-activities-singapore/" },
     ]}
     sections={[
       { type: "paragraph", content: "Singapore may be small in size, but it's absolutely massive in experiences. From the futuristic skyline of Marina Bay to the tropical paradise of Sentosa Island, from world-class wildlife parks to thrilling theme parks — Singapore packs more into its compact footprint than most countries ten times its size." },

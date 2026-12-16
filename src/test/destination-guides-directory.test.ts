@@ -17,11 +17,12 @@ const all = flatten(directory);
 const guides = all.flatMap((d) => d.groups.flatMap((g) => g.guides));
 
 describe("guides moved to destination-guide addresses", () => {
-  it("serves each of the 20 guides at its new address with the same page as the original", () => {
+  it("serves each of the 20 guides at its new address and forwards the original address to it", () => {
     expect(MIGRATED_GUIDES).toHaveLength(20);
     for (const g of MIGRATED_GUIDES) {
       expect(routes.get(g.to), g.to).toBeTruthy();
-      expect(routes.get(g.to), g.to).toBe(routes.get(g.from));
+      expect(routes.get(g.to), g.to).not.toBe("Navigate");
+      expect(app, g.from).toContain(`<Route path="${g.from}" element={<Navigate to="${g.to}" replace />} />`);
     }
   });
 

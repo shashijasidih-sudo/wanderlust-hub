@@ -11,12 +11,12 @@ const trendingItems = [
   {
     title: "Best Thailand Activities to Book Online",
     image: heroBeach,
-    slug: "/blog/best-thailand-activities/",
+    slug: "/thailand/destination-guides/best-thailand-activities/",
   },
   {
     title: "Top Phuket Island Tours for Indian Travelers",
     image: phiPhi,
-    slug: "/blog/top-phuket-island-tours/",
+    slug: "/thailand/phuket/destination-guides/activity/top-phuket-island-tours/",
   },
   {
     title: "Best Things to Do in Bangkok (2026 Guide)",
@@ -31,12 +31,12 @@ const trendingItems = [
   {
     title: "Bangkok Activities Booking Guide",
     image: bangkokTemple,
-    slug: "/blog/bangkok-activities-guide/",
+    slug: "/thailand/bangkok/destination-guides/activity/bangkok-activities-guide/",
   },
   {
     title: "Best Pattaya Activities for First-Time Visitors",
     image: pattayaBeach,
-    slug: "/blog/best-pattaya-activities/",
+    slug: "/thailand/pattaya/destination-guides/activity/best-pattaya-activities/",
   },
 ];
 

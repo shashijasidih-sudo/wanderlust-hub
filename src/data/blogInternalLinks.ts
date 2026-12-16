@@ -194,18 +194,18 @@ const SINGAPORE_ITINERARY_FALLBACKS: InternalLink[] = [
 
 const SINGAPORE_TRANSFER_FALLBACKS: InternalLink[] = [
   { title: "Singapore Airport Transfer Booking Guide",
-    link: "/blog/airport-transfer-booking-singapore/" },
+    link: "/singapore/destination-guides/activity/airport-transfer-booking-singapore/" },
   { title: "Sentosa Cable Car Ride Guide (Mount Faber Line)",
     link: "/singapore/destination-guides/activity/sentosa-cable-car-mount-faber-line/" },
 ];
 
 const SINGAPORE_MORE_FALLBACKS: InternalLink[] = [
   { title: "Best Sentosa Activities for First-Time Visitors",
-    link: "/blog/sentosa-activities-singapore/" },
+    link: "/singapore/destination-guides/activity/sentosa-activities-singapore/" },
   { title: "Singapore Combo Pass: Is It Worth It?",
-    link: "/blog/singapore-combo-pass/" },
+    link: "/singapore/destination-guides/activity/singapore-combo-pass/" },
   { title: "Top Singapore Food Experiences for Indian Travelers",
-    link: "/blog/singapore-food-experiences/" },
+    link: "/singapore/destination-guides/activity/singapore-food-experiences/" },
   { title: "Top Things to Do in Singapore", link: "/singapore/things-to-do/" },
 ];
 

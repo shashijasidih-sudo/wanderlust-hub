@@ -86,10 +86,10 @@ const BlogBestPattayaActivities = () => {
       guidesLink="/thailand/destination-guides"
       guidesLabel="Thailand Guides"
       relatedLinks={[
-        { title: "Best Thailand Activities to Book Online", link: "/blog/best-thailand-activities/" },
-        { title: "Top Phuket Island Tours for Indian Travelers", link: "/blog/top-phuket-island-tours/" },
-        { title: "Bangkok Activities Booking Guide", link: "/blog/bangkok-activities-guide/" },
-        { title: "Airport Transfer Booking Guide Thailand", link: "/blog/airport-transfer-booking-thailand/" },
+        { title: "Best Thailand Activities to Book Online", link: "/thailand/destination-guides/best-thailand-activities/" },
+        { title: "Top Phuket Island Tours for Indian Travelers", link: "/thailand/phuket/destination-guides/activity/top-phuket-island-tours/" },
+        { title: "Bangkok Activities Booking Guide", link: "/thailand/bangkok/destination-guides/activity/bangkok-activities-guide/" },
+        { title: "Airport Transfer Booking Guide Thailand", link: "/thailand/destination-guides/airport-transfer-booking-thailand/" },
       ]}
       sections={[
         { type: "paragraph", content: "Pattaya, just 2 hours from Bangkok, is Thailand's ultimate beach city packed with incredible activities for every type of traveler. Whether you're looking for thrilling water sports, cultural experiences, vibrant nightlife, or family-friendly fun — Pattaya delivers it all. This guide covers the 15 best activities that every first-time visitor should experience." },

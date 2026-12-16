@@ -89,10 +89,10 @@ const BlogBestSingaporeAttractions = () => {
     guidesLink="/singapore/smart-guides"
     guidesLabel="Singapore Guides"
     relatedLinks={[
-      { title: "Top Things to Do in Singapore", link: "/blog/top-things-singapore/" },
-      { title: "Universal Studios Singapore Ticket Guide", link: "/blog/universal-studios-singapore-guide/" },
-      { title: "Singapore Night Safari Booking Guide", link: "/blog/night-safari-singapore-guide/" },
-      { title: "Sentosa Island Activities Guide", link: "/blog/sentosa-activities-singapore/" },
+      { title: "Top Things to Do in Singapore", link: "/singapore/destination-guides/activity/top-things-singapore/" },
+      { title: "Universal Studios Singapore Ticket Guide", link: "/singapore/destination-guides/activity/universal-studios-singapore-ticket-guide/" },
+      { title: "Singapore Night Safari Booking Guide", link: "/singapore/destination-guides/activity/night-safari-singapore-booking-guide/" },
+      { title: "Sentosa Island Activities Guide", link: "/singapore/destination-guides/activity/sentosa-activities-singapore/" },
     ]}
     sections={[
       { type: "paragraph", content: "Singapore is a dream destination for Indian travelers — visa-friendly, compact, safe, and packed with world-class attractions. From the futuristic Gardens by the Bay to the thrilling Universal Studios, there's something for everyone. This guide helps you book the best Singapore attraction tickets online at the lowest prices with instant confirmation." },

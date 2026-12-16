@@ -32,7 +32,7 @@ const BlogSentosaActivities = () => {
         "Yellodae Sentosa booking",
       ]}
       relatedLinks={[
-        { title: "Singapore Airport Transfer Guide", link: "/blog/airport-transfer-booking-singapore/" },
+        { title: "Singapore Airport Transfer Guide", link: "/singapore/destination-guides/activity/airport-transfer-booking-singapore/" },
         { title: "Universal Studios Weekday", link: "/singapore-activities/universal-studios-singapore-tickets-and-transfers/" },
         { title: "Sentosa Cable Car", link: "/singapore-activities/sentosa-cable-car-tickets-and-transfers/" },
         { title: "Sky Helix Sentosa", link: "/singapore-activities/skyhelix-sentosa-tickets/" },

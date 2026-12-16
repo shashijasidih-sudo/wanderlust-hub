@@ -16,17 +16,17 @@ const trendingItems = [
   {
     title: "Best Singapore Attraction Tickets for Indian Travelers",
     image: gardensBay,
-    slug: "/blog/best-singapore-attractions/",
+    slug: "/singapore/destination-guides/activity/best-singapore-attractions/",
   },
   {
     title: "Top Things to Do in Singapore",
     image: universalStudios,
-    slug: "/blog/top-things-singapore/",
+    slug: "/singapore/destination-guides/activity/top-things-singapore/",
   },
   {
     title: "Singapore Night Safari Booking Guide",
     image: nightSafari,
-    slug: "/blog/night-safari-singapore-guide/",
+    slug: "/singapore/destination-guides/activity/night-safari-singapore-booking-guide/",
   },
 ];
 

@@ -107,7 +107,7 @@ const BlogBestThailandActivities = () => {
         { title: "Alcazar Cabaret Show Pattaya", link: "/thailand/pattaya-activities/alcazar-cabaret-show-with-transfer/" },
       ]}
       relatedLinks={[
-        { title: "Bangkok Activities Booking Guide", link: "/blog/bangkok-activities-guide/" },
+        { title: "Bangkok Activities Booking Guide", link: "/thailand/bangkok/destination-guides/activity/bangkok-activities-guide/" },
         { title: "Bangkok Trip Cost from India", link: "/thailand/bangkok/destination-guides/price-cost/bangkok-trip-cost-from-india/" },
         { title: "Bangkok vs Phuket — Which Should You Pick?", link: "/thailand/bangkok/destination-guides/comparison/bangkok-vs-phuket/" },
         { title: "Top Things to Do in Bangkok", link: "/thailand/bangkok/things-to-do/" },

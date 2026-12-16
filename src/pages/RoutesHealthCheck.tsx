@@ -29,7 +29,7 @@ const singaporeRoutes = [
   "/singapore-activities/universal-studios-singapore-tickets-and-transfers/", "/singapore/universal-studios-singapore-weekend-tickets",
   "/singapore/singapore-zoo-tickets", "/singapore/rainforest-wild-asia-tickets", "/singapore/big-bus-hop-on-hop-off-singapore-city-tour",
   "/singapore/big-bus-night-city-tour-singapore", "/singapore/sentosa-island", "/singapore/destination-guides",
-  "/blog/airport-transfer-booking-singapore", "/blog/sentosa-activities-singapore",
+  "/singapore/destination-guides/activity/airport-transfer-booking-singapore/", "/singapore/destination-guides/activity/sentosa-activities-singapore/",
   "/singapore-budget-airport-transfers", "/singapore/airport-pickup",
   "/singapore/airport-dropoff", "/singapore/airport-night-pickup",
 ];

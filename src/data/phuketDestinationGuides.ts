@@ -35,6 +35,7 @@ import imgPriceFood from "@/assets/phuket-night-market-1.webp";
 import imgStreetFoodFeatured from "@/assets/phuket-street-food-featured.webp";
 import imgPricePackages from "@/assets/phuket-island-viewpoint-1.jpg";
 
+
 export type PhuketBlogCategory =
   | "activity"
   | "comparison"
@@ -170,7 +171,7 @@ export const phuketBlogs: PhuketBlogEntry[] = [
     title: "Phuket City Tour with Tiger Kingdom & Transfer: Complete Guide for Indians",
     description: "Discover Tiger Kingdom, Wat Chalong, Big Buddha, Karon Viewpoint and local experiences with this complete Phuket sightseeing guide for Indian travellers.",
     category: "activity", image: imgBigBuddha, date: "Aug 10, 2026", readTime: "12 min read",
-    link: "/blog/phuket-city-tour-tiger-kingdom-transfer-guide/",
+    link: "/thailand/phuket/destination-guides/activity/phuket-city-tour-tiger-kingdom-transfer-guide/",
   },
   {
     title: "Snorkeling in Phuket: Best Spots, Tours & Cost Guide (2026)",
@@ -297,6 +298,18 @@ export const phuketBlogs: PhuketBlogEntry[] = [
     description: "Compare Phuket tour packages in 2026 — 3-day, 4-day, 5-day and 7-day plans with INR pricing, inclusions and the best pick for Indian travelers.",
     category: "price-cost", image: imgPricePackages, date: "May 8, 2026", readTime: "9 min read",
     link: "/thailand/phuket/destination-guides/price-cost/phuket-tour-package-price-comparison/",
+  },
+  {
+    title: "Top Phuket Island Tours for Indian Travelers — 2026 Guide",
+    description: "Complete guide to the best Phuket island tours and activities for Indian travelers. From Phi Phi Island to James Bond Island, find the perfect tour with prices and booking tips.",
+    category: "activity", image: imgItin4Days, date: "Mar 5, 2026", readTime: "14 min read",
+    link: "/thailand/phuket/destination-guides/activity/top-phuket-island-tours/",
+  },
+  {
+    title: "Complete Guide to Phi Phi Island Tours in Thailand",
+    description: "Plan the perfect Phi Phi Island tour — speedboat, longtail, or luxury private tours. Everything you need to know about visiting Maya Bay, snorkelling, and more.",
+    category: "activity", image: imgItin4Days, date: "Feb 22, 2026", readTime: "10 min read",
+    link: "/thailand/phuket/destination-guides/activity/phi-phi-island-tours-thailand/",
   },
 ];
 

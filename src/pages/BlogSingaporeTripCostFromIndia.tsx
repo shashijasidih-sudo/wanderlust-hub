@@ -27,7 +27,7 @@ const Blog = () => (
       { type: "list", items: ["Budget hotels — ₹4,000 – ₹7,000 (Little India, Geylang, Bugis)","Mid-range — ₹7,000 – ₹15,000 (Orchard Road, Clarke Quay)","Luxury — ₹15,000 – ₹40,000+ (Marina Bay, Sentosa)","Recommended for Indians: Little India — close to Indian food, MRT and Mustafa Centre"] },
       { type: "heading", content: "Local Transport & Transfers" },
       { type: "list", items: ["MRT (Singapore's metro) — ₹100 – ₹300 per ride","Bus — ₹100 – ₹200 per ride","Grab/Taxi — ₹500 – ₹1,500 per trip","Airport transfer — ₹1,500 – ₹3,000","Total transport for 4–5 days: ₹3,000 – ₹7,000"] },
-      { type: "cta", content: "Pre-book your Changi airport transfer to skip taxi queues", link: "/blog/airport-transfer-booking-singapore/", linkText: "See Airport Transfer Options" },
+      { type: "cta", content: "Pre-book your Changi airport transfer to skip taxi queues", link: "/singapore/destination-guides/activity/airport-transfer-booking-singapore/", linkText: "See Airport Transfer Options" },
       { type: "heading", content: "Activity Cost in Singapore (Per Person, 2026 INR)" },
       { type: "list", items: ["Universal Studios Singapore — ₹5,500 – ₹7,000","Night Safari — ₹3,500 – ₹4,500","Gardens by the Bay (Cloud Forest + Flower Dome) — ₹1,500 – ₹2,500","Singapore Flyer — ₹2,500 – ₹3,500","Sentosa Cable Car — ₹2,500 – ₹3,500","Adventure Cove Waterpark — ₹4,500 – ₹6,000","Singapore River Cruise — ₹1,500 – ₹2,500","Average activity spend per person: ₹12,000 – ₹25,000"] },
       { type: "mid-activities", destination: "singapore", heading: "Popular Singapore Activities to Pre-Book" },

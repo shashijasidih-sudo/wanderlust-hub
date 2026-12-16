@@ -42,6 +42,9 @@ const withSlash = (path: string) => {
 const isGuidePage = (href: string) =>
   href.startsWith("/") && href.includes("/destination-guides/") && !href.includes("#") && !(href in LEGACY_REDIRECTS);
 
+/** Moved guides are listed once, from the shared map, under their own title and hub. */
+const MIGRATED_TO = new Set(MIGRATED_GUIDES.map((g) => g.to));
+
 const migratedFor = (hub: MigratedGuideHub): DirectoryGuide[] =>
   MIGRATED_GUIDES.filter((g) => g.hub === hub).map((g) => ({ title: g.title, href: g.to }));
 
@@ -57,7 +60,7 @@ function grouped(entries: Entry[], categories: Category[], seen: Set<string>, ex
   for (const e of entries) {
     if (e.external) continue;
     const href = withSlash(e.link);
-    if (!isGuidePage(href)) continue;
+    if (!isGuidePage(href) || MIGRATED_TO.has(href)) continue;
     const group = groups.find((g) => g.key === e.category);
     if (group) add(group, { title: e.title, href });
   }
@@ -74,7 +77,8 @@ function grouped(entries: Entry[], categories: Category[], seen: Set<string>, ex
 
 function flat(entries: { title: string; slug: string }[], seen: Set<string>, extra: DirectoryGuide[] = []): DirectoryGuide[] {
   const out: DirectoryGuide[] = [];
-  for (const guide of [...entries.map((e) => ({ title: e.title, href: withSlash(e.slug) })), ...extra]) {
+  const own = entries.map((e) => ({ title: e.title, href: withSlash(e.slug) })).filter((g) => !MIGRATED_TO.has(g.href));
+  for (const guide of [...own, ...extra]) {
     if (!isGuidePage(guide.href) || seen.has(guide.href)) continue;
     seen.add(guide.href);
     out.push(guide);

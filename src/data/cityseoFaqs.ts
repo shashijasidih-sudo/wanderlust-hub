@@ -33,7 +33,7 @@ export const cityseoFaqs: Record<string, SeoFaq[]> = {
   bangkok: [
     {
       question: "What are the best things to do in Bangkok for first-time visitors?",
-      answer: `First-time visitors should explore the Grand Palace, Wat Arun and Wat Pho, take a Chao Phraya River dinner cruise, and try Bangkok's famous street food. Browse our full ${link("/bangkok-things-to-do", "Bangkok things to do")} list or read the ${link("/blog/bangkok-activities-guide/", "Bangkok activities guide")} for itineraries.`,
+      answer: `First-time visitors should explore the Grand Palace, Wat Arun and Wat Pho, take a Chao Phraya River dinner cruise, and try Bangkok's famous street food. Browse our full ${link("/bangkok-things-to-do", "Bangkok things to do")} list or read the ${link("/thailand/bangkok/destination-guides/activity/bangkok-activities-guide/", "Bangkok activities guide")} for itineraries.`,
     },
     {
       question: "How many days are enough to explore Bangkok?",
@@ -64,7 +64,7 @@ export const cityseoFaqs: Record<string, SeoFaq[]> = {
   pattaya: [
     {
       question: "What are the top things to do in Pattaya?",
-      answer: `Top experiences include Coral Island, Nong Nooch Tropical Garden, Alcazar Show, Sanctuary of Truth and Walking Street nightlife. See the full ${link("/pattaya-things-to-do", "Pattaya things to do")} list or our ${link("/blog/best-pattaya-activities/", "best Pattaya activities guide")}.`,
+      answer: `Top experiences include Coral Island, Nong Nooch Tropical Garden, Alcazar Show, Sanctuary of Truth and Walking Street nightlife. See the full ${link("/pattaya-things-to-do", "Pattaya things to do")} list or our ${link("/thailand/pattaya/destination-guides/activity/best-pattaya-activities/", "best Pattaya activities guide")}.`,
     },
     {
       question: "Which is the best cabaret show in Pattaya?",
@@ -95,7 +95,7 @@ export const cityseoFaqs: Record<string, SeoFaq[]> = {
   phuket: [
     {
       question: "What are the must-do activities in Phuket?",
-      answer: `Phi Phi Islands, James Bond Island, Phang Nga Bay, Old Phuket Town and Simon Cabaret are the top picks. Browse all ${link("/phuket-things-to-do", "Phuket activities")} or read our ${link("/blog/top-phuket-tours", "top Phuket tours guide")}.`,
+      answer: `Phi Phi Islands, James Bond Island, Phang Nga Bay, Old Phuket Town and Simon Cabaret are the top picks. Browse all ${link("/phuket-things-to-do", "Phuket activities")} or read our ${link("/thailand/phuket/destination-guides/activity/top-phuket-island-tours/", "top Phuket tours guide")}.`,
     },
     {
       question: "Which is better — Phi Phi Islands by speedboat or big boat?",
@@ -157,19 +157,19 @@ export const cityseoFaqs: Record<string, SeoFaq[]> = {
   singapore: [
     {
       question: "What are the top attractions in Singapore?",
-      answer: `Marina Bay Sands, Gardens by the Bay, Sentosa Island, Universal Studios and Singapore Zoo top the list. Browse all ${link("/singapore-things-to-do", "Singapore activities")} or see our ${link("/blog/top-things-singapore/", "top things to do in Singapore")} guide.`,
+      answer: `Marina Bay Sands, Gardens by the Bay, Sentosa Island, Universal Studios and Singapore Zoo top the list. Browse all ${link("/singapore-things-to-do", "Singapore activities")} or see our ${link("/singapore/destination-guides/activity/top-things-singapore/", "top things to do in Singapore")} guide.`,
     },
     {
       question: "Is Universal Studios Singapore worth it?",
-      answer: `Yes — book ${link("/universal-studios-weekday", "weekday tickets")} for shorter queues or ${link("/universal-studios-weekend", "weekend passes")}. Read our ${link("/blog/universal-studios-singapore", "Universal Studios Singapore guide")} for ride tips.`,
+      answer: `Yes — book ${link("/universal-studios-weekday", "weekday tickets")} for shorter queues or ${link("/universal-studios-weekend", "weekend passes")}. Read our ${link("/singapore/destination-guides/activity/universal-studios-singapore-ticket-guide/", "Universal Studios Singapore guide")} for ride tips.`,
     },
     {
       question: "Singapore Zoo or Night Safari — which is better?",
-      answer: `${link("/singapore-zoo", "Singapore Zoo")} is great by day for families with kids. ${link("/night-safari-tickets", "Night Safari")} is a unique nocturnal experience — many visitors do both. See our ${link("/blog/night-safari-singapore", "Night Safari Singapore guide")}.`,
+      answer: `${link("/singapore-zoo", "Singapore Zoo")} is great by day for families with kids. ${link("/night-safari-tickets", "Night Safari")} is a unique nocturnal experience — many visitors do both. See our ${link("/singapore/destination-guides/activity/night-safari-singapore-booking-guide/", "Night Safari Singapore guide")}.`,
     },
     {
       question: "How many days do I need in Singapore?",
-      answer: `3 to 4 days covers Marina Bay, Sentosa, Gardens by the Bay, the Zoo and shopping. Combine with a ${link("/blog/singapore-summer-activities/", "summer activities itinerary")} for outdoor experiences.`,
+      answer: `3 to 4 days covers Marina Bay, Sentosa, Gardens by the Bay, the Zoo and shopping. Combine with a ${link("/singapore/destination-guides/activity/singapore-summer-activities/", "summer activities itinerary")} for outdoor experiences.`,
     },
     {
       question: "How do I get from Changi Airport to the city?",
@@ -177,7 +177,7 @@ export const cityseoFaqs: Record<string, SeoFaq[]> = {
     },
     {
       question: "Is Singapore expensive for Indian tourists?",
-      answer: `It's pricier than Thailand but mid-range with smart booking. Use a ${link("/blog/singapore-combo-pass/", "Singapore combo pass")}, eat at hawker centers (S$5–8 meals), and book attractions online for discounts.`,
+      answer: `It's pricier than Thailand but mid-range with smart booking. Use a ${link("/singapore/destination-guides/activity/singapore-combo-pass/", "Singapore combo pass")}, eat at hawker centers (S$5–8 meals), and book attractions online for discounts.`,
     },
     {
       question: "What is the best time to visit Singapore?",
@@ -192,7 +192,7 @@ export const cityseoFaqs: Record<string, SeoFaq[]> = {
     },
     {
       question: "Is Desert Safari worth doing in Dubai?",
-      answer: `Absolutely — choose ${link("/desert-safari", "premium Desert Safari")} with BBQ dinner and shows, or ${link("/desert-safari-sharing", "sharing safari")} for budget travelers. Read our ${link("/blog/dubai-desert-safari", "Desert Safari guide")}.`,
+      answer: `Absolutely — choose ${link("/desert-safari", "premium Desert Safari")} with BBQ dinner and shows, or ${link("/desert-safari-sharing", "sharing safari")} for budget travelers. Read our ${link("/dubai/destination-guides/dubai-desert-safari-new-attractions-guide/", "Desert Safari guide")}.`,
     },
     {
       question: "Burj Khalifa Prime or Non-Prime — which is better?",

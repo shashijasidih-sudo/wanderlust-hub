@@ -465,7 +465,6 @@ const BlogKrabiNightMarketsGuide = lazy(() => import("./pages/BlogKrabiNightMark
 const BlogKayakingAoThalaneKrabi = lazy(() => import("./pages/BlogKayakingAoThalaneKrabi"));
 const FreeDigitalMarketingCourse = lazy(() => import("./pages/FreeDigitalMarketingCourse"));
 const FreeAIToolsBusinessCourse = lazy(() => import("./pages/FreeAIToolsBusinessCourse"));
-const TravelBlog = lazy(() => import("./pages/TravelBlog"));
 
 
 const queryClient = new QueryClient();
@@ -484,9 +483,9 @@ const App = () => (
           <ApprovalBadge />
           <Suspense fallback={<InitialShellFallback />}><Routes>
           <Route path="/" element={<Index />} />
-          <Route path="/blog/" element={<TravelBlog />} />
+          <Route path="/blog/" element={<Navigate to="/destination-guides/" replace />} />
           <Route path="/destination-guides/" element={<DestinationGuidesDirectory />} />
-            {/* Guides also reachable at their destination-guide address (original /blog/ addresses unchanged) */}
+            {/* Guides moved from /blog/ to their destination-guide address; the old addresses redirect below */}
             <Route path="/thailand/destination-guides/airport-transfer-booking-thailand/" element={<BlogAirportTransferThailand />} />
             <Route path="/thailand/destination-guides/best-thailand-activities/" element={<BlogBestThailandActivities />} />
             <Route path="/thailand/destination-guides/thailand-adventure-activities-2026/" element={<BlogThailandAdventureActivities2026 />} />
@@ -777,29 +776,29 @@ const App = () => (
            <Route path="/thailand/pattaya/destination-guides/transfer/suvarnabhumi-to-pattaya/" element={<BlogSuvarnabhumiToPattaya />} />
            <Route path="/thailand/pattaya/destination-guides/transfer/don-mueang-to-pattaya/" element={<BlogDonMueangToPattaya />} />
            <Route path="/thailand/pattaya/destination-guides/transfer/private-vs-shared-transfers-pattaya/" element={<BlogPrivateVsSharedTransfersPattaya />} />
-            <Route path="/blog/airport-transfer-booking-thailand/" element={<BlogAirportTransferThailand />} />
+            <Route path="/blog/airport-transfer-booking-thailand/" element={<Navigate to="/thailand/destination-guides/airport-transfer-booking-thailand/" replace />} />
             <Route path="/thailand/destination-guides/airport-transfers-international-transport/" element={<BlogInternationalAirportTransfers />} />
             <Route path="/blog/airport-transfers-international-transport/" element={<Navigate to="/thailand/destination-guides/airport-transfers-international-transport/" replace />} />
-            <Route path="/blog/phi-phi-island-tours-thailand/" element={<BlogPhiPhiIslandTours />} />
+            <Route path="/blog/phi-phi-island-tours-thailand/" element={<Navigate to="/thailand/phuket/destination-guides/activity/phi-phi-island-tours-thailand/" replace />} />
             <Route path="/thailand/phuket/destination-guides/activity/movies-filmed-in-thailand/" element={<BlogMoviesFilmedInThailand />} />
             <Route path="/thailand/phuket/destination-guides/activity/movies-filmed-in-thailand" element={<BlogMoviesFilmedInThailand />} />
             <Route path="/blog/movies-filmed-in-thailand/" element={<Navigate to="/thailand/phuket/destination-guides/activity/movies-filmed-in-thailand/" replace />} />
             <Route path="/blog/movies-filmed-in-thailand" element={<Navigate to="/thailand/phuket/destination-guides/activity/movies-filmed-in-thailand/" replace />} />
-            <Route path="/blog/phuket-city-tour-tiger-kingdom-transfer-guide/" element={<BlogPhuketCityTourTigerKingdomTransferGuide />} />
-            <Route path="/blog/phuket-city-tour-tiger-kingdom-transfer-guide" element={<BlogPhuketCityTourTigerKingdomTransferGuide />} />
-            <Route path="/blog/best-thailand-activities/" element={<BlogBestThailandActivities />} />
-            <Route path="/blog/thailand-adventure-activities-2026/" element={<BlogThailandAdventureActivities2026 />} />
-            <Route path="/blog/singapore-summer-activities/" element={<BlogSingaporeSummerActivities />} />
-            <Route path="/blog/top-phuket-island-tours/" element={<BlogTopPhuketTours />} />
-            <Route path="/blog/bangkok-activities-guide/" element={<BlogBangkokActivitiesGuide />} />
-            <Route path="/blog/best-pattaya-activities/" element={<BlogBestPattayaActivities />} />
-            <Route path="/blog/best-singapore-attractions/" element={<BlogBestSingaporeAttractions />} />
-            <Route path="/blog/top-things-singapore/" element={<BlogTopThingsSingapore />} />
-            <Route path="/blog/universal-studios-singapore-guide/" element={<BlogUniversalStudiosSingapore />} />
-            <Route path="/blog/night-safari-singapore-guide/" element={<BlogNightSafariSingapore />} />
-            <Route path="/blog/thailand-island-combos/" element={<BlogThailandIslandCombos />} />
-            <Route path="/blog/thailand-food-experiences/" element={<BlogThailandFoodExperiences />} />
-            <Route path="/blog/thailand-trip-cost-from-india/" element={<BlogThailandTripCostFromIndia />} />
+            <Route path="/blog/phuket-city-tour-tiger-kingdom-transfer-guide/" element={<Navigate to="/thailand/phuket/destination-guides/activity/phuket-city-tour-tiger-kingdom-transfer-guide/" replace />} />
+            <Route path="/blog/phuket-city-tour-tiger-kingdom-transfer-guide" element={<Navigate to="/thailand/phuket/destination-guides/activity/phuket-city-tour-tiger-kingdom-transfer-guide/" replace />} />
+            <Route path="/blog/best-thailand-activities/" element={<Navigate to="/thailand/destination-guides/best-thailand-activities/" replace />} />
+            <Route path="/blog/thailand-adventure-activities-2026/" element={<Navigate to="/thailand/destination-guides/thailand-adventure-activities-2026/" replace />} />
+            <Route path="/blog/singapore-summer-activities/" element={<Navigate to="/singapore/destination-guides/activity/singapore-summer-activities/" replace />} />
+            <Route path="/blog/top-phuket-island-tours/" element={<Navigate to="/thailand/phuket/destination-guides/activity/top-phuket-island-tours/" replace />} />
+            <Route path="/blog/bangkok-activities-guide/" element={<Navigate to="/thailand/bangkok/destination-guides/activity/bangkok-activities-guide/" replace />} />
+            <Route path="/blog/best-pattaya-activities/" element={<Navigate to="/thailand/pattaya/destination-guides/activity/best-pattaya-activities/" replace />} />
+            <Route path="/blog/best-singapore-attractions/" element={<Navigate to="/singapore/destination-guides/activity/best-singapore-attractions/" replace />} />
+            <Route path="/blog/top-things-singapore/" element={<Navigate to="/singapore/destination-guides/activity/top-things-singapore/" replace />} />
+            <Route path="/blog/universal-studios-singapore-guide/" element={<Navigate to="/singapore/destination-guides/activity/universal-studios-singapore-ticket-guide/" replace />} />
+            <Route path="/blog/night-safari-singapore-guide/" element={<Navigate to="/singapore/destination-guides/activity/night-safari-singapore-booking-guide/" replace />} />
+            <Route path="/blog/thailand-island-combos/" element={<Navigate to="/thailand/destination-guides/thailand-island-combos/" replace />} />
+            <Route path="/blog/thailand-food-experiences/" element={<Navigate to="/thailand/destination-guides/thailand-food-experiences/" replace />} />
+            <Route path="/blog/thailand-trip-cost-from-india/" element={<Navigate to="/thailand/destination-guides/thailand-trip-cost-from-india/" replace />} />
             <Route path="/netherlands-smart-guides/" element={<NetherlandsSmartGuides />} />
             <Route path="/thailand/bangkok-airport-transfers/" element={<BangkokTransfers />} />
            {/* New SEO-friendly Bangkok Transfer slugs */}
@@ -981,10 +980,10 @@ const App = () => (
             <Route path="/singapore/destination-guides/itinerary/singapore-4-days-itinerary-with-night-safari/" element={<BlogSingapore4DaysItinerary />} />
             <Route path="/singapore/destination-guides/itinerary/singapore-5-days-complete-itinerary/" element={<BlogSingapore5DaysItinerary />} />
             <Route path="/singapore/destination-guides/itinerary/singapore-honeymoon-itinerary/" element={<BlogSingaporeHoneymoonItinerary />} />
-            <Route path="/blog/airport-transfer-booking-singapore/" element={<BlogSingaporeAirportTransfer />} />
-            <Route path="/blog/sentosa-activities-singapore/" element={<BlogSentosaActivities />} />
-            <Route path="/blog/singapore-combo-pass/" element={<BlogSingaporeComboPass />} />
-            <Route path="/blog/singapore-food-experiences/" element={<BlogSingaporeFoodExperiences />} />
+            <Route path="/blog/airport-transfer-booking-singapore/" element={<Navigate to="/singapore/destination-guides/activity/airport-transfer-booking-singapore/" replace />} />
+            <Route path="/blog/sentosa-activities-singapore/" element={<Navigate to="/singapore/destination-guides/activity/sentosa-activities-singapore/" replace />} />
+            <Route path="/blog/singapore-combo-pass/" element={<Navigate to="/singapore/destination-guides/activity/singapore-combo-pass/" replace />} />
+            <Route path="/blog/singapore-food-experiences/" element={<Navigate to="/singapore/destination-guides/activity/singapore-food-experiences/" replace />} />
             <Route path="/singapore-activities/" element={<Singapore />} />
             <Route path="/singapore/" element={<Navigate to="/singapore-activities/" replace />} />
             <Route path="/singapore/things-to-do/" element={<SingaporeThingsToDo />} />

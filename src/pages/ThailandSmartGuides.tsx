@@ -25,6 +25,8 @@ import tigerImg from "@/assets/tiger-1.webp";
 import bangkokCityImg from "@/assets/bangkok-city-1.jpg";
 import phiPhiBoatImg from "@/assets/phi-phi-boat.jpeg";
 import CityExploreLinks from "@/components/CityExploreLinks";
+import movedThailandActivitiesImg from "@/assets/hero-thailand-adventure.jpg";
+import movedThailandAdventureImg from "@/assets/blog/thailand-adventure-2026/hero-thailand-adventure.webp";
 
 
 type CityKey = "bangkok" | "phuket" | "krabi" | "pattaya" | "chiang-mai" | "koh-samui" | "multi-city";
@@ -45,11 +47,11 @@ interface BlogArticle {
 const blogArticles: BlogArticle[] = [
   { id: -7, title: "Airport Transfers and International Transport: Everything You Need to Know", description: "Planning airport transfers abroad? Compare private transfers, taxis, vehicle sizes, flight delays and pickup tips for Thailand, Singapore and Dubai.", category: "Thailand Transfers", image: `https://id-preview--72e37307-dbb0-4c5e-9a42-c8633824894d.lovable.app${airportTransfersHero.url}`, author: "Yellodae Travel Expert", date: "Oct 29, 2026", readTime: "12 min read", slug: "/thailand/destination-guides/airport-transfers-international-transport/", city: "multi-city" },
   { id: -6, title: "Bollywood to Hollywood: 15 Famous Movies Filmed in Thailand", description: "Discover famous Bollywood and Hollywood movies filmed in Thailand, from Kaho Naa Pyaar Hai and The Beach to James Bond — plus the real locations and tours to visit them.", category: "Thailand Travel Guide", image: moviesThailandHero, author: "Yellodae Travel Expert", date: "Aug 16, 2026", readTime: "15 min read", slug: "/thailand/phuket/destination-guides/activity/movies-filmed-in-thailand/", city: "multi-city" },
-  { id: -5, title: "Thailand Trip Cost From India (2026 Guide): Budget vs Mid-Range vs Luxury", description: "Complete 2026 breakdown of Thailand trip cost from India — flights, hotels, visa, food, transfers and activities for budget, mid-range and luxury travelers.", category: "Thailand Travel Guide", image: bangkokCityImg, author: "Yellodae Travel Expert", date: "Jun 4, 2026", readTime: "12 min read", slug: "/blog/thailand-trip-cost-from-india/", city: "multi-city" },
-  { id: -3, title: "Complete Guide to Thailand Island Combos", description: "Discover the best Thailand island combos — Phuket + Phi Phi, Krabi combos, Koh Samui packages. Plan your dream tropical escape.", category: "Island Adventures", image: phiPhiImg, author: "Yellodae Travel Expert", date: "Mar 3, 2026", readTime: "10 min read", slug: "/blog/thailand-island-combos/", city: "multi-city" },
-  { id: -4, title: "Complete Guide to Thailand Food Experiences", description: "Discover the best Thailand food experiences — from Bangkok street food to Phuket seafood, floating markets to rooftop dining.", category: "Food Tours", image: bangkokSkywalkImg, author: "Yellodae Travel Expert", date: "Mar 5, 2026", readTime: "11 min read", slug: "/blog/thailand-food-experiences/", city: "multi-city" },
-  { id: 0, title: "Complete Guide to Airport Transfer Booking in Thailand", description: "Everything about airport transfers in Thailand — routes, types, tips, and the best platform to book your Suvarnabhumi, Phuket, or Krabi transfer.", category: "Thailand Transfers", image: bangkokCityImg, author: "Yellodae Travel Expert", date: "Feb 19, 2026", readTime: "8 min read", slug: "/blog/airport-transfer-booking-thailand/", city: "multi-city" },
-  { id: -1, title: "Complete Guide to Phi Phi Island Tours in Thailand", description: "Plan the perfect Phi Phi Island tour — speedboat, longtail, or luxury private tours. Maya Bay, snorkelling, and everything you need to know.", category: "Island Adventures", image: phiPhiBoatImg, author: "Yellodae Island Expert", date: "Feb 22, 2026", readTime: "10 min read", slug: "/blog/phi-phi-island-tours-thailand/", city: "phuket" },
+  { id: -5, title: "Thailand Trip Cost From India (2026 Guide): Budget vs Mid-Range vs Luxury", description: "Complete 2026 breakdown of Thailand trip cost from India — flights, hotels, visa, food, transfers and activities for budget, mid-range and luxury travelers.", category: "Thailand Travel Guide", image: bangkokCityImg, author: "Yellodae Travel Expert", date: "Jun 4, 2026", readTime: "12 min read", slug: "/thailand/destination-guides/thailand-trip-cost-from-india/", city: "multi-city" },
+  { id: -3, title: "Complete Guide to Thailand Island Combos", description: "Discover the best Thailand island combos — Phuket + Phi Phi, Krabi combos, Koh Samui packages. Plan your dream tropical escape.", category: "Island Adventures", image: phiPhiImg, author: "Yellodae Travel Expert", date: "Mar 3, 2026", readTime: "10 min read", slug: "/thailand/destination-guides/thailand-island-combos/", city: "multi-city" },
+  { id: -4, title: "Complete Guide to Thailand Food Experiences", description: "Discover the best Thailand food experiences — from Bangkok street food to Phuket seafood, floating markets to rooftop dining.", category: "Food Tours", image: bangkokSkywalkImg, author: "Yellodae Travel Expert", date: "Mar 5, 2026", readTime: "11 min read", slug: "/thailand/destination-guides/thailand-food-experiences/", city: "multi-city" },
+  { id: 0, title: "Complete Guide to Airport Transfer Booking in Thailand", description: "Everything about airport transfers in Thailand — routes, types, tips, and the best platform to book your Suvarnabhumi, Phuket, or Krabi transfer.", category: "Thailand Transfers", image: bangkokCityImg, author: "Yellodae Travel Expert", date: "Feb 19, 2026", readTime: "8 min read", slug: "/thailand/destination-guides/airport-transfer-booking-thailand/", city: "multi-city" },
+  { id: -1, title: "Complete Guide to Phi Phi Island Tours in Thailand", description: "Plan the perfect Phi Phi Island tour — speedboat, longtail, or luxury private tours. Maya Bay, snorkelling, and everything you need to know.", category: "Island Adventures", image: phiPhiBoatImg, author: "Yellodae Island Expert", date: "Feb 22, 2026", readTime: "10 min read", slug: "/thailand/phuket/destination-guides/activity/phi-phi-island-tours-thailand/", city: "phuket" },
   { id: 1, title: "Top 10 Beaches to Visit in Thailand", description: "Discover the most stunning beaches from Phuket to Krabi, featuring crystal-clear waters and pristine white sand.", category: "Beach Adventures", image: phiPhiImg, author: "Travel Expert", date: "Nov 25, 2024", readTime: "8 min read", slug: "/thailand/", city: "multi-city" },
   { id: 2, title: "A Complete Guide to Thai Street Food", description: "From Pad Thai to Som Tam, explore the vibrant street food culture that makes Thailand a foodie paradise.", category: "Food Tours", image: bangkokSkywalkImg, author: "Food Blogger", date: "Nov 22, 2024", readTime: "10 min read", slug: "/thailand/", city: "bangkok" },
   { id: 3, title: "Ancient Temples of Bangkok: A Spiritual Journey", description: "Explore the magnificent temples of Bangkok including Wat Phra Kaew, Wat Arun, and Wat Pho.", category: "Cultural Sites", image: jamesBondImg, author: "Culture Guide", date: "Nov 20, 2024", readTime: "12 min read", slug: "/thailand/", city: "bangkok" },
@@ -61,7 +63,9 @@ const blogArticles: BlogArticle[] = [
   { id: 9, title: "Ayutthaya Day Trip: UNESCO Heritage Sites", description: "Plan your perfect day trip to the ancient capital of Ayutthaya from Bangkok.", category: "Cultural Sites", image: tigerImg, author: "History Buff", date: "Nov 5, 2024", readTime: "10 min read", slug: "/thailand/bangkok-activities/ayutthaya-day-tour-from-bangkok/", city: "bangkok" },
   { id: 10, title: "Phuket's Hidden Gems: Secret Beaches", description: "Escape the crowds and discover Phuket's lesser-known beaches and hidden coves.", category: "Beach Adventures", image: phiPhiImg, author: "Local Guide", date: "Nov 2, 2024", readTime: "7 min read", slug: "/thailand/phuket-activities/", city: "phuket" },
   { id: 11, title: "Traditional Thai Massage: Complete Guide", description: "Everything you need to know about experiencing authentic Thai massage therapy.", category: "Cultural Sites", image: massageImg, author: "Wellness Expert", date: "Oct 30, 2024", readTime: "9 min read", slug: "/thailand/bangkok-activities/thai-massage-spa-deals-bangkok/", city: "bangkok" },
-  { id: 12, title: "Bangkok to Chiang Mai: The Ultimate Road Trip", description: "Plan an epic road trip through Thailand's heartland with stops at hidden temples and local markets.", category: "Cultural Sites", image: elephantImg, author: "Road Tripper", date: "Oct 28, 2024", readTime: "14 min read", slug: "/thailand/", city: "chiang-mai" }
+  { id: 12, title: "Bangkok to Chiang Mai: The Ultimate Road Trip", description: "Plan an epic road trip through Thailand's heartland with stops at hidden temples and local markets.", category: "Cultural Sites", image: elephantImg, author: "Road Tripper", date: "Oct 28, 2024", readTime: "14 min read", slug: "/thailand/", city: "chiang-mai" },
+  { id: -8, title: "Best Thailand Activities 2026: 15 Top Tours to Book Online", description: "Top 15 Thailand activities to book online in 2026 — island hopping, temples, cabaret shows and wildlife safaris across Bangkok, Phuket, Krabi and Pattaya.", category: "Thailand Travel Guide", image: movedThailandActivitiesImg, author: "Yellodae Travel Expert", date: "Mar 5, 2026", readTime: "12 min read", slug: "/thailand/destination-guides/best-thailand-activities/", city: "multi-city" },
+  { id: -9, title: "The Ultimate Guide to Adventure Activities in Thailand for an Exciting Summer Trip (2026 Edition)", description: "Scuba diving, jungle trekking, rock climbing, rafting, ziplining and hidden gems — your complete 2026 summer guide to the best Thailand adventure activities.", category: "Thailand Travel Guide", image: movedThailandAdventureImg, author: "Yellodae Travel Expert", date: "Apr 28, 2026", readTime: "11 min read", slug: "/thailand/destination-guides/thailand-adventure-activities-2026/", city: "multi-city" },
 ];
 
 const CITY_ORDER: { key: CityKey | "all"; label: string }[] = [
@@ -80,10 +84,17 @@ const ThailandSmartGuides = () => {
 
   const groupedByCity = useMemo(() => {
     const rest = blogArticles.slice(1);
-    return CITY_ORDER.filter((c) => c.key !== "all").map((c) => ({
+    // Country-level guides have no city tab; list them first so each stays reachable from this hub.
+    const thailandWide = {
+      key: "multi-city" as const,
+      label: "Thailand-wide Guides",
+      articles: rest.filter((a) => a.city === "multi-city" && a.slug.includes("/destination-guides/")),
+    };
+    const byCity = CITY_ORDER.filter((c) => c.key !== "all").map((c) => ({
       ...c,
       articles: rest.filter((a) => a.city === c.key),
     }));
+    return [thailandWide, ...byCity];
   }, []);
 
   const visibleGroups =

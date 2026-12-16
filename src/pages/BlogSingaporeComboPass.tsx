@@ -88,10 +88,10 @@ const BlogSingaporeComboPass = () => {
       guidesLink="/singapore/destination-guides"
       guidesLabel="Singapore Guides"
       relatedLinks={[
-        { title: "Best Singapore Attraction Tickets", link: "/blog/best-singapore-attractions/" },
-        { title: "Top Things to Do in Singapore", link: "/blog/top-things-singapore/" },
-        { title: "Universal Studios Singapore Guide", link: "/blog/universal-studios-singapore-guide/" },
-        { title: "Night Safari Singapore Guide", link: "/blog/night-safari-singapore-guide/" },
+        { title: "Best Singapore Attraction Tickets", link: "/singapore/destination-guides/activity/best-singapore-attractions/" },
+        { title: "Top Things to Do in Singapore", link: "/singapore/destination-guides/activity/top-things-singapore/" },
+        { title: "Universal Studios Singapore Guide", link: "/singapore/destination-guides/activity/universal-studios-singapore-ticket-guide/" },
+        { title: "Night Safari Singapore Guide", link: "/singapore/destination-guides/activity/night-safari-singapore-booking-guide/" },
       ]}
       sections={[
         { type: "paragraph", content: "Planning a trip to Singapore and want to explore more while spending less? A Singapore Combo Pass is the perfect way to enjoy multiple top attractions at discounted prices with hassle-free entry. Whether you're looking for Singapore combo pass booking or searching for the best Singapore combo pass, this complete guide will help you plan smarter and travel better." },

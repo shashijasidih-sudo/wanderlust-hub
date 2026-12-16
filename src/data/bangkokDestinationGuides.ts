@@ -238,7 +238,7 @@ export const bangkokBlogs: BangkokBlogEntry[] = [
     image: bangkokCity,
     date: "Mar 1, 2026",
     readTime: "9 min read",
-    link: "/blog/bangkok-activities-guide/",
+    link: "/thailand/bangkok/destination-guides/activity/bangkok-activities-guide/",
     external: true,
   },
   {
@@ -282,7 +282,7 @@ export const bangkokBlogs: BangkokBlogEntry[] = [
     image: grandPalaceWatArun,
     date: "Feb 25, 2026",
     readTime: "10 min read",
-    link: "/blog/best-thailand-activities/",
+    link: "/thailand/destination-guides/best-thailand-activities/",
     external: true,
   },
   {
@@ -293,7 +293,7 @@ export const bangkokBlogs: BangkokBlogEntry[] = [
     image: bangkokRiverside,
     date: "Feb 12, 2026",
     readTime: "8 min read",
-    link: "/blog/bangkok-activities-guide/",
+    link: "/thailand/bangkok/destination-guides/activity/bangkok-activities-guide/",
     external: true,
   },
   {
@@ -304,7 +304,7 @@ export const bangkokBlogs: BangkokBlogEntry[] = [
     image: floatingMarket,
     date: "Mar 5, 2026",
     readTime: "11 min read",
-    link: "/blog/thailand-food-experiences/",
+    link: "/thailand/destination-guides/thailand-food-experiences/",
     external: true,
   },
 

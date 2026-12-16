@@ -87,10 +87,10 @@ const BlogTopPhuketTours = () => {
       guidesLink="/thailand/destination-guides"
       guidesLabel="Thailand Guides"
       relatedLinks={[
-        { title: "Best Thailand Activities to Book Online", link: "/blog/best-thailand-activities/" },
-        { title: "Bangkok Activities Booking Guide", link: "/blog/bangkok-activities-guide/" },
-        { title: "Best Pattaya Activities for First-Time Visitors", link: "/blog/best-pattaya-activities/" },
-        { title: "Phi Phi Island Tours Complete Guide", link: "/blog/phi-phi-island-tours-thailand/" },
+        { title: "Best Thailand Activities to Book Online", link: "/thailand/destination-guides/best-thailand-activities/" },
+        { title: "Bangkok Activities Booking Guide", link: "/thailand/bangkok/destination-guides/activity/bangkok-activities-guide/" },
+        { title: "Best Pattaya Activities for First-Time Visitors", link: "/thailand/pattaya/destination-guides/activity/best-pattaya-activities/" },
+        { title: "Phi Phi Island Tours Complete Guide", link: "/thailand/phuket/destination-guides/activity/phi-phi-island-tours-thailand/" },
       ]}
       sections={[
         { type: "paragraph", content: "Phuket is Thailand's largest island and one of the most popular destinations for Indian travelers. With its stunning beaches, world-class island tours, vibrant nightlife, and delicious food, Phuket offers an unforgettable vacation experience. This comprehensive guide covers the best island tours and activities available from Phuket — all bookable online with instant confirmation." },

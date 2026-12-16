@@ -988,6 +988,31 @@ RedirectMatch 301 ^/blog/dubai-shopping-tours/?$ https://yellodae.com/dubai/dest
 RedirectMatch 301 ^/blog/dubai-food-experiences/?$ https://yellodae.com/dubai/destination-guides/dubai-food-experiences/
 RedirectMatch 301 ^/blog/dubai-desert-safari-new-attractions-guide/?$ https://yellodae.com/dubai/destination-guides/dubai-desert-safari-new-attractions-guide/
 
+# Blog articles moved to their destination-guide addresses; /blog/ listing replaced by the guide directory (301, one hop)
+RedirectMatch 301 ^/blog/?$ https://yellodae.com/destination-guides/
+RedirectMatch 301 ^/blog/airport-transfer-booking-thailand/?$ https://yellodae.com/thailand/destination-guides/airport-transfer-booking-thailand/
+RedirectMatch 301 ^/blog/best-thailand-activities/?$ https://yellodae.com/thailand/destination-guides/best-thailand-activities/
+RedirectMatch 301 ^/blog/thailand-adventure-activities-2026/?$ https://yellodae.com/thailand/destination-guides/thailand-adventure-activities-2026/
+RedirectMatch 301 ^/blog/thailand-food-experiences/?$ https://yellodae.com/thailand/destination-guides/thailand-food-experiences/
+RedirectMatch 301 ^/blog/thailand-island-combos/?$ https://yellodae.com/thailand/destination-guides/thailand-island-combos/
+RedirectMatch 301 ^/blog/thailand-trip-cost-from-india/?$ https://yellodae.com/thailand/destination-guides/thailand-trip-cost-from-india/
+RedirectMatch 301 ^/blog/bangkok-activities-guide/?$ https://yellodae.com/thailand/bangkok/destination-guides/activity/bangkok-activities-guide/
+RedirectMatch 301 ^/blog/best-pattaya-activities/?$ https://yellodae.com/thailand/pattaya/destination-guides/activity/best-pattaya-activities/
+RedirectMatch 301 ^/blog/top-phuket-island-tours/?$ https://yellodae.com/thailand/phuket/destination-guides/activity/top-phuket-island-tours/
+RedirectMatch 301 ^/blog/phi-phi-island-tours-thailand/?$ https://yellodae.com/thailand/phuket/destination-guides/activity/phi-phi-island-tours-thailand/
+RedirectMatch 301 ^/blog/phuket-city-tour-tiger-kingdom-transfer-guide/?$ https://yellodae.com/thailand/phuket/destination-guides/activity/phuket-city-tour-tiger-kingdom-transfer-guide/
+RedirectMatch 301 ^/blog/airport-transfer-booking-singapore/?$ https://yellodae.com/singapore/destination-guides/activity/airport-transfer-booking-singapore/
+RedirectMatch 301 ^/blog/best-singapore-attractions/?$ https://yellodae.com/singapore/destination-guides/activity/best-singapore-attractions/
+RedirectMatch 301 ^/blog/top-things-singapore/?$ https://yellodae.com/singapore/destination-guides/activity/top-things-singapore/
+RedirectMatch 301 ^/blog/sentosa-activities-singapore/?$ https://yellodae.com/singapore/destination-guides/activity/sentosa-activities-singapore/
+RedirectMatch 301 ^/blog/singapore-combo-pass/?$ https://yellodae.com/singapore/destination-guides/activity/singapore-combo-pass/
+RedirectMatch 301 ^/blog/singapore-food-experiences/?$ https://yellodae.com/singapore/destination-guides/activity/singapore-food-experiences/
+RedirectMatch 301 ^/blog/singapore-summer-activities/?$ https://yellodae.com/singapore/destination-guides/activity/singapore-summer-activities/
+RedirectMatch 301 ^/blog/night-safari-singapore-guide/?$ https://yellodae.com/singapore/destination-guides/activity/night-safari-singapore-booking-guide/
+RedirectMatch 301 ^/blog/universal-studios-singapore-guide/?$ https://yellodae.com/singapore/destination-guides/activity/universal-studios-singapore-ticket-guide/
+RedirectMatch 301 ^/blog/airport-transfer-thailand/?$ https://yellodae.com/thailand/destination-guides/airport-transfer-booking-thailand/
+RedirectMatch 301 ^/blog/top-phuket-tours/?$ https://yellodae.com/thailand/phuket/destination-guides/activity/top-phuket-island-tours/
+
 # City activity listing pages moved to -activities slugs (301)
 RedirectMatch 301 ^/thailand/bangkok/?$ https://yellodae.com/thailand/bangkok-activities/
 RedirectMatch 301 ^/thailand/pattaya/?$ https://yellodae.com/thailand/pattaya-activities/

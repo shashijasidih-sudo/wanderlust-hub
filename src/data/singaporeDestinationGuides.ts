@@ -18,6 +18,12 @@ import marinaBayDayImg from "@/assets/singapore-marina-bay-sands-day-1.jpg";
 import cityscapeWomanImg from "@/assets/singapore-cityscape-woman-1.jpg";
 import merlionNightImg from "@/assets/singapore-merlion-night-1.jpg";
 import coupleWalkingImg from "@/assets/singapore-couple-walking-1.webp";
+import movedSgMarinaImg from "@/assets/singapore-marina-bay-sands-night-1.webp";
+import movedSgGardensImg from "@/assets/singapore-gardens-bay-night-1.jpg";
+import movedSgUniversalImg from "@/assets/singapore-universal-studios.webp";
+import movedSgMerlionImg from "@/assets/singapore-merlion-night-1.jpg";
+import movedSgSummerImg from "@/assets/blog/singapore-summer-2026/hero-sentosa.webp";
+import movedSgNightSafariImg from "@/assets/singapore-night-safari.jpg";
 
 
 export type SingaporeBlogCategory =
@@ -217,6 +223,60 @@ export const singaporeBlogs: SingaporeBlogEntry[] = [
     description: "Honest 2026 answer for Indians — category-wise cost breakdown, smart saving tips and budget vs mid-range vs luxury trip totals in INR.",
     category: "indian-audience", image: merlionNightImg, date: "May 20, 2026", readTime: "12 min read",
     link: "/singapore/destination-guides/indian-audience/is-singapore-expensive-for-indian-travelers/",
+  },
+  {
+    title: "Complete Guide to Airport Transfer Booking in Singapore",
+    description: "Everything you need to know about booking airport transfers from Singapore Changi Airport — types, popular routes, tips, and the best platform to book.",
+    category: "activity", image: movedSgMarinaImg, date: "Feb 18, 2026", readTime: "8 min read",
+    link: "/singapore/destination-guides/activity/airport-transfer-booking-singapore/",
+  },
+  {
+    title: "Best Singapore Attraction Tickets for Indian Travelers 2026",
+    description: "Complete guide to booking Singapore attraction tickets online — from Gardens by the Bay to Universal Studios. Best prices, instant confirmation, and tips for Indian travelers.",
+    category: "activity", image: movedSgGardensImg, date: "Mar 8, 2026", readTime: "10 min read",
+    link: "/singapore/destination-guides/activity/best-singapore-attractions/",
+  },
+  {
+    title: "Top Things to Do in Singapore — Complete 2026 Guide",
+    description: "Discover the best things to do in Singapore from Marina Bay to Sentosa. Activities, attractions, tours & tickets — all bookable online with instant confirmation.",
+    category: "activity", image: movedSgMarinaImg, date: "Mar 8, 2026", readTime: "11 min read",
+    link: "/singapore/destination-guides/activity/top-things-singapore/",
+  },
+  {
+    title: "Complete Guide to Sentosa Activities in Singapore",
+    description: "Discover the best Sentosa Island activities — from Universal Studios and SEA Aquarium to beaches and Sky Helix. Your complete guide to Singapore's playground.",
+    category: "activity", image: movedSgUniversalImg, date: "Feb 21, 2026", readTime: "10 min read",
+    link: "/singapore/destination-guides/activity/sentosa-activities-singapore/",
+  },
+  {
+    title: "Complete Guide to Singapore Combo Pass — Save Up to 40%",
+    description: "Everything about Singapore Combo Pass — best attractions, pricing, how to book, and tips. Save up to 40% on Universal Studios, Gardens by the Bay, Night Safari & more.",
+    category: "activity", image: movedSgGardensImg, date: "Mar 2, 2026", readTime: "9 min read",
+    link: "/singapore/destination-guides/activity/singapore-combo-pass/",
+  },
+  {
+    title: "Complete Guide to Singapore Food Experiences — Best Culinary Adventures 2026",
+    description: "Discover the best Singapore food experiences — from hawker centres to Chinatown food tours, Little India flavors to night food markets. Plan your culinary journey.",
+    category: "activity", image: movedSgMerlionImg, date: "Mar 6, 2026", readTime: "10 min read",
+    link: "/singapore/destination-guides/activity/singapore-food-experiences/",
+  },
+  {
+    title: "Best Singapore Summer Activities 2026",
+    description: "Top Singapore summer activities 2026 — Sentosa, Gardens by the Bay, Night Safari, Marina Bay and East Coast Park outdoor experiences.",
+    category: "activity", image: movedSgSummerImg, date: "Apr 28, 2026", readTime: "9 min read",
+    link: "/singapore/destination-guides/activity/singapore-summer-activities/",
+  },
+  {
+    title: "Singapore Night Safari Booking Guide 2026",
+    description: "Complete guide to Singapore Night Safari — ticket options, what to expect, best time to visit, animal encounters, and how to book the cheapest tickets online.",
+    category: "activity", image: movedSgNightSafariImg, date: "Mar 8, 2026", readTime: "9 min read",
+    link: "/singapore/destination-guides/activity/night-safari-singapore-booking-guide/",
+  },
+  {
+    title: "Universal Studios Singapore Ticket Guide 2026",
+    description: "Everything you need to know about Universal Studios Singapore tickets — prices, best time to visit, top rides, and how to book the cheapest tickets online.",
+    category: "activity", image: movedSgUniversalImg, date: "Mar 8, 2026", readTime: "9 min read",
+    link: "/singapore/destination-guides/activity/universal-studios-singapore-ticket-guide/",
   },
 ];
 

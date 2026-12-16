@@ -88,10 +88,10 @@ const BlogSingaporeFoodExperiences = () => {
       guidesLink="/singapore/destination-guides"
       guidesLabel="Singapore Guides"
       relatedLinks={[
-        { title: "Best Singapore Attraction Tickets", link: "/blog/best-singapore-attractions/" },
-        { title: "Singapore Combo Pass Guide", link: "/blog/singapore-combo-pass/" },
-        { title: "Top Things to Do in Singapore", link: "/blog/top-things-singapore/" },
-        { title: "Sentosa Island Activities Guide", link: "/blog/sentosa-activities-singapore/" },
+        { title: "Best Singapore Attraction Tickets", link: "/singapore/destination-guides/activity/best-singapore-attractions/" },
+        { title: "Singapore Combo Pass Guide", link: "/singapore/destination-guides/activity/singapore-combo-pass/" },
+        { title: "Top Things to Do in Singapore", link: "/singapore/destination-guides/activity/top-things-singapore/" },
+        { title: "Sentosa Island Activities Guide", link: "/singapore/destination-guides/activity/sentosa-activities-singapore/" },
       ]}
       sections={[
         { type: "paragraph", content: "Singapore is known as one of the world's best food destinations, where cultures blend together to create unforgettable flavors. From street food at hawker centres to fine dining restaurants, the city offers endless opportunities for travellers to enjoy authentic dishes and unique culinary adventures." },

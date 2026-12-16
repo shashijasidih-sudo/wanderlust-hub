@@ -32,7 +32,7 @@ const BlogSingaporeAirportTransfer = () => {
         "Yellodae Singapore",
       ]}
       relatedLinks={[
-        { title: "Sentosa Activities Guide", link: "/blog/sentosa-activities-singapore/" },
+        { title: "Sentosa Activities Guide", link: "/singapore/destination-guides/activity/sentosa-activities-singapore/" },
         { title: "Singapore Transfers", link: "/singapore-budget-airport-transfers/" },
         { title: "Singapore City Tour", link: "/singapore-activities/singapore-city-tour/" },
         { title: "Gardens by the Bay", link: "/singapore-activities/gardens-by-the-bay-tickets-and-transfers/" },
