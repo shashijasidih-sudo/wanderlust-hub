@@ -24,7 +24,7 @@ const BlogPattayaVsPhuket = () => (
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",
-      transfersLink: "/thailand/pattaya/bangkok-airport-to-pattaya-transfer/",
+      transfersLink: "/thailand/pattaya-transfers/",
     }}
     comparisonItems={[
       { name: "Pattaya", link: "/thailand/pattaya/things-to-do/" },

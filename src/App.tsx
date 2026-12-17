@@ -844,6 +844,7 @@ const App = () => (
              <Route path="/thailand/pattaya/pattaya-hotel-safari-world-to-suvarnabhumi-airport-transfer/" element={<Navigate to="/thailand/pattaya-transfers/pattaya-hotel-safari-world-to-suvarnabhumi-airport-transfer/" replace />} />
              <Route path="/thailand/pattaya-transfers/pattaya-hotel-to-don-mueang-airport-transfer/" element={<PattayaDmkAirportDropoff />} />
              <Route path="/thailand/pattaya/pattaya-hotel-to-don-mueang-airport-transfer/" element={<Navigate to="/thailand/pattaya-transfers/pattaya-hotel-to-don-mueang-airport-transfer/" replace />} />
+             <Route path="/thailand/pattaya/bangkok-airport-to-pattaya-transfer/" element={<Navigate to="/thailand/pattaya-transfers/" replace />} />
              <Route path="/thailand/pattaya-transfers/pattaya-hotel-two-temple-tour-to-don-mueang-airport-transfer/" element={<PattayaTempleTourDmkAirport />} />
              <Route path="/thailand/pattaya/pattaya-hotel-two-temple-tour-to-don-mueang-airport-transfer/" element={<Navigate to="/thailand/pattaya-transfers/pattaya-hotel-two-temple-tour-to-don-mueang-airport-transfer/" replace />} />
              <Route path="/thailand/pattaya-transfers/pattaya-hotel-indra-square-shopping-to-don-mueang-airport-transfer/" element={<PattayaIndraSquareDmkAirport />} />

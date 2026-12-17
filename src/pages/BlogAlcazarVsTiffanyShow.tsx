@@ -24,7 +24,7 @@ const BlogAlcazarVsTiffanyShow = () => (
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",
-      transfersLink: "/thailand/pattaya/bangkok-airport-to-pattaya-transfer/",
+      transfersLink: "/thailand/pattaya-transfers/",
     }}
     comparisonItems={[
       { name: "Alcazar Cabaret Show", link: "/thailand/pattaya/alcazar-cabaret-show-with-transfer/" },

@@ -24,7 +24,7 @@ const BlogCoralIslandTourVsKohLarnDIY = () => (
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",
-      transfersLink: "/thailand/pattaya/bangkok-airport-to-pattaya-transfer/",
+      transfersLink: "/thailand/pattaya-transfers/",
     }}
     comparisonItems={[
       { name: "Coral Island Package Tour", link: "/thailand/pattaya/coral-island-tour/" },

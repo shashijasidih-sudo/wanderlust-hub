@@ -24,7 +24,7 @@ const BlogPattayaActivityPrices = () => (
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",
-      transfersLink: "/thailand/pattaya/bangkok-airport-to-pattaya-transfer/",
+      transfersLink: "/thailand/pattaya-transfers/",
     }}
     relatedActivities={[
       { title: "Coral Island Pattaya Guide 2026", link: "/thailand/pattaya/destination-guides/activity/coral-island-pattaya-guide/" },

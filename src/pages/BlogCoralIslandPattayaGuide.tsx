@@ -24,7 +24,7 @@ const BlogCoralIslandPattayaGuide = () => (
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",
-      transfersLink: "/thailand/pattaya/bangkok-airport-to-pattaya-transfer/",
+      transfersLink: "/thailand/pattaya-transfers/",
     }}
     relatedActivities={[
       { title: "Sanctuary of Truth Pattaya Guide", link: "/thailand/pattaya/destination-guides/activity/sanctuary-of-truth-guide/" },

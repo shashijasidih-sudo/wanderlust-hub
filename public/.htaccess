@@ -503,6 +503,7 @@ RedirectMatch 301 ^/thailand/phuket/james-bond-island-sea-canoe/?$ https://yello
 RedirectMatch 301 ^/thailand/phuket/phi-phi-maya-khai-speedboat/?$ https://yellodae.com/thailand/phuket-activities/phi-phi-maya-bay-khai-island-speedboat-tour-with-transfer/
 RedirectMatch 301 ^/thailand/bangkok/budget-airport-transfers/?$ https://yellodae.com/thailand/bangkok-airport-transfers/
 RedirectMatch 301 ^/thailand/pattaya/budget-airport-transfers/?$ https://yellodae.com/thailand/pattaya-transfers/
+RedirectMatch 301 ^/thailand/pattaya/bangkok-airport-to-pattaya-transfer/?$ https://yellodae.com/thailand/pattaya-transfers/
 RedirectMatch 301 ^/thailand/pattaya/safari-world-bkk-airport/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-safari-world-to-suvarnabhumi-airport-transfer/
 RedirectMatch 301 ^/thailand/pattaya/indra-square-dmk-airport/?$ https://yellodae.com/thailand/pattaya-transfers/pattaya-hotel-indra-square-shopping-to-don-mueang-airport-transfer/
 RedirectMatch 301 ^/thailand/krabi/phuket-kbv-airport-dropoff/?$ https://yellodae.com/thailand/krabi-airport-transfers/phuket-hotel-to-krabi-airport-transfer/
