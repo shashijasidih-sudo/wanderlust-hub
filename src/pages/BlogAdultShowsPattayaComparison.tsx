@@ -31,7 +31,7 @@ const BlogAdultShowsPattayaComparison = () => (
       { name: "Show 69" },
       { name: "Show 89" },
       { name: "Alcazar Cabaret", link: "/thailand/pattaya/alcazar-cabaret-show-with-transfer/" },
-      { name: "Tiffany Show", link: "/thailand/pattaya/tiffany-show/" },
+      { name: "Tiffany Show", link: "/thailand/pattaya/destination-guides/activity/tiffany-show-pattaya-review/" },
     ]}
     relatedActivities={[
       { title: "Coral Island Pattaya Guide 2026", link: "/thailand/pattaya/destination-guides/activity/coral-island-pattaya-guide/" },

@@ -16,7 +16,7 @@ const BlogSingapore5DaysItinerary = () => (
     guidesLink="/singapore/destination-guides"
     guidesLabel="Singapore Smart Guides"
     subCategory={{ label: "Itinerary Guides", link: "/singapore/destination-guides#itinerary" }}
-    cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/", transfersLink: "/singapore/airport-transfers/" }}
+    cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/", transfersLink: "/singapore-budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Have a full week? This 5 days Singapore itinerary covers the city like a local — from Marina Bay and Sentosa to Mandai wildlife, cultural districts and shopping. Built for first-time Indian travelers, families and couples who want a complete experience without rushing." },
       { type: "heading", content: "Quick Overview (5 Days Plan)" },

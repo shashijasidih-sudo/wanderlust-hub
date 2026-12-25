@@ -96,7 +96,7 @@ const BlogWatArunVsGrandPalace = () => (
       { type: "heading", content: "Final Verdict" },
       { type: "paragraph", content: "Honestly, do both — they're 5 minutes apart by ferry, and most guided tours combine them into a comfortable half-day. If you're forced to pick just one, pick Wat Arun. It's cheaper, faster, more photogenic, less crowded, and gives you a more memorable Instagram moment. The Grand Palace is undeniably more historic and grand, but the heat, crowds and ticket price can sour the experience for budget or short-stay travelers. Booking a guided combo tour with Yellodae makes life easier — skip-the-line tickets, a Thai-speaking guide, and door-to-door transfers included for under ₹3,000." },
 
-      { type: "cta", content: "Book a Bangkok temple tour", link: "/thailand/bangkok/three-temples-tour-with-transfer/", linkText: "Book Three Temples Tour" },
+      { type: "cta", content: "Book a Bangkok temple tour", link: "/thailand/bangkok-activities/three-temples-bangkok-city-tour-with-transfer/", linkText: "Book Three Temples Tour" },
     ]}
     relatedActivities={[
       { title: "Wat Arun Bangkok Guide 2026", link: "/thailand/bangkok/destination-guides/activity/wat-arun-bangkok-guide/" },

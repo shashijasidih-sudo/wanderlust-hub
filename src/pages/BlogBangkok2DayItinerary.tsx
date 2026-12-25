@@ -18,7 +18,7 @@ const BlogBangkok2DayItinerary = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
     }}
     sections={[
       { type: "paragraph", content: "Only 48 hours in Bangkok? You can still cover the city's biggest icons, eat phenomenally well, shop till midnight and end with a rooftop view that will live rent-free in your head forever. The trick is sequencing — start cultural and west-side, end commercial and east-side, and never schedule more than two big things in a single half-day. This 2-day Bangkok itinerary is the exact plan we've handed to hundreds of short-trip travelers from India, and it works whether you're flying in for a weekend break or stopping over en route to Phuket. Read on for a minute-by-minute plan that respects Bangkok traffic, your stomach and your jet lag." },

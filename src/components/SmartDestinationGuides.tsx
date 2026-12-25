@@ -4,7 +4,6 @@ import { MapPin, ArrowRight } from "lucide-react";
 import thailandImage from "@/assets/destination-tokyo.jpg";
 import dubaiImage from "@/assets/destination-newyork.webp";
 import singaporeImage from "@/assets/destination-maldives.webp";
-import netherlandsImage from "@/assets/destination-paris.webp";
 
 const guides = [
   {
@@ -25,12 +24,6 @@ const guides = [
     image: singaporeImage,
     link: "/singapore/destination-guides/"
   },
-  {
-    name: "Netherlands",
-    description: "Canals, Tulips & Art",
-    image: netherlandsImage,
-    link: "/netherlands-smart-guides/"
-  },
 ];
 
 const SmartDestinationGuides = () => {
@@ -46,7 +39,7 @@ const SmartDestinationGuides = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 animate-slide-up">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 animate-slide-up">
           {guides.map((guide) => (
             <Link
               key={guide.name}

@@ -40,7 +40,7 @@ const BlogPhuketSafetyForIndians = () => (
       ]},
       { type: "tip-box", content: "Always pre-book tours and transfers online with reviews — eliminates 90% of scam risk." },
 
-      { type: "cta", content: "Pre-book a trusted Phuket airport pickup", link: "/thailand/phuket/phuket-hkt-airport-pickup/", linkText: "Book Verified Transfer" },
+      { type: "cta", content: "Pre-book a trusted Phuket airport pickup", link: "/thailand/phuket-airport-transfers/phuket-airport-to-phuket-hotel-transfer/", linkText: "Book Verified Transfer" },
 
       { type: "heading", content: "Safety for Couples" },
       { type: "list", items: [
@@ -120,15 +120,13 @@ const BlogPhuketSafetyForIndians = () => (
       { type: "paragraph", content: "Phuket is genuinely safe for Indian travelers — couples, families, solo travelers and senior citizens. Pre-book tours and transfers, follow basic precautions, and enjoy one of Asia's most welcoming destinations." },
     ]}
     relatedActivities={[
-      { title: "Phuket Airport HKT Pickup", link: "/thailand/phuket/phuket-hkt-airport-pickup/" },
-      { title: "Phuket City Tour", link: "/thailand/phuket/phuket-city-tour/" },
-      { title: "Phi Phi Island by Speedboat", link: "/thailand/phuket/phi-phi-island-speedboat-tour/" },
+      { title: "Phuket Airport HKT Pickup", link: "/thailand/phuket-airport-transfers/phuket-airport-to-phuket-hotel-transfer/" },
+      { title: "Phuket City Tour", link: "/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/" },
+      { title: "Phi Phi Island by Speedboat", link: "/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/" },
     ]}
     relatedLinks={[
-      { title: "Phuket Trip from India: Complete Guide", link: "/thailand/phuket/destination-guides/indian-audience/phuket-trip-from-india/" },
-      { title: "Phuket Visa for Indians", link: "/thailand/phuket/destination-guides/indian-audience/phuket-visa-for-indians/" },
+      { title: "Phuket Visa for Indians", link: "/thailand/bangkok/destination-guides/indian-audience/thailand-visa-for-indians/" },
       { title: "Phuket Airport to Patong Transfer", link: "/thailand/phuket/destination-guides/transfer/phuket-airport-to-patong/" },
-      { title: "Indian Food in Phuket", link: "/thailand/phuket/destination-guides/indian-audience/indian-food-in-phuket/" },
     ]}
       internalLinks={getPhuketInternalLinks("/thailand/phuket/destination-guides/indian-audience/phuket-safety-for-indians")}
   />

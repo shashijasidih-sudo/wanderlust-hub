@@ -29,7 +29,7 @@ const activityCards = [
   { title: "Sentosa Cable Car", location: "Sentosa", image: cableCar, slug: "/singapore-activities/sentosa-cable-car-tickets-and-transfers/" },
   { title: "Wings of Time Show", location: "Sentosa", image: wingsTime, slug: "/singapore-activities/wings-of-time-show-sentosa-tickets/" },
   { title: "Sentosa Sky Helix", location: "Sentosa", image: skyHelix, slug: "/singapore-activities/skyhelix-sentosa-tickets/" },
-  { title: "Sentosa 4D Adventureland", location: "Sentosa", image: sentosa4d, slug: "/sentosa-4d-2rides/" },
+  { title: "Sentosa 4D Adventureland", location: "Sentosa", image: sentosa4d, slug: "/singapore-activities/sentosa-4d-adventureland-tickets/" },
   { title: "Gardens by the Bay", location: "Marina Bay", image: gardensBay, slug: "/singapore-activities/gardens-by-the-bay-tickets-and-transfers/" },
   { title: "Night Safari Singapore", location: "Mandai", image: nightSafari, slug: "/singapore-activities/night-safari-singapore-tickets-and-transfers/" },
   { title: "Singapore Flyer", location: "Marina Bay", image: flyer, slug: "/singapore-activities/singapore-flyer-tickets-and-transfers/" },
@@ -85,7 +85,7 @@ const BlogUniversalStudiosSingapore = () => {
     readTime="9 min read"
     category="Singapore Travel Guide"
     keywords={["Universal Studios Singapore tickets", "USS ticket price", "Universal Studios Singapore guide", "USS rides", "Sentosa attractions", "Universal Studios booking online", "USS weekday vs weekend", "Singapore theme park", "Yellodae Singapore"]}
-    guidesLink="/singapore/smart-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Guides"
     relatedLinks={[
       { title: "Best Singapore Attraction Tickets for Indian Travelers", link: "/singapore/destination-guides/activity/best-singapore-attractions/" },

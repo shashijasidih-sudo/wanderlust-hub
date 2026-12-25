@@ -18,7 +18,7 @@ const BlogBangkokMonsoonGuide = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
     }}
     sections={[
       { type: "paragraph", content: "Bangkok in monsoon (June to October) gets a bad rap — but the truth is more nuanced. It rains, yes, but rarely all day. Hotels are 30–40% cheaper. Temples are emptier. The city looks lush and beautiful. So is monsoon Bangkok worth it? Quick answer: yes, if you plan smartly. Long answer: read on." },

@@ -101,7 +101,7 @@ const BlogSeaLifeBangkokGuide = () => (
       {
         type: "cta",
         content: "Skip the queue — book Sea Life + Madame Tussauds online",
-        link: "/thailand/bangkok/sea-life-bangkok-madame-tussauds/",
+        link: "/thailand/bangkok-activities/sea-life-madame-tussauds-tickets/",
         linkText: "Book Combo Tickets",
       },
     ]}

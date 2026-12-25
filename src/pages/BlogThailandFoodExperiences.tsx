@@ -97,7 +97,7 @@ const BlogThailandFoodExperiences = () => {
       cityHub={{
         city: "Bangkok",
         thingsToDoLink: "/thailand/bangkok/things-to-do/",
-        transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+        transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
       }}
       relatedActivities={[
         { title: "Maeklong Floating Market Tour", link: "/thailand/bangkok-activities/maeklong-floating-market-tour/" },
@@ -107,7 +107,7 @@ const BlogThailandFoodExperiences = () => {
       ]}
       relatedLinks={[
         { title: "How Much Does Food Cost in Bangkok?", link: "/thailand/bangkok/destination-guides/price-cost/bangkok-food-cost/" },
-        { title: "Best Indian Food in Bangkok", link: "/thailand/bangkok/destination-guides/indian-audience/bangkok-indian-food/" },
+        { title: "Best Indian Food in Bangkok", link: "/thailand/bangkok/destination-guides/indian-audience/best-indian-restaurants-bangkok/" },
         { title: "Best Dinner Cruises in Bangkok for Couples", link: "/thailand/bangkok/destination-guides/activity/best-dinner-cruises-bangkok-couples/" },
         { title: "Top Things to Do in Bangkok", link: "/thailand/bangkok/things-to-do/" },
       ]}

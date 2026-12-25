@@ -54,7 +54,7 @@ const Blog = () => (
     relatedLinks={[
       { title: "Krabi Airport to Ao Nang Transfer Guide", link: "/thailand/krabi/destination-guides/transfer/krabi-airport-to-ao-nang-transfer-guide/" },
       { title: "Krabi to Phi Phi: Ferry vs Speedboat", link: "/thailand/krabi/destination-guides/transfer/krabi-to-phi-phi-ferry-vs-speedboat/" },
-      { title: "Phuket vs Krabi for Indian Travelers", link: "/thailand/phuket/destination-guides/comparison/phuket-vs-krabi-for-indians/" },
+      { title: "Phuket vs Krabi for Indian Travelers", link: "/thailand/krabi/destination-guides/comparison/krabi-vs-phuket-for-indian-travelers/" },
       { title: "Phuket + Krabi Combo Itinerary", link: "/thailand/phuket/destination-guides/itinerary/phuket-krabi-combo-itinerary/" },
     ]}
     internalLinks={getKrabiInternalLinks("/thailand/krabi/destination-guides/transfer/phuket-to-krabi-transfer-guide")}

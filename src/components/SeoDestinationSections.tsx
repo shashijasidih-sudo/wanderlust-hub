@@ -97,10 +97,10 @@ const sections: Section[] = [
     description:
       "Top Krabi tours and activities for Indian travelers — island hopping, Phi Phi day trips, Hong Island and rainforest adventures.",
     cards: [
-      { title: "4 Island Tour", href: "/thailand/krabi/krabi-four-island-tour-with-transfer/", image: fourIslandImg },
+      { title: "4 Island Tour", href: "/thailand/krabi-activities/4-island-tour-speedboat-with-transfer/", image: fourIslandImg },
       { title: "Phi Phi Tour", href: "/thailand/krabi-activities/phi-phi-island-tour-from-krabi-with-transfer/", image: phiPhiImg },
-      { title: "Hong Island", href: "/thailand/krabi/hong-island-tour-with-transfer/", image: hongIslandImg },
-      { title: "Jungle Tour", href: "/thailand/krabi/krabi-jungle-tour-with-transfer/", image: jungleImg },
+      { title: "Hong Island", href: "/thailand/krabi-activities/hong-island-tour-speedboat-with-transfer/", image: hongIslandImg },
+      { title: "Jungle Tour", href: "/thailand/krabi-activities/full-day-emerald-pool-hot-springs-tiger-temple-tour-with-transfer/", image: jungleImg },
     ],
   },
   {

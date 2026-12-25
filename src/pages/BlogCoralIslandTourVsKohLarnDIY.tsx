@@ -27,7 +27,7 @@ const BlogCoralIslandTourVsKohLarnDIY = () => (
       transfersLink: "/thailand/pattaya-transfers/",
     }}
     comparisonItems={[
-      { name: "Coral Island Package Tour", link: "/thailand/pattaya/coral-island-tour/" },
+      { name: "Coral Island Package Tour", link: "/thailand/pattaya-activities/coral-island-tour-with-transfer-and-indian-lunch/" },
       { name: "Koh Larn DIY Day Trip" },
     ]}
     relatedActivities={[
@@ -104,7 +104,7 @@ const BlogCoralIslandTourVsKohLarnDIY = () => (
       ]},
       { type: "heading", content: "Final Verdict" },
       { type: "paragraph", content: "If it's your first Pattaya trip → book the Coral Island package tour for a smooth all-in-one day. If you've been before or want a slow, flexible beach day on a tight budget → DIY Koh Larn is unbeatable." },
-      { type: "cta", content: "Book your Coral Island day tour", link: "/thailand/pattaya/coral-island-tour/", linkText: "View Tour" },
+      { type: "cta", content: "Book your Coral Island day tour", link: "/thailand/pattaya-activities/coral-island-tour-with-transfer-and-indian-lunch/", linkText: "View Tour" },
     ]}
     relatedLinks={[
       { title: "Pattaya 3 Days Itinerary 2026", link: "/thailand/pattaya/destination-guides/itinerary/pattaya-3-days-itinerary/" },

@@ -42,7 +42,7 @@ const BlogIsCoralIslandWorthIt = () => (
       { type: "list", items: ["Visit Samae Beach instead of Tawaen","Start early — leave Pattaya by 7–8 AM","Carry sunscreen, water and minimal cash","Book a verified speedboat tour, not random street agents"] },
       { type: "heading", content: "Final Verdict" },
       { type: "paragraph", content: "Yes — Coral Island is worth it for almost everyone. Just pick the right beach (Samae over Tawaen), book through a trusted operator and start your day early to avoid crowds and afternoon waves." },
-      { type: "cta", content: "Book your Coral Island tour", link: "/thailand/pattaya/coral-island-pattaya/", linkText: "View Coral Island Tour" }
+      { type: "cta", content: "Book your Coral Island tour", link: "/thailand/pattaya-activities/coral-island-tour-with-transfer-and-indian-lunch/", linkText: "View Coral Island Tour" }
     ]}
     relatedActivities={[
       { title: "Coral Island Pattaya Guide 2026", link: "/thailand/pattaya/destination-guides/activity/coral-island-pattaya-guide/" },

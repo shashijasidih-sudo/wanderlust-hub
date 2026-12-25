@@ -66,7 +66,7 @@ const Blog = () => (
     relatedLinks={[
       { title: "5 Days Krabi Itinerary with Phi Phi", link: "/thailand/krabi/destination-guides/itinerary/krabi-5-days-itinerary/" },
       { title: "Best Krabi Packages for Indian Couples", link: "/thailand/krabi/destination-guides/indian-audience/best-krabi-packages-for-indian-couples/" },
-      { title: "Phuket vs Krabi: Which Is Better for Indians?", link: "/thailand/phuket/destination-guides/comparison/phuket-vs-krabi-for-indians/" },
+      { title: "Phuket vs Krabi: Which Is Better for Indians?", link: "/thailand/krabi/destination-guides/comparison/krabi-vs-phuket-for-indian-travelers/" },
       { title: "Phuket + Krabi Combo Itinerary", link: "/thailand/phuket/destination-guides/itinerary/phuket-krabi-combo-itinerary/" },
     ]}
     internalLinks={getKrabiInternalLinks("/thailand/krabi/destination-guides/comparison/krabi-vs-phuket-for-indian-travelers")}

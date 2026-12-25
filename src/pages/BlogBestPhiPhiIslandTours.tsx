@@ -46,8 +46,6 @@ const BlogBestPhiPhiIslandTours = () => (
       { title: "Phi Phi Premium Speedboat Tour", link: "/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/" },
     ]}
     relatedLinks={[
-      { title: "Phi Phi Speedboat vs Big Boat", link: "/thailand/phuket/destination-guides/comparison/phi-phi-speedboat-vs-big-boat/" },
-      { title: "James Bond vs Phi Phi", link: "/thailand/phuket/destination-guides/comparison/james-bond-island-vs-phi-phi-island/" },
       { title: "Explore All Phuket Tours", link: "/thailand/phuket/things-to-do/" },
     ]}
       internalLinks={getPhuketInternalLinks("/thailand/phuket/destination-guides/activity/best-phi-phi-island-tours")}

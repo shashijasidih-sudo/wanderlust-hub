@@ -15,7 +15,7 @@ const Blog = () => (
     guidesLink="/thailand/koh-samui/destination-guides"
     guidesLabel="Koh Samui Destination Guides"
     subCategory={{ label: "Activity Guides", link: "/thailand/koh-samui/destination-guides#activity" }}
-    cityHub={{ city: "Koh Samui", thingsToDoLink: "/thailand/koh-samui/things-to-do/", transfersLink: "/thailand/koh-samui-activities/" }}
+    cityHub={{ city: "Koh Samui", thingsToDoLink: "/thailand/koh-samui-activities/", transfersLink: "/thailand/koh-samui-activities/" }}
     sections={[
       { type: "paragraph", content: "Most people think the Full Moon Party is dirt cheap. The entry fee is — but the real bill stacks up fast. Here are the hidden costs to plan for in 2026." },
       { type: "heading", content: "1. Transfer Costs" },

@@ -80,7 +80,6 @@ const BlogSanctuaryOfTruthGuide = () => (
       ]},
       { type: "heading", content: "Final Verdict" },
       { type: "paragraph", content: "The Sanctuary of Truth offers a rare architectural marvel, deep cultural value and a peaceful escape from crowded tourist spots. Pair it with Coral Island (adventure) and Alcazar/Tiffany Show (evening) for a perfectly balanced Pattaya day." },
-      { type: "cta", content: "Book Sanctuary of Truth tickets", link: "/thailand/pattaya/sanctuary-of-truth/", linkText: "View Tickets" },
     ]}
     relatedLinks={[
       { title: "Pattaya 3 Days Itinerary 2026", link: "/thailand/pattaya/destination-guides/itinerary/pattaya-3-days-itinerary/" },

@@ -18,7 +18,7 @@ const BlogBangkokPrivateTransfer = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
     }}
     sections={[
       { type: "paragraph", content: "Pre-booked private transfers in Bangkok cost about ₹600–₹1,000 more than a regular taxi — but they buy you door-to-door comfort, fixed pricing, an English-speaking driver and a name placard at arrivals. Worth it? Sometimes definitely yes, sometimes definitely no. Here's exactly when it's worth booking and when it's overkill." },

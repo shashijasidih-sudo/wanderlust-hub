@@ -27,7 +27,7 @@ const BlogPhuketCityTourGuide = () => (
         "Phuket Old Town — Sino-Portuguese streets, cafes, markets",
         "Cashew nut & local handicraft stops",
       ]},
-      { type: "cta", content: "Book a guided Phuket City Tour with hotel transfer", link: "/thailand/phuket/phuket-city-tour/", linkText: "Book Phuket City Tour" },
+      { type: "cta", content: "Book a guided Phuket City Tour with hotel transfer", link: "/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/", linkText: "Book Phuket City Tour" },
       { type: "heading", content: "Typical Itinerary" },
       { type: "list", items: [
         "8:30 AM — Hotel pickup",
@@ -48,13 +48,10 @@ const BlogPhuketCityTourGuide = () => (
       { type: "paragraph", content: "The best half-day add-on to any Phuket itinerary — covers culture, viewpoints and Old Town without the cost or fatigue of an island tour." },
     ]}
     relatedActivities={[
-      { title: "Phuket City Tour", link: "/thailand/phuket/phuket-city-tour/" },
-      { title: "Phuket City Hourly Rental", link: "/thailand/phuket/phuket-city-hourly-rental/" },
-      { title: "Phuket FantaSea Show", link: "/thailand/phuket/phuket-fanta-sea-show/" },
+      { title: "Phuket City Tour", link: "/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/" },
+      { title: "Phuket City Hourly Rental", link: "/thailand/phuket-activities/phuket-hotel-to-hotel-transfer-4-hours/" },
     ]}
     relatedLinks={[
-      { title: "Phuket City Tour vs Island Tour", link: "/thailand/phuket/destination-guides/comparison/phuket-city-tour-vs-island-tour/" },
-      { title: "Phuket Private vs Group Tour", link: "/thailand/phuket/destination-guides/comparison/phuket-private-vs-group-tour/" },
       { title: "Explore All Phuket Tours", link: "/thailand/phuket/things-to-do/" },
     ]}
       internalLinks={getPhuketInternalLinks("/thailand/phuket/destination-guides/activity/phuket-city-tour-guide")}

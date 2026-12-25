@@ -57,7 +57,6 @@ const Blog = () => (
       { title: "Best Krabi Packages for Indian Couples", link: "/thailand/krabi/destination-guides/indian-audience/best-krabi-packages-for-indian-couples/" },
       { title: "Krabi Honeymoon Guide for Indian Couples", link: "/thailand/krabi/destination-guides/indian-audience/krabi-honeymoon-guide-for-indian-couples/" },
       { title: "5 Days Krabi Itinerary with Phi Phi", link: "/thailand/krabi/destination-guides/itinerary/krabi-5-days-itinerary/" },
-      { title: "Indian Food in Phuket", link: "/thailand/phuket/destination-guides/indian-audience/indian-food-in-phuket/" },
     ]}
     internalLinks={getKrabiInternalLinks("/thailand/krabi/destination-guides/indian-audience/indian-restaurants-in-krabi")}
   />

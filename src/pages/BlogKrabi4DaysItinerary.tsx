@@ -56,7 +56,7 @@ const BlogKrabi4DaysItinerary = () => (
       { title: "3 Days Krabi Itinerary", link: "/thailand/krabi/destination-guides/itinerary/krabi-3-days-itinerary/" },
       { title: "Krabi Honeymoon Itinerary (5 Days)", link: "/thailand/krabi/destination-guides/itinerary/krabi-honeymoon-itinerary/" },
       { title: "Phuket + Krabi Combo Itinerary", link: "/thailand/phuket/destination-guides/itinerary/phuket-krabi-combo-itinerary/" },
-      { title: "Phuket vs Krabi for Indian Travelers", link: "/thailand/phuket/destination-guides/comparison/phuket-vs-krabi-for-indians/" },
+      { title: "Phuket vs Krabi for Indian Travelers", link: "/thailand/krabi/destination-guides/comparison/krabi-vs-phuket-for-indian-travelers/" },
     ]}
     internalLinks={getKrabiInternalLinks("/thailand/krabi/destination-guides/itinerary/krabi-4-days-itinerary")}
   />

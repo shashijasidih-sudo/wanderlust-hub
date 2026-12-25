@@ -18,7 +18,7 @@ const BlogBangkokSoloItinerary = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
     }}
     sections={[
       { type: "paragraph", content: "Bangkok is one of the easiest cities in Asia to travel solo — safe, affordable, social and packed with experiences that work brilliantly on your own. This 4-day Bangkok solo itinerary is built around walkable neighborhoods, hostel meet-ups, group day tours and food walks where you'll inevitably make travel friends. It's especially well-tested for solo female travelers from India, where safety and ease are non-negotiable. Read on for the exact plan." },

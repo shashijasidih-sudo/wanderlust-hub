@@ -18,7 +18,7 @@ const BlogBangkokTippingGuide = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
     }}
     sections={[
       { type: "paragraph", content: "Tipping in Bangkok isn't mandatory like in the US, but it's appreciated almost everywhere — and small tips genuinely improve service. The amounts are tiny by Indian standards (20–50 baht goes a long way) and the etiquette is simple. Here's exactly how much to tip in every common situation." },

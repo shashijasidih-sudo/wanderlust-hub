@@ -44,7 +44,7 @@ const BlogPhuketVsBali = () => (
       {
         type: "cta",
         content: "Land in Phuket stress-free — pre-book your HKT airport transfer",
-        link: "/thailand/phuket/phuket-hkt-airport-pickup/",
+        link: "/thailand/phuket-airport-transfers/phuket-airport-to-phuket-hotel-transfer/",
         linkText: "Book Phuket Airport Transfer",
       },
       { type: "heading", content: "Budget & Daily Cost (Mid-Range)" },
@@ -158,12 +158,10 @@ const BlogPhuketVsBali = () => (
       { title: "Full-Day Phi Phi Island Tour", link: "/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/" },
       { title: "James Bond Island Speedboat Tour", link: "/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/" },
       { title: "Phuket Simon Cabaret Show", link: "/thailand/phuket-activities/simon-cabaret-show-with-transfer/" },
-      { title: "Phuket HKT Airport Pickup", link: "/thailand/phuket/phuket-hkt-airport-pickup/" },
+      { title: "Phuket HKT Airport Pickup", link: "/thailand/phuket-airport-transfers/phuket-airport-to-phuket-hotel-transfer/" },
     ]}
     relatedLinks={[
-      { title: "Phuket vs Krabi for Indian Travelers", link: "/thailand/phuket/destination-guides/comparison/phuket-vs-krabi-for-indians/" },
-      { title: "Phuket Luxury vs Budget Travel", link: "/thailand/phuket/destination-guides/comparison/phuket-luxury-vs-budget-travel/" },
-      { title: "Phuket Private Tour vs Group Tour", link: "/thailand/phuket/destination-guides/comparison/phuket-private-vs-group-tour/" },
+      { title: "Phuket vs Krabi for Indian Travelers", link: "/thailand/krabi/destination-guides/comparison/krabi-vs-phuket-for-indian-travelers/" },
       { title: "Explore All Phuket Tours", link: "/thailand/phuket/things-to-do/" },
     ]}
       internalLinks={getPhuketInternalLinks("/thailand/phuket/destination-guides/comparison/phuket-vs-bali")}

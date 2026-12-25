@@ -81,7 +81,7 @@ const BlogCoralIslandPattayaPriceGuide = () => (
       ]},
       { type: "heading", content: "Final Verdict" },
       { type: "paragraph", content: "If you want a hassle-free day with everything sorted, a ₹2,000–₹2,500 standard tour wins. If you're a budget traveler with time, self-planning at ₹1,500–₹2,000 is fine. Either way, Coral Island is worth visiting." },
-      { type: "cta", content: "Book a Coral Island speedboat tour", link: "/thailand/pattaya/coral-island-tour/", linkText: "View Coral Island Tours" },
+      { type: "cta", content: "Book a Coral Island speedboat tour", link: "/thailand/pattaya-activities/coral-island-tour-with-transfer-and-indian-lunch/", linkText: "View Coral Island Tours" },
     ]}
     relatedLinks={[
       { title: "Pattaya 3 Days Itinerary 2026", link: "/thailand/pattaya/destination-guides/itinerary/pattaya-3-days-itinerary/" },

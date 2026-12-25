@@ -34,7 +34,7 @@ const activityCards = [
   { title: "Singapore Zoo + Tram Ride", location: "Mandai", image: zoo, slug: "/singapore-activities/singapore-zoo-tickets/" },
   { title: "Sentosa Wings of Time Show", location: "Sentosa", image: wingsTime, slug: "/singapore-activities/wings-of-time-show-sentosa-tickets/" },
   { title: "Sentosa Sky Helix", location: "Sentosa", image: skyHelix, slug: "/singapore-activities/skyhelix-sentosa-tickets/" },
-  { title: "Sentosa 4D Adventureland", location: "Sentosa", image: sentosa4d, slug: "/sentosa-4d-2rides/" },
+  { title: "Sentosa 4D Adventureland", location: "Sentosa", image: sentosa4d, slug: "/singapore-activities/sentosa-4d-adventureland-tickets/" },
   { title: "Universal Studios Weekend", location: "Sentosa", image: universalStudios, slug: "/singapore-activities/universal-studios-singapore-weekend-tickets/" },
   { title: "Big Bus Singapore Discover", location: "Singapore", image: bigBus, slug: "/singapore-activities/big-bus-hop-on-hop-off-singapore-city-tour/" },
   { title: "Night Safari with Transfer", location: "Mandai", image: nightSafari, slug: "/singapore/night-safari-transfer/" },

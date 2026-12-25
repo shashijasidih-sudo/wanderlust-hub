@@ -57,7 +57,7 @@ const BlogPhuketKrabiComboItinerary = () => (
     ]}
     relatedLinks={[
       { title: "5 Days Phuket Itinerary", link: "/thailand/phuket/destination-guides/itinerary/phuket-5-days-itinerary/" },
-      { title: "Phuket vs Krabi for Indian Travelers", link: "/thailand/phuket/destination-guides/comparison/phuket-vs-krabi-for-indians/" },
+      { title: "Phuket vs Krabi for Indian Travelers", link: "/thailand/krabi/destination-guides/comparison/krabi-vs-phuket-for-indian-travelers/" },
       { title: "Phuket Honeymoon Itinerary", link: "/thailand/phuket/destination-guides/itinerary/phuket-honeymoon-itinerary/" },
       { title: "Explore All Phuket Tours", link: "/thailand/phuket/things-to-do/" },
       { title: "Explore All Krabi Tours", link: "/thailand/krabi-activities/" },

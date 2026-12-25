@@ -16,7 +16,7 @@ import {
 
 const SEO_TITLE = "Destination Guides: Thailand, Singapore, Dubai & Japan | Yellodae";
 const SEO_DESC =
-  "Browse every Yellodae destination guide by place: Thailand and its cities, Singapore, Dubai, Japan and the Netherlands, with activities, costs, itineraries and transfers.";
+  "Browse every Yellodae destination guide by place: Thailand and its cities, Singapore, Dubai and Japan, with activities, costs, itineraries and transfers.";
 const PATH = "/destination-guides/";
 const ORIGIN = "https://yellodae.com";
 

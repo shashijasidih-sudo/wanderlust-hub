@@ -62,7 +62,6 @@ const Blog = () => (
       { title: "5 Days Krabi Itinerary with Phi Phi", link: "/thailand/krabi/destination-guides/itinerary/krabi-5-days-itinerary/" },
       { title: "Krabi to Phi Phi: Ferry vs Speedboat", link: "/thailand/krabi/destination-guides/transfer/krabi-to-phi-phi-ferry-vs-speedboat/" },
       { title: "Krabi Honeymoon Itinerary", link: "/thailand/krabi/destination-guides/itinerary/krabi-honeymoon-itinerary/" },
-      { title: "Phi Phi Speedboat vs Big Boat (from Phuket)", link: "/thailand/phuket/destination-guides/comparison/phi-phi-speedboat-vs-big-boat/" },
     ]}
     internalLinks={getKrabiInternalLinks("/thailand/krabi/destination-guides/comparison/krabi-vs-phi-phi-where-to-stay")}
   />

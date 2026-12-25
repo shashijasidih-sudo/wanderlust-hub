@@ -247,7 +247,6 @@ const BlogThailandFoodExperiences = lazy(() => import("./pages/BlogThailandFoodE
 const BlogThailandTripCostFromIndia = lazy(() => import("./pages/BlogThailandTripCostFromIndia"));
 const BlogDubaiShoppingTours = lazy(() => import("./pages/BlogDubaiShoppingTours"));
 const BlogDubaiFoodExperiences = lazy(() => import("./pages/BlogDubaiFoodExperiences"));
-const NetherlandsSmartGuides = lazy(() => import("./pages/NetherlandsSmartGuides"));
 const AboutUs = lazy(() => import("./pages/AboutUs"));
 const WhyYellodae = lazy(() => import("./pages/WhyYellodae"));
 const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy"));
@@ -799,7 +798,6 @@ const App = () => (
             <Route path="/blog/thailand-island-combos/" element={<Navigate to="/thailand/destination-guides/thailand-island-combos/" replace />} />
             <Route path="/blog/thailand-food-experiences/" element={<Navigate to="/thailand/destination-guides/thailand-food-experiences/" replace />} />
             <Route path="/blog/thailand-trip-cost-from-india/" element={<Navigate to="/thailand/destination-guides/thailand-trip-cost-from-india/" replace />} />
-            <Route path="/netherlands-smart-guides/" element={<NetherlandsSmartGuides />} />
             <Route path="/thailand/bangkok-airport-transfers/" element={<BangkokTransfers />} />
            {/* New SEO-friendly Bangkok Transfer slugs */}
            <Route path="/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/" element={<BangkokBkkAirportPickup />} />

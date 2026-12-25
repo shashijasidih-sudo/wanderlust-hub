@@ -51,4 +51,13 @@
 ## Blog to destination-guide migration
 - [x] Phase A: 20 guides served at their destination-guide addresses, /destination-guides/ directory (incl. Netherlands), hub breadcrumbs; old /blog/ addresses untouched.
 - [x] Phase B (approved 16 Dec 2026): 23 old /blog/ addresses 301 in one hop, internal links and hub cards retargeted, moved guides listed on their hubs, /blog/ out of the sitemap (424 URLs), blog listing page removed; local Apache, browser and 124 tests pass.
-- [ ] Deployment of Phase A + B together (waits on owner approval); afterwards re-check the 23 redirects on the live LiteSpeed host and resubmit the sitemap.
+- [x] Blog migration already live; prior live audit confirmed its redirects.
+
+## Internal-link clean-up (76 dead addresses)
+- [x] Prepared and tested (17 Dec 2026): 44 addresses repointed with one-hop 301s, 5 related-only links repointed without redirects, links to 12 unpublished Phuket drafts and 11 addresses with no replacement removed, Netherlands retired (410), Chiang Mai Book Now buttons removed, unknown addresses answer a real 404.
+- [x] Apply the approved cleanup to the project (25 Dec 2026).
+- [ ] Verify live LiteSpeed 301/404/410 and protected app screens after the saved commit reaches Hostinger; external release happens after this turn.
+
+## New-user registration notification
+- [ ] Install the approved v2 package in the actual production project: waits on owner-supplied read-only precheck results, production deployment access and the shared secret configured privately. Do not install in the separate connected Lovable Cloud project.
+- [ ] Verify new confirmed email and Google accounts notify support exactly once; waits on production installation and real inbox checks.

@@ -15,7 +15,7 @@ const Blog = () => (
     guidesLink="/thailand/koh-samui/destination-guides"
     guidesLabel="Koh Samui Destination Guides"
     subCategory={{ label: "Activity Guides", link: "/thailand/koh-samui/destination-guides#activity" }}
-    cityHub={{ city: "Koh Samui", thingsToDoLink: "/thailand/koh-samui/things-to-do/", transfersLink: "/thailand/koh-samui-activities/" }}
+    cityHub={{ city: "Koh Samui", thingsToDoLink: "/thailand/koh-samui-activities/", transfersLink: "/thailand/koh-samui-activities/" }}
     sections={[
       { type: "paragraph", content: "The Full Moon Party in Koh Samui (via Koh Phangan) is one of the world's most famous beach parties. Every month thousands of travelers gather under the full moon for an unforgettable night of music, neon lights and energy. If it's your first time, this guide covers everything." },
       { type: "heading", content: "What is the Full Moon Party?" },

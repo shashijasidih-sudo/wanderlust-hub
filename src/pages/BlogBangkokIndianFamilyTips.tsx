@@ -18,7 +18,7 @@ const BlogBangkokIndianFamilyTips = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
     }}
     sections={[
       { type: "paragraph", content: "Indian families travel to Bangkok very differently from solo backpackers or Western tourists — multi-generational groups, vegetarian/Jain food needs, senior parents, kids, lots of luggage and high expectations on hotel comfort. This 15-point Bangkok guide is built specifically for Indian family travelers, with answers to the exact questions Yellodae customers ask the most. Save it, share it with the family WhatsApp, and check it before booking." },

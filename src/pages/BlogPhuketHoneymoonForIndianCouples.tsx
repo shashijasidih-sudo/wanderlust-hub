@@ -57,7 +57,7 @@ const BlogPhuketHoneymoonForIndianCouples = () => (
       { type: "list", items: ["Maya Bay", "Pileh Lagoon", "Snorkelling", "Phi Phi Don", "Scenic boat rides", "Beach stops"] },
       { type: "paragraph", content: "Exact inclusions vary by tour." },
       { type: "tip-box", content: "Honeymoon tip — Don't judge a Phi Phi tour only by the number of islands included. For couples, less rushing can sometimes mean a better experience. Choose an itinerary that gives you enough time to actually enjoy the scenery." },
-      { type: "cta", content: "Book a Phi Phi Island speedboat tour for two", link: "/thailand/phuket/phi-phi-island-speedboat-tour/", linkText: "View Phi Phi Tour" },
+      { type: "cta", content: "Book a Phi Phi Island speedboat tour for two", link: "/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/", linkText: "View Phi Phi Tour" },
 
       { type: "subheading", content: "2. Explore Maya Bay" },
       { type: "paragraph", content: "Maya Bay is one of Thailand's most recognizable coastal landscapes. Its dramatic limestone cliffs surrounding a curved beach make it particularly popular among couples and photographers. The bay became globally famous after appearing in The Beach. The Tourism Authority of Thailand describes Maya Bay as a striking bay with clear aquamarine water, towering limestone cliffs and a white-sand beach. However, there is an important point for honeymooners: marine and national-park regulations can change." },
@@ -406,16 +406,13 @@ const BlogPhuketHoneymoonForIndianCouples = () => (
       { type: "paragraph", content: "Yes, Phuket has a wide range of vegetarian and international dining options. However, couples with specific dietary requirements should research restaurants near their hotel and tour locations in advance." },
     ]}
     relatedActivities={[
-      { title: "Phi Phi Island by Speedboat", link: "/thailand/phuket/phi-phi-island-speedboat-tour/" },
+      { title: "Phi Phi Island by Speedboat", link: "/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/" },
       { title: "James Bond Island Tour", link: "/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer/" },
-      { title: "Phuket Sunset Cruise", link: "/thailand/phuket/phuket-sunset-cruise/" },
       { title: "Phuket Airport Transfers", link: "/thailand/phuket-airport-transfers/" },
     ]}
     relatedLinks={[
       { title: "Phuket Honeymoon Itinerary (4–5 Days)", link: "/thailand/phuket/destination-guides/itinerary/phuket-honeymoon-itinerary/" },
       { title: "Phuket Luxury Itinerary (5–6 Days)", link: "/thailand/phuket/destination-guides/itinerary/phuket-luxury-itinerary/" },
-      { title: "Phuket Trip from India: Complete Guide", link: "/thailand/phuket/destination-guides/indian-audience/phuket-trip-from-india/" },
-      { title: "Best Phuket Tour Packages for Indians", link: "/thailand/phuket/destination-guides/indian-audience/best-phuket-tour-packages-for-indians/" },
       { title: "Krabi Honeymoon Guide for Indian Couples", link: "/thailand/krabi/destination-guides/indian-audience/krabi-honeymoon-guide-for-indian-couples/" },
     ]}
     internalLinks={getPhuketInternalLinks("/thailand/phuket/destination-guides/indian-audience/phuket-honeymoon-for-indian-couples")}

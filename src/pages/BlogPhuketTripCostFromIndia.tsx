@@ -84,15 +84,14 @@ const BlogPhuketTripCostFromIndia = () => (
       { type: "cta", content: "Plan a custom Phuket package", link: "/thailand/phuket/things-to-do/", linkText: "Explore Phuket" },
     ]}
     relatedActivities={[
-      { title: "Phuket Phi Phi Island Tour (Big Boat)", link: "/thailand/phuket/phuket-phi-phi-island-tour/" },
+      { title: "Phuket Phi Phi Island Tour (Big Boat)", link: "/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/" },
       { title: "James Bond Island Tour from Phuket", link: "/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer/" },
-      { title: "Phuket City Tour with Big Buddha", link: "/thailand/phuket/phuket-city-tour/" },
+      { title: "Phuket City Tour with Big Buddha", link: "/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/" },
     ]}
     relatedLinks={[
       { title: "Cheapest Phi Phi Island Tour from Phuket", link: "/thailand/phuket/destination-guides/price-cost/cheapest-phi-phi-tour-from-phuket/" },
-      { title: "Phuket Budget Trip Under ₹50,000 for Indians", link: "/thailand/phuket/destination-guides/indian-audience/phuket-budget-trip-50000/" },
       { title: "4 Days Phuket Itinerary (2026)", link: "/thailand/phuket/destination-guides/itinerary/phuket-4-days-itinerary/" },
-      { title: "Phuket vs Krabi for Indian Travelers", link: "/thailand/phuket/destination-guides/comparison/phuket-vs-krabi-for-indians/" },
+      { title: "Phuket vs Krabi for Indian Travelers", link: "/thailand/krabi/destination-guides/comparison/krabi-vs-phuket-for-indian-travelers/" },
     ]}
       internalLinks={getPhuketInternalLinks("/thailand/phuket/destination-guides/price-cost/phuket-trip-cost-from-india")}
   />

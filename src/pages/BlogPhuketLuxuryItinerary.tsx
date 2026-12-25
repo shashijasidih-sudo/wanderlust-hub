@@ -54,8 +54,6 @@ const BlogPhuketLuxuryItinerary = () => (
     relatedLinks={[
       { title: "Phuket Honeymoon Itinerary", link: "/thailand/phuket/destination-guides/itinerary/phuket-honeymoon-itinerary/" },
       { title: "5 Days Phuket Itinerary", link: "/thailand/phuket/destination-guides/itinerary/phuket-5-days-itinerary/" },
-      { title: "Phuket Luxury vs Budget Travel", link: "/thailand/phuket/destination-guides/comparison/phuket-luxury-vs-budget-travel/" },
-      { title: "Phuket Private vs Group Tour", link: "/thailand/phuket/destination-guides/comparison/phuket-private-vs-group-tour/" },
       { title: "Explore All Phuket Tours", link: "/thailand/phuket/things-to-do/" },
     ]}
       internalLinks={getPhuketInternalLinks("/thailand/phuket/destination-guides/itinerary/phuket-luxury-itinerary")}

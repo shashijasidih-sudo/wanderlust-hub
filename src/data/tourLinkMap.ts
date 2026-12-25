@@ -27,13 +27,8 @@ export const TOUR_LINK_MAP: TourLink[] = [
   },
   {
     phrase: "Phuket City Tour",
-    path: "/thailand/phuket/phuket-city-tour/",
+    path: "/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/",
     aliases: ["Phuket City Tour with Big Buddha", "Big Buddha Phuket"],
-  },
-  {
-    phrase: "Phuket Fantasea",
-    path: "/thailand/phuket/phuket-fantasea-show-with-transfer/",
-    aliases: ["Phuket Fantasea Show"],
   },
   {
     phrase: "Phuket Transfers",
@@ -67,7 +62,7 @@ export const TOUR_LINK_MAP: TourLink[] = [
   },
   {
     phrase: "Suvarnabhumi Airport Transfer",
-    path: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+    path: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
   },
   {
     phrase: "Bangkok Transfers",
@@ -95,12 +90,12 @@ export const TOUR_LINK_MAP: TourLink[] = [
   // ---------- Krabi ----------
   {
     phrase: "Krabi 4 Islands Tour",
-    path: "/thailand/krabi/4-islands-tour-by-speedboat-with-transfer/",
+    path: "/thailand/krabi-activities/4-island-tour-speedboat-with-transfer/",
     aliases: ["4 Islands Tour Krabi", "Krabi Four Islands Tour"],
   },
   {
     phrase: "Hong Islands Tour",
-    path: "/thailand/krabi/hong-islands-tour-by-speedboat-with-transfer/",
+    path: "/thailand/krabi-activities/hong-island-tour-speedboat-with-transfer/",
     aliases: ["Hong Island Tour"],
   },
   {

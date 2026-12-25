@@ -18,7 +18,7 @@ const BlogBangkokAirportRail = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
     }}
     sections={[
       { type: "paragraph", content: "The Bangkok Airport Rail Link (ARL) is the cheapest, traffic-proof way from Suvarnabhumi to the city — 45 baht (~₹110), 30 minutes flat. For solo travelers or couples with light luggage, it's a no-brainer. Here's everything you need to know about routes, stations, schedules and whether it actually beats a taxi." },

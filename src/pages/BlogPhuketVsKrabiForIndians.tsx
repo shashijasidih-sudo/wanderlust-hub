@@ -55,12 +55,10 @@ const BlogPhuketVsKrabiForIndians = () => (
       { title: "Phuket to Krabi Transfer", link: "/thailand/phuket-airport-transfers/phuket-hotel-to-krabi-hotel-transfer/" },
     ]}
     relatedLinks={[
-      { title: "Phi Phi Speedboat vs Big Boat", link: "/thailand/phuket/destination-guides/comparison/phi-phi-speedboat-vs-big-boat/" },
       { title: "Phuket vs Bali Comparison", link: "/thailand/phuket/destination-guides/comparison/phuket-vs-bali/" },
-      { title: "Phuket Luxury vs Budget Travel", link: "/thailand/phuket/destination-guides/comparison/phuket-luxury-vs-budget-travel/" },
       { title: "Explore All Phuket Tours", link: "/thailand/phuket/things-to-do/" },
     ]}
-      internalLinks={getPhuketInternalLinks("/thailand/phuket/destination-guides/comparison/phuket-vs-krabi-for-indians")}
+      internalLinks={getPhuketInternalLinks("/thailand/krabi/destination-guides/comparison/krabi-vs-phuket-for-indian-travelers/")}
   />
 );
 export default BlogPhuketVsKrabiForIndians;

@@ -89,7 +89,6 @@ const BlogTiffanyShowPattayaReview = () => (
       ]},
       { type: "heading", content: "Final Verdict" },
       { type: "paragraph", content: "Tiffany Show is the most premium cabaret experience in Pattaya — perfect for travelers who want production quality over price. Pair it with Alcazar comparison if you're still deciding." },
-      { type: "cta", content: "Book Tiffany Show Pattaya tickets", link: "/thailand/pattaya/tiffany-show/", linkText: "View Tickets" },
     ]}
     relatedLinks={[
       { title: "Pattaya 3 Days Itinerary 2026", link: "/thailand/pattaya/destination-guides/itinerary/pattaya-3-days-itinerary/" },

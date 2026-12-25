@@ -29,7 +29,7 @@ const BlogBtsVsTaxiBangkok = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
     }}
     sections={[
       { type: "paragraph", content: "Bangkok traffic is genuinely legendary — the kind that makes Mumbai monsoon traffic look like a relaxed Sunday drive. Getting around smartly can literally save you 2–3 hours a day during peak hours. The good news? Bangkok has some of Asia's best public transport. The BTS Skytrain glides above the gridlock, the metered taxis are cheap, and Grab (the local Uber) is everywhere. So which one should you actually use, and when? This practical 2026 guide breaks down cost, speed, comfort, safety and the exact use cases each mode wins. Master this and your Bangkok trip will feel effortless." },

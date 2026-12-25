@@ -18,7 +18,7 @@ const BlogBangkokCoupleItinerary = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
     }}
     sections={[
       { type: "paragraph", content: "Bangkok is criminally underrated as a couples destination. Beyond the temples and shopping, it's a city of rooftop bars at sunset, candle-lit Chao Phraya cruises, world-class couple spas and boutique riverside hotels. This 4-night Bangkok couple itinerary is built for honeymooners, anniversary trips and date weekends — alternating big-romance moments (sunset cruise, sky bar) with downtime (long couple massages, slow brunches). Skip the kids' parks and overcrowded markets; this is a curated romantic plan for two." },

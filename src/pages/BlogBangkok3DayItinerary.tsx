@@ -18,7 +18,7 @@ const BlogBangkok3DayItinerary = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
     }}
     sections={[
       { type: "paragraph", content: "Three days is the sweet spot for a first Bangkok trip — long enough to cover the headline attractions, short enough to keep the energy high. This is the exact 3-day Bangkok itinerary we've refined over hundreds of bookings, designed for the typical Indian first-timer who wants temples, a Chao Phraya cruise, family-friendly fun and shopping without burning out. You'll hit the Grand Palace, Wat Arun, Wat Pho, Mahanakhon Skywalk, Safari World and an evening cruise — plus enough food stops to keep everyone happy. Save it, book it, follow it." },

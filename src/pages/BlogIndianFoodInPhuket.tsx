@@ -88,15 +88,11 @@ const BlogIndianFoodInPhuket = () => (
       { type: "paragraph", content: "You will not go hungry in Phuket. Stick to a mix of Indian and local Thai food, pick a hotel close to Patong or Karon, and carry a small snack stash for travel days." },
     ]}
     relatedActivities={[
-      { title: "Phi Phi Island by Speedboat", link: "/thailand/phuket/phi-phi-island-speedboat-tour/" },
-      { title: "Phuket City Tour", link: "/thailand/phuket/phuket-city-tour/" },
+      { title: "Phi Phi Island by Speedboat", link: "/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/" },
+      { title: "Phuket City Tour", link: "/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/" },
       { title: "James Bond Island Tour", link: "/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer/" },
     ]}
     relatedLinks={[
-      { title: "Phuket Trip from India: Complete Guide", link: "/thailand/phuket/destination-guides/indian-audience/phuket-trip-from-india/" },
-      { title: "Phi Phi Island for Indians", link: "/thailand/phuket/destination-guides/indian-audience/phi-phi-tour-for-indians/" },
-      { title: "Is Phuket Safe for Indian Tourists?", link: "/thailand/phuket/destination-guides/indian-audience/phuket-safety-for-indians/" },
-      { title: "Phuket Budget Trip Under ₹50,000", link: "/thailand/phuket/destination-guides/indian-audience/phuket-budget-trip-50000/" },
     ]}
       internalLinks={getPhuketInternalLinks("/thailand/phuket/destination-guides/indian-audience/indian-food-in-phuket")}
   />

@@ -88,7 +88,7 @@ const BlogCoralIslandPattayaGuide = () => (
       ]},
       { type: "heading", content: "Final Verdict" },
       { type: "paragraph", content: "Coral Island offers the best mix of adventure and scenic beauty near Pattaya, and it's the easiest day trip to plan. For first-time travelers, couples and families — it's a 100% must-do." },
-      { type: "cta", content: "Book a Coral Island speedboat tour", link: "/thailand/pattaya/coral-island-tour/", linkText: "View Tour" },
+      { type: "cta", content: "Book a Coral Island speedboat tour", link: "/thailand/pattaya-activities/coral-island-tour-with-transfer-and-indian-lunch/", linkText: "View Tour" },
     ]}
     relatedLinks={[
       { title: "Pattaya 3 Days Itinerary 2026", link: "/thailand/pattaya/destination-guides/itinerary/pattaya-3-days-itinerary/" },

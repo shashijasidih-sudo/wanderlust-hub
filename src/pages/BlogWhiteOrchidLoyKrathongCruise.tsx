@@ -15,7 +15,7 @@ const Blog = () => (
     guidesLink="/thailand/koh-samui/destination-guides"
     guidesLabel="Koh Samui Destination Guides"
     subCategory={{ label: "Activity Guides", link: "/thailand/koh-samui/destination-guides#activity" }}
-    cityHub={{ city: "Koh Samui", thingsToDoLink: "/thailand/koh-samui/things-to-do/", transfersLink: "/thailand/koh-samui-activities/" }}
+    cityHub={{ city: "Koh Samui", thingsToDoLink: "/thailand/koh-samui-activities/", transfersLink: "/thailand/koh-samui-activities/" }}
     sections={[
       { type: "paragraph", content: "Loy Krathong is Thailand's most magical celebration, and experiencing it aboard the White Orchid River Cruise elevates it to a whole new level. Set against the shimmering Chao Phraya under a full moon, this cruise mixes culture, cuisine and celebration in one evening." },
       { type: "heading", content: "What is Loy Krathong Festival?" },

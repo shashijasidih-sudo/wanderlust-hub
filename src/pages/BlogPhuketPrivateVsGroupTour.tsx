@@ -47,9 +47,6 @@ const BlogPhuketPrivateVsGroupTour = () => (
       { title: "James Bond Sea Canoe Tour", link: "/thailand/phuket-activities/james-bond-island-sea-canoe-tour-with-transfer/" },
     ]}
     relatedLinks={[
-      { title: "Shared vs Private Airport Transfer in Phuket", link: "/thailand/phuket/destination-guides/comparison/shared-vs-private-airport-transfer-phuket/" },
-      { title: "Phi Phi Speedboat vs Big Boat", link: "/thailand/phuket/destination-guides/comparison/phi-phi-speedboat-vs-big-boat/" },
-      { title: "Phuket Luxury vs Budget Travel", link: "/thailand/phuket/destination-guides/comparison/phuket-luxury-vs-budget-travel/" },
       { title: "Explore All Phuket Tours", link: "/thailand/phuket/things-to-do/" },
     ]}
       internalLinks={getPhuketInternalLinks("/thailand/phuket/destination-guides/comparison/phuket-private-vs-group-tour")}

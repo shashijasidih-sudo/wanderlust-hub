@@ -88,7 +88,7 @@ const BlogMahanakhonSkywalkGuide = () => (
       {
         type: "cta",
         content: "Book your Mahanakhon Skywalk ticket",
-        link: "/thailand/bangkok/king-power-mahanakhon-skywalk-tickets/",
+        link: "/thailand/bangkok-activities/mahanakhon-skywalk-tickets/",
         linkText: "Book Skywalk Tickets",
       },
     ]}

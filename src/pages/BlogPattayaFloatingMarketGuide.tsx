@@ -90,7 +90,7 @@ const BlogPattayaFloatingMarketGuide = () => (
       ]},
       { type: "heading", content: "Is It Worth Visiting?" },
       { type: "paragraph", content: "Yes — especially for first-time visitors who want a quick cultural experience without the long drive to Bangkok's bigger floating markets. It's compact, fun and pairs well with most other Pattaya attractions." },
-      { type: "cta", content: "Book Pattaya Floating Market tour", link: "/thailand/pattaya/floating-market/", linkText: "View Tour" },
+      { type: "cta", content: "Book Pattaya Floating Market tour", link: "/thailand/pattaya-activities/pattaya-floating-market-tour/", linkText: "View Tour" },
     ]}
     relatedLinks={[
       { title: "Pattaya 3 Days Itinerary 2026", link: "/thailand/pattaya/destination-guides/itinerary/pattaya-3-days-itinerary/" },

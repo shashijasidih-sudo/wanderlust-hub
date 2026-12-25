@@ -18,7 +18,7 @@ const BlogBangkokBestTimeToVisit = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
     }}
     sections={[
       { type: "paragraph", content: "Bangkok is a year-round destination, but the experience varies dramatically depending on when you go. November to February is the cool, dry, perfect-weather window. March to May is brutally hot. June to October is the wet monsoon season. This quick month-by-month guide tells you exactly when to book — and when to avoid." },

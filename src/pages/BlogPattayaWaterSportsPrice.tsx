@@ -88,7 +88,6 @@ const BlogPattayaWaterSportsPrice = () => (
         "Cash in small denominations",
       ]},
       { type: "paragraph", content: "Plan smart, pre-book where you can, and Pattaya water sports turn out to be one of the best-value beach experiences in Asia." },
-      { type: "cta", content: "Book Pattaya water sports", link: "/thailand/pattaya/water-sports/", linkText: "View Water Sports" },
     ]}
     relatedLinks={[
       { title: "Pattaya 3 Days Itinerary 2026", link: "/thailand/pattaya/destination-guides/itinerary/pattaya-3-days-itinerary/" },

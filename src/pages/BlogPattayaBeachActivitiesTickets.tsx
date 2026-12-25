@@ -45,7 +45,7 @@ const BlogPattayaBeachActivitiesTickets = () => (
       { type: "list", items: ["Adventure lovers","Couples and groups","Families with older kids (parasailing OK with weight limits)"] },
       { type: "heading", content: "Final Verdict" },
       { type: "paragraph", content: "You don't strictly need pre-booked tickets for individual activities, but pre-booking a Coral Island combo tour is almost always cheaper, safer and avoids 95% of beach scams. Confirm prices upfront, prefer Coral Island over Pattaya Beach and you'll have a clean, fun day on the water." },
-      { type: "cta", content: "Book Coral Island with water sports", link: "/thailand/pattaya/coral-island-pattaya/", linkText: "View Coral Island Tour" }
+      { type: "cta", content: "Book Coral Island with water sports", link: "/thailand/pattaya-activities/coral-island-tour-with-transfer-and-indian-lunch/", linkText: "View Coral Island Tour" }
     ]}
     relatedActivities={[
       { title: "Coral Island Pattaya Guide 2026", link: "/thailand/pattaya/destination-guides/activity/coral-island-pattaya-guide/" },

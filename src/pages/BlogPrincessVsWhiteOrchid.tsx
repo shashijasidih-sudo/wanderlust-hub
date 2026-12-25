@@ -29,7 +29,7 @@ const BlogPrincessVsWhiteOrchid = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/chaophraya-princess-cruise-to-suvarnabhumi-airport-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/",
     }}
     sections={[
       { type: "paragraph", content: "A Chao Phraya river dinner cruise is one of those Bangkok experiences nobody skips. You float past the floodlit Wat Arun, the Grand Palace, the Temple of Dawn and the iconic ICONSIAM mall, all while being served a buffet, watching live performances, and catching the cool river breeze. Two operators dominate this market: Chao Phraya Princess and White Orchid. Both are popular, both are on every Bangkok travel agent's brochure, and both look almost identical from the outside. But there are real differences — in food, music, ambience, vessel size and overall value — that can make or break your night. Here's a complete, honest 2026 comparison so you book the right one." },

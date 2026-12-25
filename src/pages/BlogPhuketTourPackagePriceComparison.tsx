@@ -92,12 +92,11 @@ const BlogPhuketTourPackagePriceComparison = () => (
       { type: "cta", content: "Get a custom Phuket package quote", link: "/thailand/phuket/things-to-do/", linkText: "Plan Phuket Trip" },
     ]}
     relatedActivities={[
-      { title: "Phi Phi Island Tour (Big Boat)", link: "/thailand/phuket/phuket-phi-phi-island-tour/" },
+      { title: "Phi Phi Island Tour (Big Boat)", link: "/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/" },
       { title: "James Bond Island Tour from Phuket", link: "/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer/" },
-      { title: "Phuket City Tour with Big Buddha", link: "/thailand/phuket/phuket-city-tour/" },
+      { title: "Phuket City Tour with Big Buddha", link: "/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/" },
     ]}
     relatedLinks={[
-      { title: "Best Phuket Tour Packages for Indian Travelers", link: "/thailand/phuket/destination-guides/indian-audience/best-phuket-tour-packages-for-indians/" },
       { title: "Phuket Trip Cost from India 2026", link: "/thailand/phuket/destination-guides/price-cost/phuket-trip-cost-from-india/" },
       { title: "5 Days Phuket Itinerary with Phi Phi & James Bond", link: "/thailand/phuket/destination-guides/itinerary/phuket-5-days-itinerary/" },
       { title: "Phuket Honeymoon Itinerary (4–5 Days)", link: "/thailand/phuket/destination-guides/itinerary/phuket-honeymoon-itinerary/" },

@@ -88,7 +88,6 @@ const BlogRamayanaWaterParkPattayaGuide = () => (
       ]},
       { type: "heading", content: "Is Ramayana Worth the Price?" },
       { type: "paragraph", content: "Yes — Ramayana is one of the top daytime attractions in Pattaya, especially if you're traveling with family or kids. Pair it with an evening Alcazar or Tiffany show for a perfect day." },
-      { type: "cta", content: "Book Ramayana Water Park tickets", link: "/thailand/pattaya/ramayana-water-park/", linkText: "View Tickets" },
     ]}
     relatedLinks={[
       { title: "Pattaya 3 Days Itinerary 2026", link: "/thailand/pattaya/destination-guides/itinerary/pattaya-3-days-itinerary/" },

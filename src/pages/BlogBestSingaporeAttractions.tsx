@@ -35,7 +35,7 @@ const activityCards = [
   { title: "Singapore Zoo + Tram Ride", location: "Mandai", image: zoo, slug: "/singapore-activities/singapore-zoo-tickets/" },
   { title: "Sentosa Wings of Time Show", location: "Sentosa", image: wingsTime, slug: "/singapore-activities/wings-of-time-show-sentosa-tickets/" },
   { title: "Sentosa Sky Helix", location: "Sentosa", image: skyHelix, slug: "/singapore-activities/skyhelix-sentosa-tickets/" },
-  { title: "Sentosa 4D Adventureland", location: "Sentosa", image: sentosa4d, slug: "/sentosa-4d-2rides/" },
+  { title: "Sentosa 4D Adventureland", location: "Sentosa", image: sentosa4d, slug: "/singapore-activities/sentosa-4d-adventureland-tickets/" },
   { title: "Singapore River Safari", location: "Mandai", image: riverSafari, slug: "/singapore-activities/river-wonders-singapore-tickets/" },
   { title: "Big Bus Singapore Discover", location: "Singapore", image: bigBus, slug: "/singapore-activities/big-bus-hop-on-hop-off-singapore-city-tour/" },
   { title: "Rainforest Wild Asia with Transfer", location: "Mandai", image: zoo, slug: "/singapore-activities/rainforest-wild-asia-tickets/" },
@@ -86,7 +86,7 @@ const BlogBestSingaporeAttractions = () => {
     readTime="10 min read"
     category="Singapore Travel Guide"
     keywords={["Singapore attraction tickets", "Singapore tickets for Indian travelers", "Gardens by the Bay tickets", "Universal Studios Singapore", "Night Safari tickets", "Singapore tour booking", "Sentosa attractions", "Singapore travel guide 2026", "Yellodae Singapore"]}
-    guidesLink="/singapore/smart-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Guides"
     relatedLinks={[
       { title: "Top Things to Do in Singapore", link: "/singapore/destination-guides/activity/top-things-singapore/" },

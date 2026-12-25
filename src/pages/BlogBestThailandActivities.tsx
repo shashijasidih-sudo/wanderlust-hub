@@ -98,7 +98,7 @@ const BlogBestThailandActivities = () => {
       cityHub={{
         city: "Bangkok",
         thingsToDoLink: "/thailand/bangkok/things-to-do/",
-        transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+        transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
       }}
       relatedActivities={[
         { title: "Phi Phi Island, Maya Bay & Khai Speedboat", link: "/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/" },

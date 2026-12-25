@@ -77,7 +77,6 @@ const BlogSanctuaryOfTruthTicketPrice = () => (
       ]},
       { type: "heading", content: "Is It Worth It?" },
       { type: "paragraph", content: "If you appreciate architecture, craftsmanship and culture — yes, it's one of Pattaya's most memorable stops. If you only have 2 days and prefer beaches and shows, skip it and prioritize Coral Island + cabaret." },
-      { type: "cta", content: "Book Sanctuary of Truth tickets", link: "/thailand/pattaya/sanctuary-of-truth/", linkText: "View Tickets" },
     ]}
     relatedLinks={[
       { title: "Pattaya 3 Days Itinerary 2026", link: "/thailand/pattaya/destination-guides/itinerary/pattaya-3-days-itinerary/" },

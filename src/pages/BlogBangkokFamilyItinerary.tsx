@@ -18,7 +18,7 @@ const BlogBangkokFamilyItinerary = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
     }}
     sections={[
       { type: "paragraph", content: "A Bangkok family trip lives or dies by pacing — too many temples and the kids revolt, too many parks and the adults get bored. This 5-day Bangkok family itinerary alternates kid-heavy days (Safari World, Sea Life, Dream World) with culture-light days (a quick temple morning, a relaxed cruise) so everyone wins. It's been refined for Indian families with children aged 5 to 14 and includes vegetarian-friendly food picks, kid-tested attractions and stroller/easy-walking-friendly tips. Bookmark this — it's the one your friends will ask you for after your trip." },

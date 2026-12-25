@@ -48,7 +48,7 @@ const cityHubLinks: Record<
     transfersLink: "/singapore-budget-airport-transfers/",
   },
   dubai: {
-    thingsToDoLink: "/dubai/things-to-do/",
+    thingsToDoLink: "/dubai-activities/",
     transfersLink: "/dubai-budget-airport-transfers/",
   },
   thailand: {
@@ -56,7 +56,7 @@ const cityHubLinks: Record<
     transfersLink: "/thailand/airport-transfers/",
   },
   "koh-samui": {
-    thingsToDoLink: "/thailand/koh-samui/things-to-do/",
+    thingsToDoLink: "/thailand/koh-samui-activities/",
     transfersLink: "/thailand/airport-transfers/",
   },
   "chiang-mai": {
@@ -86,29 +86,29 @@ const extraActivities: Partial<
   dubai: [
     {
       title: "Burj Khalifa At The Top Tickets",
-      link: "/dubai/burj-khalifa-at-the-top-prime-hours/",
+      link: "/dubai-activities/burj-khalifa-prime/",
       image: "https://images.unsplash.com/photo-1518684079-3c830dcef090?w=800&auto=format&fit=crop",
     },
     {
       title: "Dubai Desert Safari with BBQ Dinner",
-      link: "/dubai/desert-safari-bbq-dinner/",
+      link: "/dubai-activities/desert-safari-sharing/",
       image: "https://images.unsplash.com/photo-1542401886-65d6c61db217?w=800&auto=format&fit=crop",
     },
     {
       title: "Dubai Marina Dhow Cruise Dinner",
-      link: "/dubai/dubai-marina-dhow-cruise/",
+      link: "/dubai-activities/dhow-cruise-marina-upper-deck/",
       image: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&auto=format&fit=crop",
     },
     {
       title: "Atlantis The Palm Aquaventure Tickets",
-      link: "/dubai/atlantis-aquaventure-waterpark/",
+      link: "/dubai-activities/atlantis-aquaventure/",
       image: "https://images.unsplash.com/photo-1600664356348-10686526af4f?w=800&auto=format&fit=crop",
     },
   ],
   thailand: [
     {
       title: "Phi Phi Island Tour by Speedboat",
-      link: "/thailand/phuket/phi-phi-island-tour-by-speedboat-with-transfer/",
+      link: "/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/",
       image: "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=800&auto=format&fit=crop",
     },
     {
@@ -118,7 +118,7 @@ const extraActivities: Partial<
     },
     {
       title: "Coral Island Tour by Speedboat from Pattaya",
-      link: "/thailand/pattaya/coral-island-pattaya-tour/",
+      link: "/thailand/pattaya-activities/coral-island-tour-with-transfer-and-indian-lunch/",
       image: "https://images.unsplash.com/photo-1540202404-1b927e27fa8b?w=800&auto=format&fit=crop",
     },
     {

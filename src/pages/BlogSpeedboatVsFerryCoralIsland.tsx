@@ -27,7 +27,7 @@ const BlogSpeedboatVsFerryCoralIsland = () => (
       transfersLink: "/thailand/pattaya-transfers/",
     }}
     comparisonItems={[
-      { name: "Speedboat to Coral Island", link: "/thailand/pattaya/coral-island-tour/" },
+      { name: "Speedboat to Coral Island", link: "/thailand/pattaya-activities/coral-island-tour-with-transfer-and-indian-lunch/" },
       { name: "Public Ferry to Koh Larn" },
     ]}
     relatedActivities={[
@@ -101,7 +101,7 @@ const BlogSpeedboatVsFerryCoralIsland = () => (
       ]},
       { type: "heading", content: "Final Verdict" },
       { type: "paragraph", content: "If you want the smoothest, most exciting Coral Island day with parasailing and lunch sorted → book a speedboat tour. If you're on a budget or traveling with elders / kids → the public ferry is a safe, scenic and very affordable choice." },
-      { type: "cta", content: "Book your Coral Island speedboat tour", link: "/thailand/pattaya/coral-island-tour/", linkText: "View Tour" },
+      { type: "cta", content: "Book your Coral Island speedboat tour", link: "/thailand/pattaya-activities/coral-island-tour-with-transfer-and-indian-lunch/", linkText: "View Tour" },
     ]}
     relatedLinks={[
       { title: "Pattaya 3 Days Itinerary 2026", link: "/thailand/pattaya/destination-guides/itinerary/pattaya-3-days-itinerary/" },

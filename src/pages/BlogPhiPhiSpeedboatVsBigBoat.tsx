@@ -60,9 +60,6 @@ const BlogPhiPhiSpeedboatVsBigBoat = () => (
       { title: "Phi Phi, Maya, Khai Speedboat Tour", link: "/thailand/phuket-activities/phi-phi-maya-bay-khai-island-speedboat-tour-with-transfer/" },
     ]}
     relatedLinks={[
-      { title: "James Bond Island vs Phi Phi: Which Is Worth It?", link: "/thailand/phuket/destination-guides/comparison/james-bond-island-vs-phi-phi-island/" },
-      { title: "Phuket Private vs Group Tour Comparison", link: "/thailand/phuket/destination-guides/comparison/phuket-private-vs-group-tour/" },
-      { title: "Phuket Luxury vs Budget Travel", link: "/thailand/phuket/destination-guides/comparison/phuket-luxury-vs-budget-travel/" },
       { title: "Explore All Phuket Tours", link: "/thailand/phuket/things-to-do/" },
     ]}
       internalLinks={getPhuketInternalLinks("/thailand/phuket/destination-guides/comparison/phi-phi-speedboat-vs-big-boat")}

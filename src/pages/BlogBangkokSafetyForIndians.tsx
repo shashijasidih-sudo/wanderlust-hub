@@ -18,7 +18,7 @@ const BlogBangkokSafetyForIndians = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
     }}
     sections={[
       { type: "paragraph", content: "Bangkok is, statistically, one of the safest big cities in Asia for Indian tourists — far safer than Delhi or Mumbai by violent-crime metrics. But \"safe\" doesn't mean \"scam-free,\" and a few specific traps catch first-time Indian travelers every week. This honest 2026 guide covers exactly what's safe, what's not, the top 5 scams to avoid, solo female safety tips, transport advice and emergency contacts. Read it before you fly — 10 minutes of awareness will save you 10,000 baht of trouble." },

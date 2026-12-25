@@ -122,3 +122,10 @@ Paste the output into section 2 of `public/.htaccess`.
 ## Blog retirement (Dec 2026)
 
 The 20 `/blog/<slug>/` articles, the `/blog/` listing and two old aliases (`/blog/airport-transfer-thailand/`, `/blog/top-phuket-tours/`) each have one `RedirectMatch 301 ^/blog/<slug>/?$` rule pointing at the absolute destination-guide URL (listing -> `/destination-guides/`). The map lives in `src/data/migratedGuides.ts`; `src/test/blog-retirement.test.ts` pins the rules, the sitemap and the absence of internal `/blog/` links.
+
+## Status codes for unknown and retired addresses (Dec 2026)
+
+- **200** only for a real file (every sitemap page and the nine account pages are prerendered as `<path>/index.html`) or for the app screens on the allow-list rule in section 4 of `.htaccess`: `/auth/`, `/auth/callback`, `/payment-information/`, `/booking-confirmed/`, `/booking-history/`, `/quick-pay/`, `/admin/`, `/booking/<id>`. A new route that is not prerendered must be added to that rule; `src/test/unknown-address-status.test.ts` fails otherwise.
+- **404** for everything else. There is no catch-all rewrite to `index.html` any more; `ErrorDocument 404 /404.html` serves the app shell (noindex, no canonical, written by `scripts/prerender.mjs`), so visitors still see the Page Not Found screen.
+- **410** for `/netherlands/` and `/netherlands-smart-guides/` (`RewriteRule ... - [G,L]`), same shell.
+- **301** for the 44 dead internal addresses with an exact or equivalent live page (block "Internal-link clean-up (Dec 2026)"), pinned by `src/test/internal-link-cleanup.test.ts`. Addresses with only a related page, the 12 unpublished Phuket drafts and the four Chiang Mai transfer addresses are deliberately not redirected.

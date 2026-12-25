@@ -58,7 +58,7 @@ const cityConfig: Record<
   },
   "koh-samui": {
     name: "Koh Samui",
-    thingsToDo: "/thailand/koh-samui/things-to-do/",
+    thingsToDo: "/thailand/koh-samui-activities/",
     transfers: "/thailand/airport-transfers/",
     cityHome: "/thailand/koh-samui-activities/",
     guideLabel: "Thailand Smart Guides",
@@ -74,7 +74,7 @@ const cityConfig: Record<
   },
   dubai: {
     name: "Dubai",
-    thingsToDo: "/dubai/things-to-do/",
+    thingsToDo: "/dubai-activities/",
     transfers: "/dubai-budget-airport-transfers/",
     cityHome: "/dubai-activities/",
     guideLabel: "Dubai Smart Guides",

@@ -18,7 +18,7 @@ const BlogBangkokGrabTaxi = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
     }}
     sections={[
       { type: "paragraph", content: "Grab is Southeast Asia's Uber — and in Bangkok, it competes head-on with the city's metered pink/yellow taxis. Both work, both are safe, but the price, language barrier and reliability differ. Here's the practical comparison so you pick the right one for each ride." },

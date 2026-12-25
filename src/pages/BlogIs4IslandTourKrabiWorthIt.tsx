@@ -55,14 +55,13 @@ const Blog = () => (
     relatedActivities={[
       { title: "4 Island Tour by Longtail Boat", link: "/thailand/krabi-activities/4-island-tour-longtail-boat-with-transfer/" },
       { title: "Phi Phi Island Tour from Krabi", link: "/thailand/krabi-activities/phi-phi-island-tour-from-krabi-with-transfer/" },
-      { title: "Hong Island Tour", link: "/thailand/krabi/hong-island-tour-by-speedboat-with-transfer/" },
+      { title: "Hong Island Tour", link: "/thailand/krabi-activities/hong-island-tour-speedboat-with-transfer/" },
       { title: "Krabi Airport Transfers", link: "/thailand/krabi-airport-transfers/" },
     ]}
     relatedLinks={[
       { title: "Best Time for Island Hopping in Krabi (Month-wise Guide)", link: "/thailand/krabi/destination-guides/micro/best-time-for-island-hopping-in-krabi/" },
       { title: "5 Days Krabi Itinerary with Phi Phi", link: "/thailand/krabi/destination-guides/itinerary/krabi-5-days-itinerary/" },
       { title: "Best Krabi Packages for Indian Couples", link: "/thailand/krabi/destination-guides/indian-audience/best-krabi-packages-for-indian-couples/" },
-      { title: "Phi Phi Speedboat vs Big Boat (from Phuket)", link: "/thailand/phuket/destination-guides/comparison/phi-phi-speedboat-vs-big-boat/" },
     ]}
     internalLinks={getKrabiInternalLinks("/thailand/krabi/destination-guides/micro/is-4-island-tour-krabi-worth-it")}
   />

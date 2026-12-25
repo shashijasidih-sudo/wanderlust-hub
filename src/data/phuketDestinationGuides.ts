@@ -78,58 +78,16 @@ export interface PhuketBlogEntry {
 
 export const phuketBlogs: PhuketBlogEntry[] = [
   {
-    title: "Phi Phi Island Speedboat vs Big Boat: Which Tour Should You Choose? (2026)",
-    description: "Speedboat or big boat to Phi Phi from Phuket — cost, comfort, islands covered, crowds and the right pick for families vs adventure seekers.",
-    category: "comparison", image: imgSpeedboatVsBig, date: "May 7, 2026", readTime: "10 min read",
-    link: "/thailand/phuket/destination-guides/comparison/phi-phi-speedboat-vs-big-boat/",
-  },
-  {
     title: "Phuket vs Krabi: Which Is Better for Indian Travelers? (2026 Guide)",
     description: "Honest 2026 Phuket vs Krabi comparison — connectivity, beaches, nightlife, honeymoon vibe, food and which suits Indian travelers best.",
     category: "comparison", image: imgPhuketVsKrabi, date: "May 7, 2026", readTime: "11 min read",
-    link: "/thailand/phuket/destination-guides/comparison/phuket-vs-krabi-for-indians/",
-  },
-  {
-    title: "James Bond Island vs Phi Phi Island Tour: Which One Is Worth It? (2026)",
-    description: "Phi Phi vs James Bond Island from Phuket — scenery, activities, crowds, cost in INR and the right pick for first-timers.",
-    category: "comparison", image: imgJamesBondVsPhiPhi, date: "May 7, 2026", readTime: "10 min read",
-    link: "/thailand/phuket/destination-guides/comparison/james-bond-island-vs-phi-phi-island/",
-  },
-  {
-    title: "Phuket Private Tour vs Group Tour: Cost & Experience Comparison (2026)",
-    description: "Private vs group tours in Phuket — flexibility, cost per person, comfort and which works better for couples, families and solo travelers.",
-    category: "comparison", image: imgPrivateVsGroup, date: "May 7, 2026", readTime: "9 min read",
-    link: "/thailand/phuket/destination-guides/comparison/phuket-private-vs-group-tour/",
-  },
-  {
-    title: "Phuket Dolphin Show vs Safari World Bangkok: Which Is Better? (2026)",
-    description: "Dolphin Show in Phuket or Safari World in Bangkok — duration, ticket cost, family value and which is worth your half-day.",
-    category: "comparison", image: imgDolphinVsSafari, date: "May 7, 2026", readTime: "8 min read",
-    link: "/thailand/phuket/destination-guides/comparison/phuket-dolphin-show-vs-safari-world-bangkok/",
-  },
-  {
-    title: "Phuket City Tour vs Island Tour: What Should You Pick? (2026)",
-    description: "City tour vs island tour in Phuket — sightseeing depth, comfort, photos, cost and the smarter choice for short trips.",
-    category: "comparison", image: imgCityVsIsland, date: "May 7, 2026", readTime: "9 min read",
-    link: "/thailand/phuket/destination-guides/comparison/phuket-city-tour-vs-island-tour/",
-  },
-  {
-    title: "Shared vs Private Airport Transfer in Phuket: Which Is Better? (2026)",
-    description: "Shared vans vs private cars from HKT airport — real cost in INR, time saved, comfort and the smartest option per group size.",
-    category: "comparison", image: imgSharedVsPrivate, date: "May 7, 2026", readTime: "8 min read",
-    link: "/thailand/phuket/destination-guides/comparison/shared-vs-private-airport-transfer-phuket/",
+    link: "/thailand/krabi/destination-guides/comparison/krabi-vs-phuket-for-indian-travelers/",
   },
   {
     title: "Phuket vs Bali: Budget, Beaches & Activities Comparison (2026)",
     description: "Phuket vs Bali for Indian travelers — flights, budget, beaches, food, nightlife and which delivers a better tropical holiday in 2026.",
     category: "comparison", image: imgPhuketVsBali, date: "May 7, 2026", readTime: "11 min read",
     link: "/thailand/phuket/destination-guides/comparison/phuket-vs-bali/",
-  },
-  {
-    title: "Phuket Luxury vs Budget Travel: What's Worth It? (2026)",
-    description: "Where to splurge and where to save in Phuket — accommodation, transport, island tours and dining compared at every budget tier.",
-    category: "comparison", image: imgLuxuryVsBudget, date: "May 7, 2026", readTime: "10 min read",
-    link: "/thailand/phuket/destination-guides/comparison/phuket-luxury-vs-budget-travel/",
   },
   {
     title: "Best Phi Phi Island Tours from Phuket (2026 Updated Guide)",
@@ -222,36 +180,6 @@ export const phuketBlogs: PhuketBlogEntry[] = [
     link: "/thailand/phuket/destination-guides/transfer/phuket-airport-to-patong/",
   },
   {
-    title: "Phuket Trip from India: Complete Travel Guide (Visa, Flights, Budget) — 2026",
-    description: "Complete 2026 Phuket guide for Indian travelers — visa, direct flights, budget breakdown, where to stay, top activities and ideal 4–5 day itinerary in INR.",
-    category: "indian-audience", image: imgIndTrip, date: "May 8, 2026", readTime: "11 min read",
-    link: "/thailand/phuket/destination-guides/indian-audience/phuket-trip-from-india/",
-  },
-  {
-    title: "Phi Phi Island Tour Guide for Indians (Food, Tips & Cost) — 2026",
-    description: "Phi Phi from Phuket for Indian travelers — speedboat vs big boat, vegetarian/Jain food, ticket cost in INR, with-kids tips and trusted operators.",
-    category: "indian-audience", image: imgIndPhiPhi, date: "May 8, 2026", readTime: "10 min read",
-    link: "/thailand/phuket/destination-guides/indian-audience/phi-phi-tour-for-indians/",
-  },
-  {
-    title: "Best Phuket Tour Packages for Indian Travelers (2026 Guide)",
-    description: "Best Phuket tour packages for Indians in 2026 — budget, mid-range and luxury options compared with cost in INR, inclusions and the right pick for your group.",
-    category: "indian-audience", image: imgIndPackages, date: "May 8, 2026", readTime: "11 min read",
-    link: "/thailand/phuket/destination-guides/indian-audience/best-phuket-tour-packages-for-indians/",
-  },
-  {
-    title: "Indian Food in Phuket: Best Restaurants & Survival Guide (2026)",
-    description: "Indian food in Phuket 2026 — best North Indian, South Indian, vegetarian & Jain restaurants, meal cost in INR, areas to stay and tips for picky eaters.",
-    category: "indian-audience", image: imgIndFood, date: "May 8, 2026", readTime: "9 min read",
-    link: "/thailand/phuket/destination-guides/indian-audience/indian-food-in-phuket/",
-  },
-  {
-    title: "Phuket Budget Trip Under ₹50,000: Complete Plan for Indian Travelers (2026)",
-    description: "Phuket under ₹50,000 in 2026 — flights, stay, food, free activities, low-cost tours and a smart 4-day itinerary built for Indian budget travelers.",
-    category: "indian-audience", image: imgIndBudget, date: "May 8, 2026", readTime: "10 min read",
-    link: "/thailand/phuket/destination-guides/indian-audience/phuket-budget-trip-50000/",
-  },
-  {
     title: "Phuket Honeymoon Guide for Indian Couples (2026 Complete Travel Plan)",
     description: "2026 Phuket honeymoon guide for Indian couples — best resorts, romantic experiences, 5-day itinerary, costs in INR and tips to pick the right area.",
     category: "indian-audience", image: imgIndHoneymoon, date: "May 8, 2026", readTime: "11 min read",
@@ -261,13 +189,7 @@ export const phuketBlogs: PhuketBlogEntry[] = [
     title: "Phuket Visa for Indians: Requirements, Fees & Process (2026 Updated Guide)",
     description: "2026 Phuket visa guide for Indians — VOA vs e-visa, fees in INR, documents, step-by-step process and which option to pick for stress-free entry.",
     category: "indian-audience", image: imgIndVisa, date: "May 8, 2026", readTime: "9 min read",
-    link: "/thailand/phuket/destination-guides/indian-audience/phuket-visa-for-indians/",
-  },
-  {
-    title: "Is Phuket Safe for Indian Tourists? Complete Safety Guide (2026)",
-    description: "Phuket safety guide for Indian travelers in 2026 — common scams, safety tips for couples/families/solo, beach safety, night safety and emergency contacts.",
-    category: "indian-audience", image: imgIndSafety, date: "May 8, 2026", readTime: "10 min read",
-    link: "/thailand/phuket/destination-guides/indian-audience/phuket-safety-for-indians/",
+    link: "/thailand/bangkok/destination-guides/indian-audience/thailand-visa-for-indians/",
   },
   {
     title: "Cheapest Phi Phi Island Tour from Phuket: 2026 Deals & Budget Guide",

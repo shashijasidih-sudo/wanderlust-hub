@@ -18,7 +18,7 @@ const BlogBangkokSimCardGuide = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
     }}
     sections={[
       { type: "paragraph", content: "Staying connected in Bangkok is dirt cheap — a tourist SIM with unlimited 4G/5G costs about 300 baht (₹750) for 8 days. The bigger question is which carrier, where to buy and whether to grab an eSIM from India before flying. Here's the no-fluff answer." },

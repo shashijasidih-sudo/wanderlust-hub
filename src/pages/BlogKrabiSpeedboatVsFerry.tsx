@@ -53,7 +53,6 @@ const Blog = () => (
       { title: "Krabi to Phi Phi: Ferry vs Speedboat", link: "/thailand/krabi/destination-guides/transfer/krabi-to-phi-phi-ferry-vs-speedboat/" },
       { title: "Is 4 Island Tour in Krabi Worth It?", link: "/thailand/krabi/destination-guides/micro/is-4-island-tour-krabi-worth-it/" },
       { title: "Best Time for Island Hopping in Krabi", link: "/thailand/krabi/destination-guides/micro/best-time-for-island-hopping-in-krabi/" },
-      { title: "Phi Phi Speedboat vs Big Boat (from Phuket)", link: "/thailand/phuket/destination-guides/comparison/phi-phi-speedboat-vs-big-boat/" },
     ]}
     internalLinks={getKrabiInternalLinks("/thailand/krabi/destination-guides/transfer/krabi-speedboat-vs-ferry-which-is-faster")}
   />

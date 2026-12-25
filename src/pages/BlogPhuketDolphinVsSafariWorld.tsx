@@ -18,7 +18,7 @@ const BlogPhuketDolphinVsSafariWorld = () => (
     subCategory={{ label: "Comparison Guides", link: "/thailand/phuket/destination-guides#comparison" }}
     comparisonItems={[
       { name: "Phuket Dolphin Show", link: "/thailand/phuket-activities/dolphin-show-phuket-with-transfer/" },
-      { name: "Safari World Bangkok", link: "/thailand/bangkok/safari-world-bangkok-with-transfer/" },
+      { name: "Safari World Bangkok", link: "/thailand/bangkok-activities/safari-world/" },
     ]}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/" }}
     sections={[
@@ -36,12 +36,11 @@ const BlogPhuketDolphinVsSafariWorld = () => (
     ]}
     relatedActivities={[
       { title: "Phuket Dolphin Show with Transfer", link: "/thailand/phuket-activities/dolphin-show-phuket-with-transfer/" },
-      { title: "Safari World Bangkok with Transfer", link: "/thailand/bangkok/safari-world-bangkok-with-transfer/" },
+      { title: "Safari World Bangkok with Transfer", link: "/thailand/bangkok-activities/safari-world/" },
       { title: "Phuket Carnival Magic Show", link: "/thailand/phuket-activities/carnival-magic-show-tickets-with-transfer/" },
     ]}
     relatedLinks={[
       { title: "Safari World vs Sea Life Bangkok", link: "/thailand/bangkok/destination-guides/comparison/safari-world-vs-sea-life-bangkok/" },
-      { title: "Phuket City Tour vs Island Tour", link: "/thailand/phuket/destination-guides/comparison/phuket-city-tour-vs-island-tour/" },
       { title: "Bangkok vs Phuket First Trip", link: "/thailand/bangkok/destination-guides/comparison/bangkok-vs-phuket/" },
       { title: "Explore All Phuket Tours", link: "/thailand/phuket/things-to-do/" },
     ]}

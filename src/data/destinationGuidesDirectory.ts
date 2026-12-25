@@ -117,7 +117,6 @@ export function buildDestinationGuidesDirectory(): DirectoryDestination[] {
       groups: [{ label: "Dubai guides", guides: flat(dubaiGuides, seen) }].filter((g) => g.guides.length > 0) },
     { id: "japan", name: "Japan", hubLink: "/japan/destination-guides/", hubLabel: "Japan guide hub",
       groups: grouped(japanBlogs, JAPAN_CATEGORIES, seen) },
-    { id: "netherlands", name: "Netherlands", hubLink: "/netherlands-smart-guides/", hubLabel: "Netherlands Smart Guides", groups: [] },
   ];
 }
 

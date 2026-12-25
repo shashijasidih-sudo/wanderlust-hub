@@ -89,7 +89,7 @@ const BlogGrandPalaceGuide = () => (
       {
         type: "cta",
         content: "See the Grand Palace + Emerald Buddha with a guide",
-        link: "/thailand/bangkok/grand-palace-emerald-buddha-tour/",
+        link: "/thailand/bangkok-activities/grand-palace-wat-phra-kaew-tour/",
         linkText: "Book Palace Tour",
       },
     ]}

@@ -85,7 +85,7 @@ const BlogNightSafariSingapore = () => {
     readTime="9 min read"
     category="Singapore Travel Guide"
     keywords={["Singapore Night Safari tickets", "Night Safari booking", "Night Safari Singapore guide", "nocturnal zoo Singapore", "Mandai wildlife", "Night Safari dinner", "Singapore wildlife park", "Night Safari review", "Yellodae Singapore"]}
-    guidesLink="/singapore/smart-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Guides"
     relatedLinks={[
       { title: "Best Singapore Attraction Tickets for Indian Travelers", link: "/singapore/destination-guides/activity/best-singapore-attractions/" },

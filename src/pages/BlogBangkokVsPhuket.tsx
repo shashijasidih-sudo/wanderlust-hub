@@ -29,7 +29,7 @@ const BlogBangkokVsPhuket = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
     }}
     sections={[
       { type: "paragraph", content: "Bangkok or Phuket — it's the eternal Thailand dilemma every first-time traveler from India faces. One offers ancient temples, glittering malls, world-class street food and chaotic-but-magical urban energy. The other delivers turquoise water, palm-fringed beaches, hopping islands and a laid-back tropical pace. Both are world-famous, both are easy to reach, and both attract over a million Indian visitors a year. So which one deserves your limited holiday days first? In this honest, side-by-side guide we break down vibe, cost, activities, weather, food and the kind of traveler each city suits best — so by the end you'll know exactly where to land first." },

@@ -43,14 +43,14 @@ export const cityActivities: Record<string, RecommendedActivity[]> = {
       desc: "Day-trip to Koh Larn with snorkeling, lunch and round-trip transfer.",
       price: 2415,
       img: "https://images.unsplash.com/photo-1540202404-1b927e27fa8b?w=800&auto=format&fit=crop",
-      slug: "/thailand/pattaya/coral-island-pattaya-tour/",
+      slug: "/thailand/pattaya-activities/coral-island-tour-with-transfer-and-indian-lunch/",
     },
     {
       title: "Nong Nooch Tropical Garden with Transfer",
       desc: "Visit Pattaya's iconic gardens with cultural show and elephant performances.",
       price: 2295,
       img: "https://images.unsplash.com/photo-1544194215-541c2d3561a4?w=800&auto=format&fit=crop",
-      slug: "/thailand/pattaya/nong-nooch-tropical-garden-tour/",
+      slug: "/thailand/pattaya-activities/nong-nooch-tropical-garden-tickets/",
     },
     {
       title: "Pattaya Floating Market Tour with Transfer",
@@ -64,7 +64,7 @@ export const cityActivities: Record<string, RecommendedActivity[]> = {
       desc: "Pattaya's most famous transgender cabaret show — colourful, world-class entertainment.",
       price: 1380,
       img: "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&auto=format&fit=crop",
-      slug: "/thailand/pattaya/alcazar-cabaret-show-pattaya/",
+      slug: "/thailand/pattaya-activities/alcazar-cabaret-show-with-transfer/",
     },
   ],
   phuket: [
@@ -73,14 +73,14 @@ export const cityActivities: Record<string, RecommendedActivity[]> = {
       desc: "Maya Bay, Pileh Lagoon and Monkey Beach with snorkeling, lunch & transfer.",
       price: 3450,
       img: "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=800&auto=format&fit=crop",
-      slug: "/thailand/phuket/phi-phi-island-tour-by-speedboat-with-transfer/",
+      slug: "/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/",
     },
     {
       title: "James Bond Island Tour with Sea Canoe",
       desc: "Phang Nga Bay with sea canoeing, James Bond Island and Thai lunch.",
       price: 4140,
       img: "https://images.unsplash.com/photo-1528702748617-c64d49f918af?w=800&auto=format&fit=crop",
-      slug: "/thailand/phuket/james-bond-island-with-sea-canoe-tour-with-transfer/",
+      slug: "/thailand/phuket-activities/james-bond-island-sea-canoe-tour-with-transfer/",
     },
     {
       title: "Simon Cabaret Show Phuket with Transfer",
@@ -94,7 +94,7 @@ export const cityActivities: Record<string, RecommendedActivity[]> = {
       desc: "Old Phuket Town walking tour, viewpoints and the famous weekend night market.",
       price: 2070,
       img: "https://images.unsplash.com/photo-1528181304800-259b08848526?w=800&auto=format&fit=crop",
-      slug: "/thailand/phuket/phuket-city-night-market-tour-with-transfer/",
+      slug: "/thailand/phuket-activities/phuket-night-market-tour-with-transfer/",
     },
   ],
   krabi: [

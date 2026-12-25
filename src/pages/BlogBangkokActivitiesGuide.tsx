@@ -96,7 +96,7 @@ const BlogBangkokActivitiesGuide = () => {
       cityHub={{
         city: "Bangkok",
         thingsToDoLink: "/thailand/bangkok/things-to-do/",
-        transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+        transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
       }}
       relatedActivities={[
         { title: "Grand Palace & Emerald Buddha Tour", link: "/thailand/bangkok-activities/grand-palace-wat-phra-kaew-tour/" },

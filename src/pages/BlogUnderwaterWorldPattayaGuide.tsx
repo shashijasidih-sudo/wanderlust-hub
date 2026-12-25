@@ -89,7 +89,6 @@ const BlogUnderwaterWorldPattayaGuide = () => (
       ]},
       { type: "heading", content: "Is Underwater World Worth It?" },
       { type: "paragraph", content: "Yes — if you're traveling with kids or want a relaxed indoor activity. Skip it if you're only in Pattaya for 2 days and have already planned Sea Life Bangkok." },
-      { type: "cta", content: "Book Underwater World Pattaya tickets", link: "/thailand/pattaya/underwater-world/", linkText: "View Tickets" },
     ]}
     relatedLinks={[
       { title: "Pattaya 3 Days Itinerary 2026", link: "/thailand/pattaya/destination-guides/itinerary/pattaya-3-days-itinerary/" },

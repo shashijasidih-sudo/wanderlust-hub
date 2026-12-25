@@ -34,14 +34,12 @@ const BlogSharedVsPrivateAirportTransferPhuket = () => (
       { type: "paragraph", content: "Solo or super-budget → Shared. Anything else → Private wins on comfort, time and per-head value." },
     ]}
     relatedActivities={[
-      { title: "Phuket Airport HKT Pickup", link: "/thailand/phuket/phuket-hkt-airport-pickup/" },
-      { title: "Phuket Airport HKT Dropoff", link: "/thailand/phuket/phuket-hkt-airport-dropoff/" },
-      { title: "Phuket City Hourly Rental", link: "/thailand/phuket/phuket-city-hourly-rental/" },
+      { title: "Phuket Airport HKT Pickup", link: "/thailand/phuket-airport-transfers/phuket-airport-to-phuket-hotel-transfer/" },
+      { title: "Phuket Airport HKT Dropoff", link: "/thailand/phuket-airport-transfers/phuket-hotel-to-phuket-airport-transfer/" },
+      { title: "Phuket City Hourly Rental", link: "/thailand/phuket-activities/phuket-hotel-to-hotel-transfer-4-hours/" },
     ]}
     relatedLinks={[
-      { title: "Phuket Private vs Group Tour", link: "/thailand/phuket/destination-guides/comparison/phuket-private-vs-group-tour/" },
-      { title: "Phuket Luxury vs Budget Travel", link: "/thailand/phuket/destination-guides/comparison/phuket-luxury-vs-budget-travel/" },
-      { title: "Phuket vs Krabi for Indians", link: "/thailand/phuket/destination-guides/comparison/phuket-vs-krabi-for-indians/" },
+      { title: "Phuket vs Krabi for Indians", link: "/thailand/krabi/destination-guides/comparison/krabi-vs-phuket-for-indian-travelers/" },
       { title: "Explore All Phuket Tours", link: "/thailand/phuket/things-to-do/" },
     ]}
       internalLinks={getPhuketInternalLinks("/thailand/phuket/destination-guides/comparison/shared-vs-private-airport-transfer-phuket")}

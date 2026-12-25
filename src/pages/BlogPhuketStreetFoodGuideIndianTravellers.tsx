@@ -44,7 +44,7 @@ const BlogPhuketStreetFoodGuideIndianTravellers = () => (
       { type: "heading", content: "Why You Should Try Phuket Street Food" },
       { type: "paragraph", content: "One of the best things about Thai street food is its variety." },
       { type: "paragraph", content: "You can have a quick bowl of noodles in the morning, grilled seafood in the evening and a sweet mango dessert afterwards — all while exploring different neighbourhoods." },
-      { type: "paragraph", content: "Phuket is particularly interesting because its food culture reflects the island's multicultural history. Phuket's Chinese influence is still visible throughout the city, while its Peranakan heritage has contributed distinctive dishes and snacks. A guided [Phuket City Tour](/thailand/phuket/phuket-city-tour/) is an easy way to combine sightseeing with the island's old-town food streets." },
+      { type: "paragraph", content: "Phuket is particularly interesting because its food culture reflects the island's multicultural history. Phuket's Chinese influence is still visible throughout the city, while its Peranakan heritage has contributed distinctive dishes and snacks. A guided [Phuket City Tour](/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/) is an easy way to combine sightseeing with the island's old-town food streets." },
       { type: "paragraph", content: "For travellers from India, there are also plenty of familiar flavour profiles:" },
       { type: "list", items: ["Chilli 🌶️", "Garlic", "Ginger", "Fresh herbs", "Lime", "Coconut", "Seafood", "Rice and noodles"] },
       { type: "paragraph", content: "But don't expect everything to taste like Indian food." },
@@ -179,7 +179,7 @@ const BlogPhuketStreetFoodGuideIndianTravellers = () => (
       { type: "paragraph", content: "If you want to combine **food + culture + architecture**, Phuket Old Town should be near the top of your list." },
       { type: "paragraph", content: "The area is known for its colourful Sino-Portuguese buildings, cafés, restaurants, markets and street food." },
       { type: "paragraph", content: "Tourism Thailand notes that the old town's Sunday walking street along Thalang Road is held from **16:00–22:00**, giving visitors an opportunity to experience local food and the area's multicultural atmosphere." },
-      { type: "cta", content: "Explore the old town with a guide and hotel pickup", link: "/thailand/phuket/phuket-city-tour/", linkText: "Book Phuket City Tour" },
+      { type: "cta", content: "Explore the old town with a guide and hotel pickup", link: "/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/", linkText: "Book Phuket City Tour" },
 
       { type: "heading", content: "How Much Does Phuket Street Food Cost?" },
       { type: "paragraph", content: "One of the attractions of street food is that you can build a meal without necessarily spending as much as you would at a high-end restaurant." },
@@ -221,7 +221,7 @@ const BlogPhuketStreetFoodGuideIndianTravellers = () => (
       { type: "paragraph", content: "Walk around, take photographs and enjoy Phuket after dark." },
       { type: "paragraph", content: "That's not just dinner." },
       { type: "paragraph", content: "**That's a Phuket experience.**" },
-      { type: "paragraph", content: "Daytime is best kept for [Phuket island tours](/thailand/phuket/things-to-do/) — a [Phi Phi Island Tour from Phuket](/thailand/phuket/phuket-phi-phi-island-tour/) or the [James Bond Island Tour](/thailand/phuket/james-bond-island-tour/) both get you back in time for the night markets." },
+      { type: "paragraph", content: "Daytime is best kept for [Phuket island tours](/thailand/phuket/things-to-do/) — a [Phi Phi Island Tour from Phuket](/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/) or the [James Bond Island Tour](/thailand/phuket/james-bond-island-tour/) both get you back in time for the night markets." },
 
       { type: "heading", content: "Phuket Food Is More Than \"Thai Food\"" },
       { type: "paragraph", content: "One of the biggest mistakes first-time visitors make is treating Phuket food as simply another version of Thai cuisine." },
@@ -245,13 +245,12 @@ const BlogPhuketStreetFoodGuideIndianTravellers = () => (
       { type: "cta-prominent", content: "Planning a Phuket trip? Explore Phuket activities and transfers with Yellodae Trails.", link: "/thailand/phuket/things-to-do/", linkText: "Explore Phuket Experiences" },
     ]}
     relatedActivities={[
-      { title: "Phuket City Tour with Big Buddha", link: "/thailand/phuket/phuket-city-tour/" },
-      { title: "Phi Phi Island Tour from Phuket", link: "/thailand/phuket/phuket-phi-phi-island-tour/" },
+      { title: "Phuket City Tour with Big Buddha", link: "/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/" },
+      { title: "Phi Phi Island Tour from Phuket", link: "/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/" },
       { title: "James Bond Island Tour from Phuket", link: "/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer/" },
       { title: "Phuket Airport to Hotel Transfer", link: "/thailand/phuket-airport-transfers/phuket-airport-to-phuket-hotel-transfer/" },
     ]}
     relatedLinks={[
-      { title: "Indian Food in Phuket: Best Restaurants", link: "/thailand/phuket/destination-guides/indian-audience/indian-food-in-phuket/" },
       { title: "Phuket Trip Cost from India 2026", link: "/thailand/phuket/destination-guides/price-cost/phuket-trip-cost-from-india/" },
       { title: "Phuket Travel Guide & Destination Hub", link: "/thailand/phuket/destination-guides/" },
       { title: "4 Days Phuket Itinerary", link: "/thailand/phuket/destination-guides/itinerary/phuket-4-days-itinerary/" },

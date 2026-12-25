@@ -18,7 +18,7 @@ const BlogBkkAirportTransfer = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
     }}
     sections={[
       { type: "paragraph", content: "Suvarnabhumi (BKK) is Bangkok's main international airport — most Indian flights land here. Getting to your hotel is easy and cheap if you know your options. This guide breaks down all four (taxi, Grab, Airport Rail Link, pre-booked private transfer), the real prices and which one to pick based on your group size, time of arrival and luggage." },

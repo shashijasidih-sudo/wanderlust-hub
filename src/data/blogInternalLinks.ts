@@ -152,13 +152,9 @@ const KRABI_TRANSFER_FALLBACKS: InternalLink[] = [
 
 const KRABI_MORE_FALLBACKS: InternalLink[] = [
   { title: "Phuket vs Krabi: Which Is Better for Indian Travelers?",
-    link: "/thailand/phuket/destination-guides/comparison/phuket-vs-krabi-for-indians/" },
+    link: "/thailand/krabi/destination-guides/comparison/krabi-vs-phuket-for-indian-travelers/" },
   { title: "Phuket + Krabi Combo Itinerary: 6–7 Days Plan",
     link: "/thailand/phuket/destination-guides/itinerary/phuket-krabi-combo-itinerary/" },
-  { title: "James Bond Island vs Phi Phi Island Tour",
-    link: "/thailand/phuket/destination-guides/comparison/james-bond-island-vs-phi-phi-island/" },
-  { title: "Phi Phi Speedboat vs Big Boat: Which to Pick?",
-    link: "/thailand/phuket/destination-guides/comparison/phi-phi-speedboat-vs-big-boat/" },
 ];
 
 export const getKrabiInternalLinks = (currentLink: string): InternalLinkSet => {

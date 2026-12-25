@@ -38,8 +38,8 @@ describe("guides moved to destination-guide addresses", () => {
 });
 
 describe("/destination-guides/ directory", () => {
-  it("lists Thailand, Singapore, Dubai, Japan and the Netherlands, each linking to a live hub", () => {
-    expect(directory.map((d) => d.id)).toEqual(["thailand", "singapore", "dubai", "japan", "netherlands"]);
+  it("lists Thailand, Singapore, Dubai and Japan, each linking to a live hub", () => {
+    expect(directory.map((d) => d.id)).toEqual(["thailand", "singapore", "dubai", "japan"]);
     for (const d of all) expect(routes.get(d.hubLink), d.hubLink).not.toBe("Navigate");
     for (const d of all) expect(routes.has(d.hubLink), d.hubLink).toBe(true);
   });

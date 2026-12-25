@@ -292,6 +292,18 @@ for (const loc of [...locs, ...SEO_SNAPSHOT.private.map((p) => ORIGIN + p)]) {
   written++;
 }
 
+// Unknown addresses: the server answers 404 (410 for retired pages) with this
+// file. It is the app shell with no canonical and a noindex tag, so the app
+// still starts and shows its Page Not Found screen.
+writeFileSync(
+  join(DIST, "404.html"),
+  baseHtml
+    .replace(/<title>[\s\S]*?<\/title>/i, '<title data-rh="true">Page Not Found (404) | Yellodae Trails</title>')
+    .replace(/<meta\b[^>]*name=["']robots["'][^>]*>\s*/gi, "")
+    .replace(/<link\b[^>]*rel=["']canonical["'][^>]*>\s*/gi, "")
+    .replace("</head>", '<meta name="robots" content="noindex,nofollow" data-rh="true" />\n</head>')
+);
+
 if (missingMeta.length) console.warn(`[prerender] ${missingMeta.length} pages lack title/description metadata (add them to scripts/seo-meta.json): ${missingMeta.join(", ")}`);
 console.log(`[prerender] wrote ${written} static HTML files for ${locs.length} sitemap URLs.`);
 

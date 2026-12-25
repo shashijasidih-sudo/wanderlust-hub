@@ -99,17 +99,14 @@ const BlogPhuketVisaForIndians = () => (
       { type: "paragraph", content: "For most Indian travelers, e-Visa is the smarter choice — same cost, faster entry, no airport stress. Apply 1–2 weeks before travel and start your Phuket holiday on the right note." },
     ]}
     relatedActivities={[
-      { title: "Phuket Airport HKT Pickup", link: "/thailand/phuket/phuket-hkt-airport-pickup/" },
-      { title: "Phuket City Tour", link: "/thailand/phuket/phuket-city-tour/" },
-      { title: "Phi Phi Island by Speedboat", link: "/thailand/phuket/phi-phi-island-speedboat-tour/" },
+      { title: "Phuket Airport HKT Pickup", link: "/thailand/phuket-airport-transfers/phuket-airport-to-phuket-hotel-transfer/" },
+      { title: "Phuket City Tour", link: "/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/" },
+      { title: "Phi Phi Island by Speedboat", link: "/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/" },
     ]}
     relatedLinks={[
-      { title: "Phuket Trip from India: Complete Guide", link: "/thailand/phuket/destination-guides/indian-audience/phuket-trip-from-india/" },
       { title: "Phuket Airport to Patong Transfer", link: "/thailand/phuket/destination-guides/transfer/phuket-airport-to-patong/" },
-      { title: "Is Phuket Safe for Indian Tourists?", link: "/thailand/phuket/destination-guides/indian-audience/phuket-safety-for-indians/" },
-      { title: "Phuket Budget Trip Under ₹50,000", link: "/thailand/phuket/destination-guides/indian-audience/phuket-budget-trip-50000/" },
     ]}
-      internalLinks={getPhuketInternalLinks("/thailand/phuket/destination-guides/indian-audience/phuket-visa-for-indians")}
+      internalLinks={getPhuketInternalLinks("/thailand/bangkok/destination-guides/indian-audience/thailand-visa-for-indians/")}
   />
 );
 export default BlogPhuketVisaForIndians;

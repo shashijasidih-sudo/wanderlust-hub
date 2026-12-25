@@ -23,7 +23,7 @@ const BlogDolphinShowPhuket = () => (
       { type: "list", items: ["High jumps and acrobatic flips", "Ball balancing acts", "Dolphin painting demos", "Audience interaction segments"] },
       { type: "heading", content: "Ticket Types & Pricing" },
       { type: "list", items: ["Standard: ₹1,200 – ₹1,800", "Premium (middle): ₹1,800 – ₹2,400", "VIP (front): ₹2,500 – ₹3,200", "Photo session: extra ₹500–₹800"] },
-      { type: "cta", content: "Book Phuket Dolphin Show tickets in INR", link: "/thailand/phuket/dolphin-show/", linkText: "Book Dolphin Show" },
+      { type: "cta", content: "Book Phuket Dolphin Show tickets in INR", link: "/thailand/phuket-activities/dolphin-show-phuket-with-transfer/", linkText: "Book Dolphin Show" },
       { type: "heading", content: "Show Timings (2026)" },
       { type: "list", items: ["Daily shows: 12:00 PM, 3:00 PM, 5:00 PM, 7:30 PM", "Duration: 45 minutes", "Reach 30 mins before showtime"] },
       { type: "heading", content: "Pros" },
@@ -35,13 +35,10 @@ const BlogDolphinShowPhuket = () => (
       { type: "paragraph", content: "Worth it for couples and families — easy, comfortable, and a fun cultural break between island days. Skip if you only want adventure activities." },
     ]}
     relatedActivities={[
-      { title: "Phuket Dolphin Show", link: "/thailand/phuket/dolphin-show/" },
-      { title: "Phuket FantaSea Show", link: "/thailand/phuket/phuket-fanta-sea-show/" },
-      { title: "Simon Cabaret Show", link: "/thailand/phuket/simon-cabaret-show/" },
+      { title: "Phuket Dolphin Show", link: "/thailand/phuket-activities/dolphin-show-phuket-with-transfer/" },
+      { title: "Simon Cabaret Show", link: "/thailand/phuket-activities/simon-cabaret-show-with-transfer/" },
     ]}
     relatedLinks={[
-      { title: "Phuket Dolphin vs Safari World Bangkok", link: "/thailand/phuket/destination-guides/comparison/phuket-dolphin-show-vs-safari-world-bangkok/" },
-      { title: "Phuket City vs Island Tour", link: "/thailand/phuket/destination-guides/comparison/phuket-city-tour-vs-island-tour/" },
       { title: "Explore All Phuket Tours", link: "/thailand/phuket/things-to-do/" },
     ]}
       internalLinks={getPhuketInternalLinks("/thailand/phuket/destination-guides/activity/dolphin-show-phuket")}

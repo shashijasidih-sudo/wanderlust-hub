@@ -18,7 +18,7 @@ const BlogBangkokTempleDressCode = () => (
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",
-      transfersLink: "/thailand/bangkok/suvarnabhumi-airport-bkk-to-bangkok-hotel-transfer/",
+      transfersLink: "/thailand/bangkok-airport-transfers/suvarnabhumi-airport-to-bangkok-hotel-transfer/",
     }}
     sections={[
       { type: "paragraph", content: "Bangkok temple dress codes are strict — and a lot of first-time travelers get turned away at the Grand Palace gate every single day. The rules are simple but specific, and they apply at the Grand Palace, Wat Pho, Wat Arun and almost every active wat in the city. Here's exactly what's allowed, what's banned and what to do if you forget." },
