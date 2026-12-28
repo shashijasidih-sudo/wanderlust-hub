@@ -15,7 +15,7 @@ const BlogKrabi3DaysItinerary = () => (
     keywords={["3 days krabi itinerary","krabi short trip","krabi 3 day plan","krabi itinerary indian travelers","krabi weekend trip"]}
     guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/thailand/krabi/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/thailand/krabi/destination-guides/#itinerary" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Short on time but still want to experience the magic of Krabi? This 3-day Krabi itinerary is built for travelers who only have a long weekend — covering Ao Nang, the famous 4 Island Tour and a choice between Phi Phi Islands or a relaxed jungle trip before departure." },

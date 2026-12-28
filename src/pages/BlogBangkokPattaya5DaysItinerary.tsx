@@ -12,9 +12,9 @@ const BlogBangkokPattaya5DaysItinerary = () => (
     readTime="12 min read"
     category="Itinerary Blogs"
     keywords={["Bangkok Pattaya 5 day itinerary","Thailand 5 days plan","Bangkok Pattaya combo","Thailand itinerary from India","5 day Thailand trip"]}
-    guidesLink="/thailand/pattaya/destination-guides"
+    guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/thailand/pattaya/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/thailand/pattaya/destination-guides/#itinerary" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",

@@ -13,9 +13,9 @@ const BlogPhuket5DaysItinerary = () => (
     readTime="11 min read"
     category="Itinerary Blogs"
     keywords={["5 days phuket itinerary","phuket james bond phi phi plan","phuket 5 day itinerary indians","phuket trip plan 2026","phuket full week plan"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/thailand/phuket/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/thailand/phuket/destination-guides/#itinerary" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "If 4 days feels rushed and 7 days is too long, 5 days in Phuket is the sweet spot. You can comfortably fit both Phi Phi and James Bond Island, a city tour, adventure activities and proper relaxation — without burnout." },

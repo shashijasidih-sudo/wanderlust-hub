@@ -481,11 +481,11 @@ const SingaporeThingsToDo = () => {
           <div className="rounded-xl border border-border bg-card p-6">
             <h3 className="text-lg font-semibold">Top Singapore Categories</h3>
             <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-              <li><Link to="/singapore/things-to-do#sentosa-island-attractions" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Sentosa Island Attractions</Link></li>
-              <li><Link to="/singapore/things-to-do#theme-parks-water-parks" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Theme Parks & Water Parks</Link></li>
-              <li><Link to="/singapore/things-to-do#wildlife-safari" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Wildlife & Safari</Link></li>
-              <li><Link to="/singapore/things-to-do#city-tours-sightseeing" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">City Tours & Sightseeing</Link></li>
-              <li><Link to="/singapore/things-to-do#iconic-landmarks" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Iconic Landmarks</Link></li>
+              <li><Link to="/singapore/things-to-do/#sentosa-island-attractions" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Sentosa Island Attractions</Link></li>
+              <li><Link to="/singapore/things-to-do/#theme-parks-water-parks" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Theme Parks & Water Parks</Link></li>
+              <li><Link to="/singapore/things-to-do/#wildlife-safari" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Wildlife & Safari</Link></li>
+              <li><Link to="/singapore/things-to-do/#city-tours-sightseeing" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">City Tours & Sightseeing</Link></li>
+              <li><Link to="/singapore/things-to-do/#iconic-landmarks" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Iconic Landmarks</Link></li>
               <li><Link to="/singapore-budget-airport-transfers/" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Singapore Airport Transfers</Link></li>
             </ul>
           </div>

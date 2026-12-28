@@ -15,9 +15,9 @@ const BlogSentosaCableCarMountFaberLine = () => (
     readTime="9 min read"
     category="Activity Blogs"
     keywords={["sentosa cable car","mount faber line","singapore cable car ride","harbourfront cable car","sentosa transport guide"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides/#activity" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "The Sentosa Cable Car Ride on the Mount Faber Line connects mainland Singapore to Sentosa Island with breathtaking 360° harbour views. It's not just transport — it's one of the most scenic experiences in Singapore in its own right." },

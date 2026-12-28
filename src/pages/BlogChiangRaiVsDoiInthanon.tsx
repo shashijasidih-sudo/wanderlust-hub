@@ -12,9 +12,9 @@ const Blog = () => (
     readTime="8 min read"
     category="Activity Blogs"
     keywords={["Chiang Rai vs Doi Inthanon","Chiang Mai day trips","Doi Inthanon tour","Chiang Rai tour","Northern Thailand"]}
-    guidesLink="/thailand/chiang-mai/destination-guides"
+    guidesLink="/thailand/chiang-mai/destination-guides/"
     guidesLabel="Chiang Mai Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/chiang-mai/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/chiang-mai/destination-guides/#activity" }}
     cityHub={{ city: "Chiang Mai", thingsToDoLink: "/thailand/chiang-mai/things-to-do/", transfersLink: "/thailand/chiang-mai/budget-airport-transfers/" }}
     comparisonItems={[
       { name: "Chiang Rai Day Trip (Golden Triangle + Long Neck)", link: "/thailand/chiang-mai-activities/chiang-rai-golden-triangle-long-neck-tribe-day-trip/" },

@@ -20,9 +20,9 @@ const BlogJapanTripCostFromIndia = () => (
       "jr pass cost in inr",
       "japan trip 7 day budget",
     ]}
-    guidesLink="/japan/destination-guides"
+    guidesLink="/japan/destination-guides/"
     guidesLabel="Japan Smart Guides"
-    subCategory={{ label: "Price & Cost", link: "/japan/destination-guides#price-cost" }}
+    subCategory={{ label: "Price & Cost", link: "/japan/destination-guides/#price-cost" }}
     sections={[
       { type: "paragraph", content: "Planning a trip to Japan from India in 2026? You're not alone — Japan is rapidly becoming one of the most sought-after international destinations for Indian travelers. From the neon-lit streets of Tokyo to the cultural charm of Kyoto, and the street food paradise of Osaka, the country offers an unforgettable mix of experiences." },
       { type: "paragraph", content: "But the biggest question remains: how much does a Japan trip cost from India? The answer depends on your travel style — budget, mid-range, or luxury. This guide gives you a complete cost breakdown including flights, hotels, food, transport and activities, so you can plan your trip smartly." },

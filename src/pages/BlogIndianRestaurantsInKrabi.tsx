@@ -15,7 +15,7 @@ const Blog = () => (
     keywords={["indian restaurants krabi","vegetarian food krabi","jain food krabi","indian food ao nang","krabi food guide indian travelers"]}
     guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Indian Audience Guides", link: "/thailand/krabi/destination-guides#indian-audience" }}
+    subCategory={{ label: "Indian Audience Guides", link: "/thailand/krabi/destination-guides/#indian-audience" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Traveling to Krabi from India and worried about food — especially vegetarian or Jain options? You're not alone. The good news: Krabi is very Indian-friendly when it comes to food. From North Indian curries to South Indian meals and pure vegetarian options, you'll find plenty of choices, especially around Ao Nang. This 2026 guide covers the best areas, top restaurants, vegetarian and Jain options, costs and smart food tips for Indian travelers." },

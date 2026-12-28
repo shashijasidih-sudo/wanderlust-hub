@@ -20,9 +20,9 @@ const BlogPhuketAirportToPatongTransfer = () => (
       "phuket shared transfer",
       "patong beach transfer cost",
     ]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Transfer Guides", link: "/thailand/phuket/destination-guides#transfer" }}
+    subCategory={{ label: "Transfer Guides", link: "/thailand/phuket/destination-guides/#transfer" }}
     cityHub={{
       city: "Phuket",
       thingsToDoLink: "/thailand/phuket/things-to-do/",

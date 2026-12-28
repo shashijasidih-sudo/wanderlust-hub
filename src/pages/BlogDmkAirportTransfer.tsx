@@ -12,9 +12,9 @@ const BlogDmkAirportTransfer = () => (
     readTime="10 min read"
     category="Transfer Blogs"
     keywords={["Don Mueang airport transfer","DMK airport to Bangkok","Don Mueang taxi","DMK A1 bus","DMK to Sukhumvit"]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Transfer Guides", link: "/thailand/bangkok/destination-guides#transfer" }}
+    subCategory={{ label: "Transfer Guides", link: "/thailand/bangkok/destination-guides/#transfer" }}
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",

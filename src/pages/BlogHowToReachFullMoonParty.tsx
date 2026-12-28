@@ -12,9 +12,9 @@ const Blog = () => (
     readTime="9 min read"
     category="Activity Blogs"
     keywords={["how to reach Full Moon Party","Bangkok to Koh Phangan","Phuket to Koh Phangan","Koh Samui ferry","Full Moon Party transfers"]}
-    guidesLink="/thailand/koh-samui/destination-guides"
+    guidesLink="/thailand/koh-samui/destination-guides/"
     guidesLabel="Koh Samui Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/koh-samui/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/koh-samui/destination-guides/#activity" }}
     cityHub={{ city: "Koh Samui", thingsToDoLink: "/thailand/koh-samui-activities/", transfersLink: "/thailand/koh-samui-activities/" }}
     sections={[
       { type: "paragraph", content: "Planning to attend the Full Moon Party but unsure how to get there? Since the party takes place in Koh Phangan, reaching it requires a mix of flights, ferries or buses. Here are the best routes from Bangkok and Phuket — including costs, timings and tips." },

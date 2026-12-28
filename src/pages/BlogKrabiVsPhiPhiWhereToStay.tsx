@@ -15,7 +15,7 @@ const Blog = () => (
     keywords={["krabi vs phi phi stay","where to stay krabi or phi phi","phi phi vs krabi hotel","krabi phi phi comparison","krabi or phi phi for indians"]}
     guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Comparisons", link: "/thailand/krabi/destination-guides#comparison" }}
+    subCategory={{ label: "Comparisons", link: "/thailand/krabi/destination-guides/#comparison" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Heading to Krabi in 2026 and not sure whether to stay in Krabi mainland or on Phi Phi Islands? Both are stunning — but the experience, comfort and budget are very different. This 2026 guide compares both stays so you can pick the right base for your trip." },

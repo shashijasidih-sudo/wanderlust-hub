@@ -19,9 +19,9 @@ const BlogMahanakhonSkywalkGuide = () => (
       "bangkok 78th floor observation deck",
       "mahanakhon skywalk online vs counter price",
     ]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/bangkok/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/bangkok/destination-guides/#activity" }}
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",

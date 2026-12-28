@@ -19,9 +19,9 @@ const BlogPhuketVsBali = () => (
       "bali vs phuket budget",
       "phuket bali nightlife comparison",
     ]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Comparison Guides", link: "/thailand/phuket/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/thailand/phuket/destination-guides/#comparison" }}
     comparisonItems={[
       { name: "Phuket", link: "/thailand/phuket/things-to-do/" },
     ]}

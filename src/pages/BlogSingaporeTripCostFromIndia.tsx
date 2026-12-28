@@ -15,9 +15,9 @@ const Blog = () => (
     readTime="11 min read"
     category="Indian Audience Blogs"
     keywords={["singapore trip cost from india","singapore budget for indians","singapore tour package cost","singapore family trip budget","singapore activities cost inr"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "For Indian Travelers", link: "/singapore/destination-guides#indian-audience" }}
+    subCategory={{ label: "For Indian Travelers", link: "/singapore/destination-guides/#indian-audience" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "Singapore is one of the most popular international destinations for Indian travelers, thanks to its clean environment, world-class attractions and easy visa process. But the single most-asked question is: how much does a Singapore trip cost from India with activities included? Here is a realistic 2026 breakdown in INR — flights, hotels, transfers, food and the must-do attractions." },

@@ -12,9 +12,9 @@ const BlogPattayaCoralIslandComboItinerary = () => (
     readTime="10 min read"
     category="Itinerary Blogs"
     keywords={["Pattaya Coral Island itinerary","Coral Island combo plan","Koh Larn itinerary","Pattaya island plan","Pattaya 2 3 days Coral"]}
-    guidesLink="/thailand/pattaya/destination-guides"
+    guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/thailand/pattaya/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/thailand/pattaya/destination-guides/#itinerary" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",

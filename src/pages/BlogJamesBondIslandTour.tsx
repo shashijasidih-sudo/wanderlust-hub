@@ -13,9 +13,9 @@ const BlogJamesBondIslandTour = () => (
     readTime="10 min read"
     category="Activity Blogs"
     keywords={["james bond island tour", "phang nga bay phuket", "sea canoe phuket", "koh panyee floating village"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/phuket/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/phuket/destination-guides/#activity" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "The James Bond Island tour from Phuket is the most scenic day trip in the Andaman — towering limestone karsts, hidden sea caves, the famous Koh Tapu, sea canoeing, and lunch at Koh Panyee floating village." },

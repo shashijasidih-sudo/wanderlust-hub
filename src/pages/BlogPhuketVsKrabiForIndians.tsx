@@ -15,7 +15,7 @@ const BlogPhuketVsKrabiForIndians = () => (
     keywords={["phuket vs krabi", "krabi vs phuket for indians", "krabi or phuket honeymoon", "phuket krabi combo", "krabi nightlife"]}
     guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Comparison Guides", link: "/thailand/phuket/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/thailand/phuket/destination-guides/#comparison" }}
     comparisonItems={[{ name: "Phuket", link: "/thailand/phuket/things-to-do/" }, { name: "Krabi", link: "/thailand/krabi/things-to-do/" }]}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[

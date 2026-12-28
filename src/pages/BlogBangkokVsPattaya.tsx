@@ -27,9 +27,9 @@ const BlogBangkokVsPattaya = () => {
       "pattaya vs bangkok for family",
       "bangkok to pattaya distance",
     ]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Comparison Guides", link: "/thailand/bangkok/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/thailand/bangkok/destination-guides/#comparison" }}
     comparisonItems={[
       { name: "Bangkok", link: "/thailand/bangkok/things-to-do/" },
       { name: "Pattaya", link: "/thailand/pattaya/things-to-do/" },

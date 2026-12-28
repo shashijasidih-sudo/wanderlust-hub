@@ -12,9 +12,9 @@ const BlogBangkokCoupleItinerary = () => (
     readTime="10 min read"
     category="Itinerary Blogs"
     keywords={["Bangkok couple itinerary","Bangkok honeymoon","Bangkok romantic trip","Bangkok for couples","Bangkok dinner cruise couple"]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/thailand/bangkok/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/thailand/bangkok/destination-guides/#itinerary" }}
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",

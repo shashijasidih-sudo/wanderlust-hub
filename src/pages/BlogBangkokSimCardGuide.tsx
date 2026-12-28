@@ -12,9 +12,9 @@ const BlogBangkokSimCardGuide = () => (
     readTime="10 min read"
     category="Micro Blogs"
     keywords={["Bangkok SIM card","Thailand tourist SIM","DTAC AIS TrueMove tourist","Thailand eSIM","Bangkok internet for Indians"]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Quick Tips & Micro Guides", link: "/thailand/bangkok/destination-guides#micro" }}
+    subCategory={{ label: "Quick Tips & Micro Guides", link: "/thailand/bangkok/destination-guides/#micro" }}
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",

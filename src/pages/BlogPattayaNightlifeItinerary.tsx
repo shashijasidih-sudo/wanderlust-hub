@@ -12,9 +12,9 @@ const BlogPattayaNightlifeItinerary = () => (
     readTime="9 min read"
     category="Itinerary Blogs"
     keywords={["Pattaya nightlife itinerary","Pattaya 2 nights nightlife","Walking Street plan","Soi Buakhao bars","Pattaya party plan"]}
-    guidesLink="/thailand/pattaya/destination-guides"
+    guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/thailand/pattaya/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/thailand/pattaya/destination-guides/#itinerary" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",

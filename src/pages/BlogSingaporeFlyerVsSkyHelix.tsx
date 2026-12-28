@@ -15,9 +15,9 @@ const Blog = () => (
     readTime="10 min read"
     category="Comparison Blogs"
     keywords={["singapore flyer vs skyhelix","skyhelix sentosa","singapore observation wheel","best city view singapore","singapore flyer worth it"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Comparison Guides", link: "/singapore/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/singapore/destination-guides/#comparison" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "Want to see Singapore from up high but stuck between the iconic Singapore Flyer and the newer open-air SkyHelix Sentosa? Both deliver stunning views — but the actual experience is very different. This 2026 guide compares both attractions on views, comfort, photos, cost and overall value." },

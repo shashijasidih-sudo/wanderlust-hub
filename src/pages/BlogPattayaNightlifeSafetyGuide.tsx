@@ -12,9 +12,9 @@ const BlogPattayaNightlifeSafetyGuide = () => (
     readTime="9 min read"
     category="Micro Guides"
     keywords={["Pattaya nightlife safety","Walking Street Pattaya","Pattaya bar scams","Pattaya clubs","is Pattaya nightlife safe"]}
-    guidesLink="/thailand/pattaya/destination-guides"
+    guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Micro Guides", link: "/thailand/pattaya/destination-guides#micro" }}
+    subCategory={{ label: "Micro Guides", link: "/thailand/pattaya/destination-guides/#micro" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",

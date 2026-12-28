@@ -13,9 +13,9 @@ const BlogSingapore4DaysItinerary = () => (
     readTime="11 min read"
     category="Itinerary Blogs"
     keywords={["4 days singapore itinerary","singapore itinerary with night safari","singapore city tour itinerary","singapore zoo itinerary","singapore family itinerary"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/singapore/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/singapore/destination-guides/#itinerary" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/", transfersLink: "/singapore-budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "If you want a slightly more relaxed and complete Singapore experience, this 4 days Singapore itinerary with Night Safari and city tour is the perfect choice. It gives you enough time to explore both the modern attractions and the cultural side of Singapore without rushing. Ideal for first-time visitors, families with kids, Indian travelers and couples." },

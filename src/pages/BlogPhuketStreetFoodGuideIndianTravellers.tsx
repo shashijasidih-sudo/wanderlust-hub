@@ -221,7 +221,7 @@ const BlogPhuketStreetFoodGuideIndianTravellers = () => (
       { type: "paragraph", content: "Walk around, take photographs and enjoy Phuket after dark." },
       { type: "paragraph", content: "That's not just dinner." },
       { type: "paragraph", content: "**That's a Phuket experience.**" },
-      { type: "paragraph", content: "Daytime is best kept for [Phuket island tours](/thailand/phuket/things-to-do/) — a [Phi Phi Island Tour from Phuket](/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/) or the [James Bond Island Tour](/thailand/phuket/james-bond-island-tour/) both get you back in time for the night markets." },
+      { type: "paragraph", content: "Daytime is best kept for [Phuket island tours](/thailand/phuket/things-to-do/) — a [Phi Phi Island Tour from Phuket](/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/) or the [James Bond Island Tour](/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/) both get you back in time for the night markets." },
 
       { type: "heading", content: "Phuket Food Is More Than \"Thai Food\"" },
       { type: "paragraph", content: "One of the biggest mistakes first-time visitors make is treating Phuket food as simply another version of Thai cuisine." },
@@ -247,7 +247,7 @@ const BlogPhuketStreetFoodGuideIndianTravellers = () => (
     relatedActivities={[
       { title: "Phuket City Tour with Big Buddha", link: "/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/" },
       { title: "Phi Phi Island Tour from Phuket", link: "/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/" },
-      { title: "James Bond Island Tour from Phuket", link: "/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer/" },
+      { title: "James Bond Island Tour from Phuket", link: "/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/" },
       { title: "Phuket Airport to Hotel Transfer", link: "/thailand/phuket-airport-transfers/phuket-airport-to-phuket-hotel-transfer/" },
     ]}
     relatedLinks={[

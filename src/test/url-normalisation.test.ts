@@ -46,3 +46,21 @@ describe("homepage search markup", () => {
     }
   });
 });
+
+describe("www page address without a trailing slash", () => {
+  const slashRule = apache.indexOf("RewriteRule ^ https://yellodae.com%{REQUEST_URI}/ [R=301,L]");
+  const hostRule = apache.indexOf("RewriteRule ^ https://yellodae.com%{REQUEST_URI} [R=301,L]");
+
+  it("removes www and adds the slash in one redirect, for real page folders only", () => {
+    expect(slashRule).toBeGreaterThan(-1);
+    const conditions = apache.slice(apache.lastIndexOf("\n\n", slashRule), slashRule);
+    expect(conditions).toContain("RewriteCond %{HTTP_HOST} ^www\\.yellodae\\.com$ [NC,OR]");
+    expect(conditions).toContain("RewriteCond %{REQUEST_URI} !/$");
+    expect(conditions).toContain("RewriteCond %{REQUEST_FILENAME} -d");
+  });
+
+  it("runs before the general www rule and after the address clean-up rules", () => {
+    expect(slashRule).toBeLessThan(hostRule);
+    expect(slashRule).toBeGreaterThan(apache.indexOf("RewriteCond %{ENV:YLD} =1"));
+  });
+});

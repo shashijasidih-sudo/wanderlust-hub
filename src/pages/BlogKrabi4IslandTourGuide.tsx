@@ -13,9 +13,9 @@ const BlogKrabi4IslandTourGuide = () => (
     readTime="10 min read"
     category="Activity Blogs"
     keywords={["4 island tour krabi","krabi 4 island guide","phra nang cave beach","tup island sandbar","krabi island hopping"]}
-    guidesLink="/thailand/krabi/destination-guides"
+    guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/krabi/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/krabi/destination-guides/#activity" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "The 4 Island Tour in Krabi is one of the most iconic experiences in Thailand. It offers a perfect combination of beaches, snorkeling and scenic landscapes — all in one day. If you're planning this tour in 2026, here's everything you need to know." },

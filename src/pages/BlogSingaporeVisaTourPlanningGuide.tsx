@@ -15,9 +15,9 @@ const Blog = () => (
     readTime="12 min read"
     category="Indian Audience Blogs"
     keywords={["singapore visa for indians","singapore tour planning","singapore evisa","singapore trip planning","singapore itinerary indians"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "For Indian Travelers", link: "/singapore/destination-guides#indian-audience" }}
+    subCategory={{ label: "For Indian Travelers", link: "/singapore/destination-guides/#indian-audience" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "Planning a Singapore trip from India? You'll need a tourist e-Visa, the right paperwork and a solid 4–5 day plan. This 2026 guide covers everything Indian travelers need — visa documents, fees, processing time, best time to visit, where to stay, and a ready-to-use itinerary." },

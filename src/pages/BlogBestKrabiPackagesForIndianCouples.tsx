@@ -15,7 +15,7 @@ const Blog = () => (
     keywords={["krabi packages for indian couples","krabi honeymoon package 2026","krabi tour package india","krabi couple package inr","best krabi package"]}
     guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Indian Audience Guides", link: "/thailand/krabi/destination-guides#indian-audience" }}
+    subCategory={{ label: "Indian Audience Guides", link: "/thailand/krabi/destination-guides/#indian-audience" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Planning a romantic getaway to Krabi? One of the easiest ways to travel stress-free is by booking a Krabi tour package designed for Indian couples. These packages bundle flights, hotels, transfers and tours — saving time, money and effort. The real question is: which Krabi package gives the best value for Indian couples in 2026? This guide breaks down types of packages, price ranges, what's included and how to avoid overpaying." },

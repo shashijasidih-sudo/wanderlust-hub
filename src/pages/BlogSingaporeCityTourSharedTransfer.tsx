@@ -15,9 +15,9 @@ const BlogSingaporeCityTourSharedTransfer = () => (
     readTime="9 min read"
     category="Activity Blogs"
     keywords={["singapore city tour","shared transfer singapore","singapore sightseeing","merlion tour","chinatown little india tour"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides/#activity" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "Singapore is one of the most organised, modern and tourist-friendly destinations in the world. A Singapore City Tour with a guide and shared transfer is the smartest way to cover the iconic landmarks in a single half-day — without worrying about navigation, transport or missed photo stops." },

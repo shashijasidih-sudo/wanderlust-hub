@@ -85,7 +85,7 @@ const BlogSingaporeFoodExperiences = () => {
       readTime="10 min read"
       category="Singapore Travel Guide"
       keywords={["Singapore food experiences", "Singapore food tours", "hawker centre Singapore", "best Singapore food", "Singapore culinary tour", "Chinatown food Singapore", "Little India food", "Yellodae Singapore"]}
-      guidesLink="/singapore/destination-guides"
+      guidesLink="/singapore/destination-guides/"
       guidesLabel="Singapore Guides"
       relatedLinks={[
         { title: "Best Singapore Attraction Tickets", link: "/singapore/destination-guides/activity/best-singapore-attractions/" },

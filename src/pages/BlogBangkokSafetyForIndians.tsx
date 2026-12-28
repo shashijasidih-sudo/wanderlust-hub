@@ -12,9 +12,9 @@ const BlogBangkokSafetyForIndians = () => (
     readTime="10 min read"
     category="Indian Audience Blogs"
     keywords={["Bangkok safety India","Is Bangkok safe","Bangkok solo female safety","Bangkok scams","Bangkok safe for Indians"]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Indian Traveller Guides", link: "/thailand/bangkok/destination-guides#indian-audience" }}
+    subCategory={{ label: "Indian Traveller Guides", link: "/thailand/bangkok/destination-guides/#indian-audience" }}
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",

@@ -13,9 +13,9 @@ const BlogPhuketPrivateVsGroupTour = () => (
     readTime="9 min read"
     category="Comparison Blogs"
     keywords={["phuket private tour vs group", "phuket private island tour", "group vs private tour cost", "phuket honeymoon private tour"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Comparison Guides", link: "/thailand/phuket/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/thailand/phuket/destination-guides/#comparison" }}
     comparisonItems={[{ name: "Private Tours" }, { name: "Group Tours" }]}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[

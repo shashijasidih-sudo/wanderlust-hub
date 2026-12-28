@@ -15,7 +15,7 @@ const BlogIndianFoodInPhuket = () => (
     keywords={["indian food in phuket", "vegetarian food phuket", "jain food phuket", "indian restaurants patong", "phuket food cost india"]}
     guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "For Indian Travelers", link: "/thailand/phuket/destination-guides#indian-audience" }}
+    subCategory={{ label: "For Indian Travelers", link: "/thailand/phuket/destination-guides/#indian-audience" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "The biggest concern for most Indian travelers in Phuket — will I find Indian food? Are vegetarian and Jain options available? Is food expensive? Good news: Phuket is extremely Indian-friendly. Whether you crave North Indian curries, South Indian dosa or simple veg meals, you'll find plenty." },
@@ -90,7 +90,7 @@ const BlogIndianFoodInPhuket = () => (
     relatedActivities={[
       { title: "Phi Phi Island by Speedboat", link: "/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/" },
       { title: "Phuket City Tour", link: "/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/" },
-      { title: "James Bond Island Tour", link: "/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer/" },
+      { title: "James Bond Island Tour", link: "/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/" },
     ]}
     relatedLinks={[
     ]}

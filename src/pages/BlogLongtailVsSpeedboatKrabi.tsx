@@ -15,7 +15,7 @@ const Blog = () => (
     keywords={["longtail vs speedboat krabi","krabi boat comparison","krabi longtail boat","krabi speedboat tour","best boat for krabi island hopping"]}
     guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Comparisons", link: "/thailand/krabi/destination-guides#comparison" }}
+    subCategory={{ label: "Comparisons", link: "/thailand/krabi/destination-guides/#comparison" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Booking an island tour in Krabi and stuck between a traditional longtail boat and a modern speedboat? Both are popular — but they offer very different experiences in speed, comfort, cost and reach. This 2026 guide breaks down everything you need to know before you book." },

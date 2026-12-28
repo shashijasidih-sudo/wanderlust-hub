@@ -13,9 +13,9 @@ const BlogBestPhiPhiIslandTours = () => (
     readTime="11 min read"
     category="Activity Blogs"
     keywords={["best phi phi island tours", "phi phi from phuket", "maya bay tour phuket", "phi phi speedboat 2026"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/phuket/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/phuket/destination-guides/#activity" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "A Phuket trip is incomplete without Phi Phi Islands — turquoise water, limestone cliffs and the iconic Maya Bay. But with speedboat, big boat, luxury and private options, choosing the right tour decides your entire day." },

@@ -15,7 +15,7 @@ const Blog = () => (
     keywords={["phuket to krabi","phuket to krabi transfer","phuket to krabi ferry","phuket to krabi taxi","phuket krabi distance"]}
     guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Transfer Blogs", link: "/thailand/krabi/destination-guides#transfer" }}
+    subCategory={{ label: "Transfer Blogs", link: "/thailand/krabi/destination-guides/#transfer" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Traveling between Phuket and Krabi is one of the most common routes in Thailand. Whether you're combining destinations or optimizing your itinerary, choosing the right transfer can save you time, money and a lot of hassle. The good news — there are multiple ways to travel from Phuket to Krabi, each suited for different budgets and travel styles. This complete 2026 guide compares bus, ferry and taxi on travel time, cost in INR, and the best option based on your needs." },

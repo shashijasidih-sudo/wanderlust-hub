@@ -15,9 +15,9 @@ const BlogSingaporeRiverCruiseGuide = () => (
     readTime="8 min read"
     category="Activity Blogs"
     keywords={["singapore river cruise","bumboat ride singapore","clarke quay cruise","marina bay night cruise","singapore river tour"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides/#activity" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "The Singapore River Cruise — a modernised wooden bumboat ride along the historic Singapore River — is one of the most relaxing yet visually rewarding ways to experience the city. It blends sightseeing, cultural storytelling and the contrast of colonial heritage against a futuristic Marina Bay skyline." },

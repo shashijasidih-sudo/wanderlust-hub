@@ -12,9 +12,9 @@ const BlogBangkokPrivateTransfer = () => (
     readTime="10 min read"
     category="Transfer Blogs"
     keywords={["Bangkok private transfer","Bangkok private cab","Suvarnabhumi private transfer","Bangkok chauffeur","Bangkok airport private car"]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Transfer Guides", link: "/thailand/bangkok/destination-guides#transfer" }}
+    subCategory={{ label: "Transfer Guides", link: "/thailand/bangkok/destination-guides/#transfer" }}
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",

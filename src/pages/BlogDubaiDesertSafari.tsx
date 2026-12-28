@@ -74,7 +74,7 @@ const BlogDubaiDesertSafari = () => {
       date="Feb 20, 2026"
       readTime="12 min read"
       category="Desert Adventures"
-      guidesLink="/dubai/destination-guides"
+      guidesLink="/dubai/destination-guides/"
       guidesLabel="Dubai Guides"
       keywords={[
         "Dubai desert safari deals booking",

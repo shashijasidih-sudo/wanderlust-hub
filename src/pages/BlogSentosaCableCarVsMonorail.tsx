@@ -15,9 +15,9 @@ const Blog = () => (
     readTime="10 min read"
     category="Comparison Blogs"
     keywords={["sentosa cable car vs monorail","sentosa express","how to reach sentosa","sentosa transport guide","cable car singapore cost"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Comparison Guides", link: "/singapore/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/singapore/destination-guides/#comparison" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "Heading to Sentosa Island and stuck between the scenic Cable Car and the budget-friendly Sentosa Express Monorail? Both will get you onto the island, but the experience, cost and time are very different. This 2026 guide compares both options so you can pick the right one — or smartly combine them." },

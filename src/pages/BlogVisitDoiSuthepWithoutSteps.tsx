@@ -12,9 +12,9 @@ const Blog = () => (
     readTime="6 min read"
     category="Activity Blogs"
     keywords={["Doi Suthep without steps","Doi Suthep cable car","Doi Suthep accessible","Chiang Mai for seniors"]}
-    guidesLink="/thailand/chiang-mai/destination-guides"
+    guidesLink="/thailand/chiang-mai/destination-guides/"
     guidesLabel="Chiang Mai Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/chiang-mai/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/chiang-mai/destination-guides/#activity" }}
     cityHub={{ city: "Chiang Mai", thingsToDoLink: "/thailand/chiang-mai/things-to-do/", transfersLink: "/thailand/chiang-mai/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "The famous 306-step Naga staircase at Wat Phra That Doi Suthep can be challenging for seniors and travelers with limited mobility — but luckily, there are easier ways to visit. The most comfortable option is a guided Chiang Mai temple tour with door-to-door transfer that uses the cable-car entrance." },

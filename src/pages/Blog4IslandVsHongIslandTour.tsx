@@ -15,7 +15,7 @@ const Blog = () => (
     keywords={["4 island vs hong island krabi","krabi 4 island tour","krabi hong island tour","krabi island hopping comparison","krabi tour comparison 2026"]}
     guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Comparisons", link: "/thailand/krabi/destination-guides#comparison" }}
+    subCategory={{ label: "Comparisons", link: "/thailand/krabi/destination-guides/#comparison" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Planning island hopping in Krabi and stuck between the 4 Island Tour and the Hong Island Tour? Both are bestsellers — but they offer very different experiences. This 2026 comparison breaks down beauty, crowd, cost in INR, activities and exactly who should pick which tour." },

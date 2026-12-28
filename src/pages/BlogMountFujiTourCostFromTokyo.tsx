@@ -20,9 +20,9 @@ const BlogMountFujiTourCostFromTokyo = () => (
       "fuji private tour cost",
       "fuji day trip budget",
     ]}
-    guidesLink="/japan/destination-guides"
+    guidesLink="/japan/destination-guides/"
     guidesLabel="Japan Smart Guides"
-    subCategory={{ label: "Price & Cost", link: "/japan/destination-guides#price-cost" }}
+    subCategory={{ label: "Price & Cost", link: "/japan/destination-guides/#price-cost" }}
     sections={[
       { type: "paragraph", content: "A visit to Mount Fuji is one of the highlights of any Japan trip. Located near Tokyo, it's perfect for a day trip." },
       { type: "paragraph", content: "But how much does a Mount Fuji tour cost? And should you go for a budget group tour or a premium private experience? Let's break it down." },

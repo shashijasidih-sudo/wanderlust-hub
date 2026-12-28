@@ -21,7 +21,7 @@ const BlogPhuketTourPackagePriceComparison = () => (
     ]}
     guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Price & Cost Guides", link: "/thailand/phuket/destination-guides#price-cost" }}
+    subCategory={{ label: "Price & Cost Guides", link: "/thailand/phuket/destination-guides/#price-cost" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "Phuket tour packages from India range from ₹25,000 to ₹2,00,000+ per person. This 2026 guide compares 3-day to 7-day plans across budget, mid-range and luxury tiers so you can pick the best value." },
@@ -93,7 +93,7 @@ const BlogPhuketTourPackagePriceComparison = () => (
     ]}
     relatedActivities={[
       { title: "Phi Phi Island Tour (Big Boat)", link: "/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/" },
-      { title: "James Bond Island Tour from Phuket", link: "/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer/" },
+      { title: "James Bond Island Tour from Phuket", link: "/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/" },
       { title: "Phuket City Tour with Big Buddha", link: "/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/" },
     ]}
     relatedLinks={[

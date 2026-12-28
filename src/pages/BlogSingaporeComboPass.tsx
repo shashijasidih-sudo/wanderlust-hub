@@ -85,7 +85,7 @@ const BlogSingaporeComboPass = () => {
       readTime="9 min read"
       category="Singapore Travel Guide"
       keywords={["Singapore combo pass", "Singapore combo pass booking", "best Singapore combo pass", "Singapore attraction tickets", "Singapore travel combo", "Yellodae Singapore"]}
-      guidesLink="/singapore/destination-guides"
+      guidesLink="/singapore/destination-guides/"
       guidesLabel="Singapore Guides"
       relatedLinks={[
         { title: "Best Singapore Attraction Tickets", link: "/singapore/destination-guides/activity/best-singapore-attractions/" },

@@ -18,9 +18,9 @@ const BlogPattayaWaterSportsPrice = () => (
       "coral island water sports price",
       "pattaya activity scam guide",
     ]}
-    guidesLink="/thailand/pattaya/destination-guides"
+    guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Price & Cost Guides", link: "/thailand/pattaya/destination-guides#price-cost" }}
+    subCategory={{ label: "Price & Cost Guides", link: "/thailand/pattaya/destination-guides/#price-cost" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",

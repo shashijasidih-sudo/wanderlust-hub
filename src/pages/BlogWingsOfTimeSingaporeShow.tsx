@@ -15,9 +15,9 @@ const BlogWingsOfTimeSingaporeShow = () => (
     readTime="8 min read"
     category="Activity Blogs"
     keywords={["wings of time singapore","sentosa night show","siloso beach show","wings of time tickets","singapore evening attractions"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides/#activity" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "When the sun sets over Sentosa, the energy shifts from daytime adventure to magical night-time entertainment — and nothing captures this transformation better than Wings of Time. Set against the open sea at Siloso Beach, this award-winning outdoor night show combines water, fire, lasers, music and fireworks into one immersive experience." },

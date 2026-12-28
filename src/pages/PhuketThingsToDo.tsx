@@ -461,11 +461,11 @@ const PhuketThingsToDo = () => {
           <div className="rounded-xl border border-border bg-card p-6">
             <h3 className="text-lg font-semibold">Top Phuket Categories</h3>
             <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-              <li><Link to="/thailand/phuket/things-to-do#phi-phi-island-tours" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Phi Phi & Island Tours</Link></li>
-              <li><Link to="/thailand/phuket/things-to-do#james-bond-island-day-trips" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">James Bond Island Tours</Link></li>
-              <li><Link to="/thailand/phuket/things-to-do#city-tours-tiger-experiences" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">City Tours & Tiger Kingdom</Link></li>
-              <li><Link to="/thailand/phuket/things-to-do#shows-entertainment" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Shows & Entertainment</Link></li>
-              <li><Link to="/thailand/phuket/things-to-do#special-experiences" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Special Experiences</Link></li>
+              <li><Link to="/thailand/phuket/things-to-do/#phi-phi-island-tours" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Phi Phi & Island Tours</Link></li>
+              <li><Link to="/thailand/phuket/things-to-do/#james-bond-island-day-trips" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">James Bond Island Tours</Link></li>
+              <li><Link to="/thailand/phuket/things-to-do/#city-tours-tiger-experiences" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">City Tours & Tiger Kingdom</Link></li>
+              <li><Link to="/thailand/phuket/things-to-do/#shows-entertainment" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Shows & Entertainment</Link></li>
+              <li><Link to="/thailand/phuket/things-to-do/#special-experiences" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Special Experiences</Link></li>
               <li><Link to="/thailand/phuket-airport-transfers/" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Phuket Airport & City Transfers</Link></li>
             </ul>
           </div>

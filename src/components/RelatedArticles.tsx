@@ -1,3 +1,4 @@
+import { preferredInternalLink } from "@/lib/preferredInternalLink";
 import SafeImage from "@/components/SafeImage";
 import { Link, useLocation } from "react-router-dom";
 import { getBlogLinkImage } from "@/lib/blogLinkImages";
@@ -153,7 +154,7 @@ const RelatedArticles = ({ city, currentLink, count = 8, title = "Related Articl
           return (
             <Link
               key={b.link}
-              to={b.link}
+              to={preferredInternalLink(b.link)}
               className="group relative block rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 bg-card border border-border"
             >
               <div className="aspect-[4/3] overflow-hidden bg-muted relative">

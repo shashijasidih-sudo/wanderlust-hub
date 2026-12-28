@@ -12,9 +12,9 @@ const BlogPattayaSafetyForIndians = () => (
     readTime="10 min read"
     category="Indian Audience Blogs"
     keywords={["is Pattaya safe","Pattaya safety for Indians","Pattaya nightlife safety","Pattaya scams","Pattaya solo travel safety"]}
-    guidesLink="/thailand/pattaya/destination-guides"
+    guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Indian Traveller Guides", link: "/thailand/pattaya/destination-guides#indian-audience" }}
+    subCategory={{ label: "Indian Traveller Guides", link: "/thailand/pattaya/destination-guides/#indian-audience" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",

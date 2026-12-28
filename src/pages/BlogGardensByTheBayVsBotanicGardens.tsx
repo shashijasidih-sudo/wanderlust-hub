@@ -15,9 +15,9 @@ const Blog = () => (
     readTime="10 min read"
     category="Comparison Blogs"
     keywords={["gardens by the bay vs botanic gardens","singapore gardens comparison","cloud forest singapore","singapore botanic gardens guide","best garden singapore"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Comparison Guides", link: "/singapore/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/singapore/destination-guides/#comparison" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "Singapore is famously a 'city in a garden', and two attractions define that identity — the futuristic Gardens by the Bay and the UNESCO-listed Singapore Botanic Gardens. Both are stunning but completely different in concept. This 2026 guide compares them side-by-side so you can decide which one (or both) fits your Singapore itinerary." },

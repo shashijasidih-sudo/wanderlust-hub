@@ -15,7 +15,7 @@ const Blog = () => (
     keywords={["krabi to phi phi","krabi to phi phi ferry","krabi to phi phi speedboat","phi phi transfer cost","ao nang to phi phi"]}
     guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Transfer Blogs", link: "/thailand/krabi/destination-guides#transfer" }}
+    subCategory={{ label: "Transfer Blogs", link: "/thailand/krabi/destination-guides/#transfer" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Planning a day trip or stay on Phi Phi from Krabi? You have two main transfer options — ferry and speedboat. Each has its own pros, cons and ideal traveler profile. This 2026 guide breaks down cost in INR, travel time, comfort, timings and booking tips so you can pick the right one." },

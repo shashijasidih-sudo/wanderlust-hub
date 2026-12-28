@@ -7,12 +7,9 @@
   RewriteEngine On
   RewriteBase /
 
-  # ------------------------------------------------------------------
-  # 1) Canonical host: force apex (non-www) + HTTPS
-  # ------------------------------------------------------------------
-  RewriteCond %{HTTP_HOST} ^www\.yellodae\.com$ [NC,OR]
-  RewriteCond %{HTTPS} off
-  RewriteRule ^ https://yellodae.com%{REQUEST_URI} [R=301,L]
+  # The canonical-host rules (www / non-HTTPS -> https://yellodae.com) sit at
+  # the end of section 1b, after the address clean-up rules, so that a www
+  # address that also needs clean-up is corrected in a single redirect.
 </IfModule>
 
 # ============================================================================
@@ -476,6 +473,24 @@
   RewriteCond %{ENV:YLD} =1
   RewriteCond %{ENV:YLC} ^/(.+)$
   RewriteRule ^ https://yellodae.com/%1 [R=301,L]
+
+  # www (or non-HTTPS) page address without its trailing slash: remove www and
+  # add the slash in the same 301. Applies only when the address is a real page
+  # folder, so files, assets, moved addresses and unknown addresses are left to
+  # the rules below exactly as before. The query string is preserved.
+  RewriteCond %{HTTP_HOST} ^www\.yellodae\.com$ [NC,OR]
+  RewriteCond %{HTTPS} off
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteCond %{REQUEST_URI} !//
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ https://yellodae.com%{REQUEST_URI}/ [R=301,L]
+
+  # ------------------------------------------------------------------
+  # 1) Canonical host: force apex (non-www) + HTTPS
+  # ------------------------------------------------------------------
+  RewriteCond %{HTTP_HOST} ^www\.yellodae\.com$ [NC,OR]
+  RewriteCond %{HTTPS} off
+  RewriteRule ^ https://yellodae.com%{REQUEST_URI} [R=301,L]
 </IfModule>
 
 # ============================================================================

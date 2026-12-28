@@ -17,7 +17,7 @@ const BlogSentosaActivities = () => {
       date="Feb 21, 2026"
       readTime="10 min read"
       category="Theme Parks & Activities"
-      guidesLink="/singapore/destination-guides"
+      guidesLink="/singapore/destination-guides/"
       guidesLabel="Singapore Guides"
       keywords={[
         "Sentosa activities Singapore",

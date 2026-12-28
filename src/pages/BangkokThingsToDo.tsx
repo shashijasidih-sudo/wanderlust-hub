@@ -592,27 +592,27 @@ const BangkokThingsToDo = () => {
             <h3 className="text-lg font-semibold">Top Bangkok Categories</h3>
             <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
               <li>
-                <Link to="/thailand/bangkok/things-to-do#dinner-cruises" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
+                <Link to="/thailand/bangkok/things-to-do/#dinner-cruises" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
                   Dinner Cruises in Bangkok
                 </Link>
               </li>
               <li>
-                <Link to="/thailand/bangkok/things-to-do#temple-cultural-tours" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
+                <Link to="/thailand/bangkok/things-to-do/#temple-cultural-tours" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
                   Temple & Cultural Tours
                 </Link>
               </li>
               <li>
-                <Link to="/thailand/bangkok/things-to-do#theme-parks-attractions" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
+                <Link to="/thailand/bangkok/things-to-do/#theme-parks-attractions" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
                   Theme Parks & Attractions
                 </Link>
               </li>
               <li>
-                <Link to="/thailand/bangkok/things-to-do#floating-market-tours" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
+                <Link to="/thailand/bangkok/things-to-do/#floating-market-tours" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
                   Floating Market Tours
                 </Link>
               </li>
               <li>
-                <Link to="/thailand/bangkok/things-to-do#night-tours-experiences" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
+                <Link to="/thailand/bangkok/things-to-do/#night-tours-experiences" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
                   Night Tours & Experiences
                 </Link>
               </li>

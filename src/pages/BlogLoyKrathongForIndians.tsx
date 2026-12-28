@@ -12,9 +12,9 @@ const Blog = () => (
     readTime="9 min read"
     category="Activity Blogs"
     keywords={["Loy Krathong for Indians","Loy Krathong festival","Thailand Diwali","Yi Peng lantern festival","November Thailand festival"]}
-    guidesLink="/thailand/koh-samui/destination-guides"
+    guidesLink="/thailand/koh-samui/destination-guides/"
     guidesLabel="Koh Samui Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/koh-samui/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/koh-samui/destination-guides/#activity" }}
     cityHub={{ city: "Koh Samui", thingsToDoLink: "/thailand/koh-samui-activities/", transfersLink: "/thailand/koh-samui-activities/" }}
     sections={[
       { type: "paragraph", content: "Loy Krathong is Thailand's most beautiful and spiritual celebration — often compared to Diwali due to its connection with light, positivity and renewal. For Indian travelers visiting in November, it's a unique cultural experience that blends tradition, romance and stunning visuals." },

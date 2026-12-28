@@ -15,7 +15,7 @@ const BlogSharedVsPrivateAirportTransferPhuket = () => (
     keywords={["phuket airport transfer", "shared vs private transfer phuket", "hkt airport transfer", "phuket private car"]}
     guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Comparison Guides", link: "/thailand/phuket/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/thailand/phuket/destination-guides/#comparison" }}
     comparisonItems={[{ name: "Shared Transfer" }, { name: "Private Transfer" }]}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[

@@ -12,9 +12,9 @@ const BlogBangkokMonsoonGuide = () => (
     readTime="10 min read"
     category="Micro Blogs"
     keywords={["Bangkok monsoon","Bangkok in rainy season","Bangkok June July August","Bangkok rain","Visit Bangkok monsoon"]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Quick Tips & Micro Guides", link: "/thailand/bangkok/destination-guides#micro" }}
+    subCategory={{ label: "Quick Tips & Micro Guides", link: "/thailand/bangkok/destination-guides/#micro" }}
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",

@@ -13,9 +13,9 @@ const BlogPhuketSnorkelingGuide = () => (
     readTime="10 min read"
     category="Activity Blogs"
     keywords={["snorkeling in phuket", "phuket coral island", "khai islands snorkeling", "phuket marine life"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/phuket/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/phuket/destination-guides/#activity" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "Phuket has some of the best beginner snorkeling in Thailand — calm, shallow, coral-rich water with vibrant fish and easy boat access. Here's where to go and which tour to book in 2026." },

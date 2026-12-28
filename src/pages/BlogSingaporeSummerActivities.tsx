@@ -41,7 +41,7 @@ const BlogSingaporeSummerActivities = () => {
         "Mount Faber cable car",
         "Singapore travel guide 2026",
       ]}
-      guidesLink="/singapore/destination-guides"
+      guidesLink="/singapore/destination-guides/"
       guidesLabel="Singapore Guides"
       sections={[
         {

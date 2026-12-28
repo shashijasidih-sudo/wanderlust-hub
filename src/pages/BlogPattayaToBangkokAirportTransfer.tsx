@@ -12,9 +12,9 @@ const BlogPattayaToBangkokAirportTransfer = () => (
     readTime="10 min read"
     category="Transfer Blogs"
     keywords={["Pattaya to Bangkok airport","Pattaya to Suvarnabhumi","Pattaya to Don Mueang","Pattaya airport transfer","Pattaya BKK transfer"]}
-    guidesLink="/thailand/pattaya/destination-guides"
+    guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Transfer Guides", link: "/thailand/pattaya/destination-guides#transfer" }}
+    subCategory={{ label: "Transfer Guides", link: "/thailand/pattaya/destination-guides/#transfer" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",

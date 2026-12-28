@@ -19,9 +19,9 @@ const BlogBangkokVsPhuket = () => (
       "bangkok phuket combo itinerary",
       "phuket weather best time",
     ]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Comparison Guides", link: "/thailand/bangkok/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/thailand/bangkok/destination-guides/#comparison" }}
     comparisonItems={[
       { name: "Bangkok", link: "/thailand/bangkok/things-to-do/" },
       { name: "Phuket", link: "/thailand/phuket/things-to-do/" },

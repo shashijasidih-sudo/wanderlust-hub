@@ -19,9 +19,9 @@ const BlogWatArunVsGrandPalace = () => (
       "wat arun sunset best time",
       "bangkok temples dress code",
     ]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Comparison Guides", link: "/thailand/bangkok/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/thailand/bangkok/destination-guides/#comparison" }}
     comparisonItems={[
       { name: "Wat Arun (Temple of Dawn)" },
       { name: "Grand Palace & Wat Phra Kaew", link: "/thailand/bangkok-activities/grand-palace-wat-phra-kaew-tour/" },

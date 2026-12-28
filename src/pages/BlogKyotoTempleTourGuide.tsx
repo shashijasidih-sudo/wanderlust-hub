@@ -20,9 +20,9 @@ const BlogKyotoTempleTourGuide = () => (
       "kyoto itinerary 2026",
       "kyoto travel guide",
     ]}
-    guidesLink="/japan/destination-guides"
+    guidesLink="/japan/destination-guides/"
     guidesLabel="Japan Smart Guides"
-    subCategory={{ label: "Activities", link: "/japan/destination-guides#activity" }}
+    subCategory={{ label: "Activities", link: "/japan/destination-guides/#activity" }}
     sections={[
       { type: "paragraph", content: "Kyoto is Japan's cultural heart, famous for its temples, shrines, and traditional charm. A Kyoto temple tour is essential for understanding Japan's history and spirituality." },
 

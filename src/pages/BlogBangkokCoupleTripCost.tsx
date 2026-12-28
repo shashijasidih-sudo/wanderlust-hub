@@ -19,9 +19,9 @@ const BlogBangkokCoupleTripCost = () => (
       "bangkok honeymoon cost in rupees",
       "couple holiday bangkok 5 days",
     ]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Price & Cost Guides", link: "/thailand/bangkok/destination-guides#price-cost" }}
+    subCategory={{ label: "Price & Cost Guides", link: "/thailand/bangkok/destination-guides/#price-cost" }}
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",

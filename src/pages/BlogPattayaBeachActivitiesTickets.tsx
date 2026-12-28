@@ -12,9 +12,9 @@ const BlogPattayaBeachActivitiesTickets = () => (
     readTime="8 min read"
     category="Micro Guides"
     keywords={["Pattaya beach activities tickets","Pattaya water sports booking","parasailing Pattaya price","jet ski Pattaya","Coral Island water sports"]}
-    guidesLink="/thailand/pattaya/destination-guides"
+    guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Micro Guides", link: "/thailand/pattaya/destination-guides#micro" }}
+    subCategory={{ label: "Micro Guides", link: "/thailand/pattaya/destination-guides/#micro" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",

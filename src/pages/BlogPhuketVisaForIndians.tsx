@@ -13,9 +13,9 @@ const BlogPhuketVisaForIndians = () => (
     readTime="9 min read"
     category="Indian Audience Blogs"
     keywords={["phuket visa for indians", "thailand visa on arrival 2026", "thailand e-visa india", "phuket visa cost india", "thailand visa documents"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "For Indian Travelers", link: "/thailand/phuket/destination-guides#indian-audience" }}
+    subCategory={{ label: "For Indian Travelers", link: "/thailand/phuket/destination-guides/#indian-audience" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "Planning a trip to Phuket from India? Sorting your Thailand visa is step one. Good news: it's simple, quick and tourist-friendly. Here's the complete 2026 breakdown — VOA vs e-visa, costs in INR, documents and the smart pick." },

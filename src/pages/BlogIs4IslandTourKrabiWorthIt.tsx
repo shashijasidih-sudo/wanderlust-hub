@@ -15,7 +15,7 @@ const Blog = () => (
     keywords={["4 island tour krabi worth it","krabi 4 island tour 2026","krabi island hopping","longtail vs speedboat krabi","krabi tour cost"]}
     guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Micro Guides", link: "/thailand/krabi/destination-guides#micro" }}
+    subCategory={{ label: "Micro Guides", link: "/thailand/krabi/destination-guides/#micro" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Planning your Krabi trip and wondering if the 4 Island Tour is really worth it in 2026? With Phi Phi, Hong Island and sunset cruises all competing for attention, it's easy to get confused. Short answer — yes, the 4 Island Tour is absolutely worth it, but only if you understand what to expect and pick the right boat option. This guide covers what's included, real pros and cons, cost vs value, who should (and shouldn't) book it, and an honest verdict for 2026." },

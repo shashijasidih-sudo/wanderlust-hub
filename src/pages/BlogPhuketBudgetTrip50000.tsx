@@ -13,9 +13,9 @@ const BlogPhuketBudgetTrip50000 = () => (
     readTime="10 min read"
     category="Indian Audience Blogs"
     keywords={["phuket under 50000", "phuket budget trip india", "cheap phuket trip", "phuket on budget indians", "phuket low cost itinerary"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "For Indian Travelers", link: "/thailand/phuket/destination-guides#indian-audience" }}
+    subCategory={{ label: "For Indian Travelers", link: "/thailand/phuket/destination-guides/#indian-audience" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "Can you actually do Phuket under ₹50,000 from India in 2026? Yes — with smart choices on flights, stay and tours. This budget guide gives you a complete plan covering flights, stay, food, activities and insider hacks to keep the trip under ₹50K without missing the iconic experiences." },

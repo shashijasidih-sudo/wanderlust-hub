@@ -15,7 +15,7 @@ const Blog = () => (
     keywords={["krabi vs phuket","krabi or phuket for indians","thailand krabi vs phuket","krabi phuket comparison 2026","best thailand island for indians"]}
     guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Comparisons", link: "/thailand/krabi/destination-guides#comparison" }}
+    subCategory={{ label: "Comparisons", link: "/thailand/krabi/destination-guides/#comparison" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Planning your first Thailand trip and stuck between Krabi and Phuket? You're not alone. These two destinations dominate Thailand itineraries — but they offer very different experiences, especially for Indian travelers. The real question isn't which is 'better' overall — it's which one is better for you based on budget, travel style and expectations. This detailed 2026 guide compares cost, beaches, nightlife, food, connectivity and overall vibe so you can confidently choose the right destination." },

@@ -20,9 +20,9 @@ const BlogMountFujiDayTourFromTokyo = () => (
       "mount fuji 2026 guide",
       "fuji from tokyo cost",
     ]}
-    guidesLink="/japan/destination-guides"
+    guidesLink="/japan/destination-guides/"
     guidesLabel="Japan Smart Guides"
-    subCategory={{ label: "Activities", link: "/japan/destination-guides#activity" }}
+    subCategory={{ label: "Activities", link: "/japan/destination-guides/#activity" }}
     sections={[
       { type: "paragraph", content: "A Mount Fuji day tour from Tokyo is one of the most iconic experiences in Japan. Whether you're chasing postcard-perfect views, exploring scenic lakes, or relaxing in hot springs, this guide will help you plan the perfect Fuji day trip in 2026." },
       { type: "paragraph", content: "Located about 100 km from Tokyo, Mount Fuji is Japan's highest mountain and a UNESCO World Heritage Site. The best part? You can easily visit it in a single day." },

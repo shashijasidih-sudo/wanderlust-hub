@@ -13,9 +13,9 @@ const BlogSingapore3DaysItinerary = () => (
     readTime="10 min read"
     category="Itinerary Blogs"
     keywords={["3 days singapore itinerary","singapore itinerary with universal studios","singapore short trip","sentosa 3 day plan","singapore first time itinerary"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/singapore/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/singapore/destination-guides/#itinerary" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/", transfersLink: "/singapore-budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Planning a short trip to Singapore? A 3 days Singapore itinerary with Universal Studios and Sentosa is perfect for first-time visitors who want to experience the city’s top highlights without feeling rushed. Singapore is compact, well-connected and packed with world-class attractions — in just three days you can cover iconic landmarks, thrilling theme parks, scenic views and unforgettable night experiences." },

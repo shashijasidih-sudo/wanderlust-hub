@@ -15,7 +15,7 @@ const Blog = () => (
     keywords={["krabi honeymoon guide","krabi honeymoon for indian couples","krabi honeymoon 2026","railay honeymoon","krabi honeymoon budget inr"]}
     guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Indian Audience Guides", link: "/thailand/krabi/destination-guides#indian-audience" }}
+    subCategory={{ label: "Indian Audience Guides", link: "/thailand/krabi/destination-guides/#indian-audience" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Looking for a dreamy, affordable and romantic honeymoon in 2026? Krabi is one of the best honeymoon destinations for Indian couples — secluded beaches, stunning limestone cliffs, sunset cruises and luxurious resorts. This complete guide covers the best places to stay, romantic experiences, budget planning, ideal itinerary and tips specifically for Indian honeymooners." },

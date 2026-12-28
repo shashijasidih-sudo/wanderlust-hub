@@ -13,9 +13,9 @@ const BlogPhiPhiSpeedboatVsBigBoat = () => (
     readTime="10 min read"
     category="Comparison Blogs"
     keywords={["phi phi speedboat vs big boat", "phi phi tour from phuket", "phuket island tour comparison", "phi phi big boat cruise", "maya bay speedboat"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Comparison Guides", link: "/thailand/phuket/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/thailand/phuket/destination-guides/#comparison" }}
     comparisonItems={[
       { name: "Phi Phi Speedboat Tour", link: "/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/" },
       { name: "Phi Phi Big Boat Tour", link: "/thailand/phuket-activities/phi-phi-island-big-boat-tour-with-transfer/" },

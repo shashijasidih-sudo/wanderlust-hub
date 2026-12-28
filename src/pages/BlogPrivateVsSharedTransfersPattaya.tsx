@@ -12,9 +12,9 @@ const BlogPrivateVsSharedTransfersPattaya = () => (
     readTime="9 min read"
     category="Transfer Blogs"
     keywords={["Pattaya private transfer","Pattaya shared transfer","Pattaya transfer comparison","private vs shared transfer","Pattaya airport transfer"]}
-    guidesLink="/thailand/pattaya/destination-guides"
+    guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Transfer Guides", link: "/thailand/pattaya/destination-guides#transfer" }}
+    subCategory={{ label: "Transfer Guides", link: "/thailand/pattaya/destination-guides/#transfer" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",

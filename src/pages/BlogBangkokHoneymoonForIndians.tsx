@@ -12,9 +12,9 @@ const BlogBangkokHoneymoonForIndians = () => (
     readTime="10 min read"
     category="Indian Audience Blogs"
     keywords={["Bangkok honeymoon","Bangkok honeymoon for Indians","Thailand honeymoon","Bangkok couple package","Bangkok romantic trip India"]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Indian Traveller Guides", link: "/thailand/bangkok/destination-guides#indian-audience" }}
+    subCategory={{ label: "Indian Traveller Guides", link: "/thailand/bangkok/destination-guides/#indian-audience" }}
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",

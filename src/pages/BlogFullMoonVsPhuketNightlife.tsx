@@ -12,9 +12,9 @@ const Blog = () => (
     readTime="8 min read"
     category="Activity Blogs"
     keywords={["Full Moon Party vs Phuket","Phuket nightlife","Bangla Road","Koh Phangan vs Phuket","Thailand party comparison"]}
-    guidesLink="/thailand/koh-samui/destination-guides"
+    guidesLink="/thailand/koh-samui/destination-guides/"
     guidesLabel="Koh Samui Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/koh-samui/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/koh-samui/destination-guides/#activity" }}
     cityHub={{ city: "Koh Samui", thingsToDoLink: "/thailand/koh-samui-activities/", transfersLink: "/thailand/koh-samui-activities/" }}
     comparisonItems={[
       { name: "Full Moon Party Koh Phangan", link: "/thailand/koh-samui-activities/full-moon-party-koh-phangan-with-transfer/" },

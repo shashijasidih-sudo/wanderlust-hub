@@ -15,9 +15,9 @@ const BlogSentosa4DAdventurelandGuide = () => (
     readTime="8 min read"
     category="Activity Blogs"
     keywords={["sentosa 4d adventureland","journey 2 mysterious island ride","desperados shooting game","extreme log ride sentosa","sentosa indoor attractions"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides/#activity" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "Sentosa 4D Adventureland is a tech-driven indoor attraction that combines cinema with physical sensations — motion seats, air blasts, water sprays, vibrations and surround sound. It's a quick, fun, weather-proof addition to any Sentosa itinerary." },

@@ -15,9 +15,9 @@ const BlogUniversalStudiosSingaporeGuide = () => (
     readTime="11 min read"
     category="Activity Blogs"
     keywords={["universal studios singapore","uss tickets","sentosa theme park","universal studios express pass","singapore for families"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides/#activity" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "Universal Studios Singapore (USS) on Sentosa Island is Southeast Asia's first and only Universal Studios theme park. With 7 themed zones, blockbuster-inspired rides, live shows and family-friendly attractions, it's the headline experience of any Sentosa visit — and a non-negotiable on most Singapore itineraries." },

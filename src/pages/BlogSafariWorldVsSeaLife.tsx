@@ -19,9 +19,9 @@ const BlogSafariWorldVsSeaLife = () => (
       "sea life bangkok review",
       "bangkok family day out",
     ]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Comparison Guides", link: "/thailand/bangkok/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/thailand/bangkok/destination-guides/#comparison" }}
     comparisonItems={[
       { name: "Safari World Bangkok", link: "/thailand/bangkok-activities/safari-world/" },
       { name: "Sea Life Bangkok Ocean World" },

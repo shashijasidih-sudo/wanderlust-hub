@@ -17,7 +17,7 @@ const BlogSingaporeAirportTransfer = () => {
       date="Feb 18, 2026"
       readTime="8 min read"
       category="Singapore Transfers"
-      guidesLink="/singapore/destination-guides"
+      guidesLink="/singapore/destination-guides/"
       guidesLabel="Singapore Guides"
       keywords={[
         "Singapore airport transfer booking",

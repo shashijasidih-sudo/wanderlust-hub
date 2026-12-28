@@ -12,9 +12,9 @@ const Blog = () => (
     readTime="8 min read"
     category="Activity Blogs"
     keywords={["Chiang Rai day trip Indians","Golden Triangle India","Chiang Mai for Indian families","White Temple India tour"]}
-    guidesLink="/thailand/chiang-mai/destination-guides"
+    guidesLink="/thailand/chiang-mai/destination-guides/"
     guidesLabel="Chiang Mai Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/chiang-mai/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/chiang-mai/destination-guides/#activity" }}
     cityHub={{ city: "Chiang Mai", thingsToDoLink: "/thailand/chiang-mai/things-to-do/", transfersLink: "/thailand/chiang-mai/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "A Chiang Rai day trip is one of the most popular excursions for Indian travelers visiting Chiang Mai — and the easiest way to do it without logistics stress is the full-day Chiang Rai, Golden Triangle and Long Neck tribe tour with hotel pickup." },

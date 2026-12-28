@@ -13,9 +13,9 @@ const BlogJamesBondVsPhiPhi = () => (
     readTime="10 min read"
     category="Comparison Blogs"
     keywords={["james bond vs phi phi", "phi phi or james bond", "phuket island tour comparison", "khao phing kan tour", "maya bay tour"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Comparison Guides", link: "/thailand/phuket/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/thailand/phuket/destination-guides/#comparison" }}
     comparisonItems={[
       { name: "Phi Phi Island Tour", link: "/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/" },
       { name: "James Bond Island Tour", link: "/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/" },

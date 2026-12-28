@@ -13,9 +13,9 @@ const BlogPhuketHoneymoonItinerary = () => (
     readTime="10 min read"
     category="Itinerary Blogs"
     keywords={["phuket honeymoon itinerary","phuket honeymoon plan","phuket couple itinerary","romantic phuket trip","phuket honeymoon 5 days indian"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/thailand/phuket/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/thailand/phuket/destination-guides/#itinerary" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "Phuket is one of the most popular honeymoon destinations for Indian couples — romantic beaches, luxury resorts, private island tours, sunset cliffs and candlelight dinners. This 4–5 day plan blends romance with experiences without overpacking the trip." },

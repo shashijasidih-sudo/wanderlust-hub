@@ -12,9 +12,9 @@ const Blog = () => (
     readTime="8 min read"
     category="Activity Blogs"
     keywords={["Chiang Mai day trips","Doi Inthanon","Chiang Rai","elephant sanctuary","Pai","Doi Suthep"]}
-    guidesLink="/thailand/chiang-mai/destination-guides"
+    guidesLink="/thailand/chiang-mai/destination-guides/"
     guidesLabel="Chiang Mai Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/chiang-mai/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/chiang-mai/destination-guides/#activity" }}
     cityHub={{ city: "Chiang Mai", thingsToDoLink: "/thailand/chiang-mai/things-to-do/", transfersLink: "/thailand/chiang-mai/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Chiang Mai is the perfect base for exploring Northern Thailand. The real magic lies in its surroundings — mountains, waterfalls, temples and tribal villages. The most popular options are the Doi Inthanon National Park full-day tour and the Chiang Rai Golden Triangle day trip, both bookable with hotel pickup." },

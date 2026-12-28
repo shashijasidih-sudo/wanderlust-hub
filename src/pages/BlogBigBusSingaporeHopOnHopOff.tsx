@@ -15,9 +15,9 @@ const BlogBigBusSingaporeHopOnHopOff = () => (
     readTime="8 min read"
     category="Activity Blogs"
     keywords={["big bus singapore","singapore hop on hop off","singapore sightseeing bus","singapore bus tour","big bus tickets"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides/#activity" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "Big Bus Singapore is a hop-on hop-off sightseeing service that lets you explore Singapore at your own pace — informative commentary, panoramic views from an open-top double-decker and complete flexibility to get off at any attraction you like." },

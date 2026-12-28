@@ -15,7 +15,7 @@ const Blog = () => (
     keywords={["best time island hopping krabi","krabi weather month wise","krabi monsoon season","krabi peak season 2026","when to visit krabi for island tours"]}
     guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Micro Guides", link: "/thailand/krabi/destination-guides#micro" }}
+    subCategory={{ label: "Micro Guides", link: "/thailand/krabi/destination-guides/#micro" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Planning island hopping in Krabi and wondering when to go for the best experience? Timing matters more than most travelers think. Weather affects sea conditions, visibility, crowds, prices and even which islands you can access. This month-wise 2026 guide explains the best months for calm seas and clear water, when to skip crowds vs save money, and what each season really feels like on the water." },

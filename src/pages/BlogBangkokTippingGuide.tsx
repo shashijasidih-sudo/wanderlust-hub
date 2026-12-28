@@ -12,9 +12,9 @@ const BlogBangkokTippingGuide = () => (
     readTime="10 min read"
     category="Micro Blogs"
     keywords={["Bangkok tipping","Thailand tipping guide","Tipping in Bangkok","How much to tip Thailand","Bangkok tipping etiquette"]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Quick Tips & Micro Guides", link: "/thailand/bangkok/destination-guides#micro" }}
+    subCategory={{ label: "Quick Tips & Micro Guides", link: "/thailand/bangkok/destination-guides/#micro" }}
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",

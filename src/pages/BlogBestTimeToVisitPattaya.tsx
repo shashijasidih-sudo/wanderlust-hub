@@ -12,9 +12,9 @@ const BlogBestTimeToVisitPattaya = () => (
     readTime="8 min read"
     category="Micro Guides"
     keywords={["best time to visit Pattaya","Pattaya weather","Pattaya season","cheapest time Pattaya","Pattaya monsoon"]}
-    guidesLink="/thailand/pattaya/destination-guides"
+    guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Micro Guides", link: "/thailand/pattaya/destination-guides#micro" }}
+    subCategory={{ label: "Micro Guides", link: "/thailand/pattaya/destination-guides/#micro" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",

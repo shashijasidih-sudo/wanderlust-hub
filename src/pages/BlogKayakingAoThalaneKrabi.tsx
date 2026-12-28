@@ -13,9 +13,9 @@ const BlogKayakingAoThalaneKrabi = () => (
     readTime="9 min read"
     category="Activity Blogs"
     keywords={["kayaking ao thalane","krabi mangrove kayaking","ao thalane krabi","krabi eco adventure","krabi nature tour"]}
-    guidesLink="/thailand/krabi/destination-guides"
+    guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/krabi/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/krabi/destination-guides/#activity" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Looking to experience a quieter, more untouched side of Krabi? Kayaking in Ao Thalane is one of the best activities you can add to your itinerary. Far from crowded island tours, this experience takes you deep into mangrove forests, limestone canyons, hidden lagoons and wildlife-rich ecosystems." },

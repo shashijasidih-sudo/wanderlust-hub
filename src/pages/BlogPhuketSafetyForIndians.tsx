@@ -13,9 +13,9 @@ const BlogPhuketSafetyForIndians = () => (
     readTime="10 min read"
     category="Indian Audience Blogs"
     keywords={["is phuket safe for indians", "phuket safety guide", "phuket scams", "phuket safety women", "phuket safety solo travelers"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "For Indian Travelers", link: "/thailand/phuket/destination-guides#indian-audience" }}
+    subCategory={{ label: "For Indian Travelers", link: "/thailand/phuket/destination-guides/#indian-audience" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "Is Phuket safe for Indian tourists? Yes — Phuket is one of the safest international destinations for Indian travelers in 2026. But like any tourist hotspot, you need to follow basic precautions. Here's everything you need to know about scams, safety for couples, families, solo travelers and emergencies." },

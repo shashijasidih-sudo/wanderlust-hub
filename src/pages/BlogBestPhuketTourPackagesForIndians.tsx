@@ -15,7 +15,7 @@ const BlogBestPhuketTourPackagesForIndians = () => (
     keywords={["phuket tour packages from india", "phuket package cost india", "best phuket package indian", "phuket honeymoon package", "phuket family package"]}
     guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "For Indian Travelers", link: "/thailand/phuket/destination-guides#indian-audience" }}
+    subCategory={{ label: "For Indian Travelers", link: "/thailand/phuket/destination-guides/#indian-audience" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "Phuket is now the most popular international destination for Indian travelers — but the package question always comes up: book a package, or DIY everything? This 2026 guide breaks down package types, real cost in INR, inclusions, pros & cons and the right pick for couples, families and budget travelers." },
@@ -100,7 +100,7 @@ const BlogBestPhuketTourPackagesForIndians = () => (
     ]}
     relatedActivities={[
       { title: "Phi Phi Island by Speedboat", link: "/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/" },
-      { title: "James Bond Island Tour", link: "/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer/" },
+      { title: "James Bond Island Tour", link: "/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/" },
       { title: "Phuket City Tour", link: "/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/" },
     ]}
     relatedLinks={[

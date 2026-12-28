@@ -12,9 +12,9 @@ const Blog = () => (
     readTime="8 min read"
     category="Activity Blogs"
     keywords={["Full Moon Party experience","Haad Rin","Koh Phangan party","Thailand beach rave","what to expect Full Moon Party"]}
-    guidesLink="/thailand/koh-samui/destination-guides"
+    guidesLink="/thailand/koh-samui/destination-guides/"
     guidesLabel="Koh Samui Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/koh-samui/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/koh-samui/destination-guides/#activity" }}
     cityHub={{ city: "Koh Samui", thingsToDoLink: "/thailand/koh-samui-activities/", transfersLink: "/thailand/koh-samui-activities/" }}
     sections={[
       { type: "paragraph", content: "The Full Moon Party at Haad Rin Beach is one of the most iconic nightlife experiences on the planet. But what actually happens once you're there? Here's the real, unfiltered breakdown." },

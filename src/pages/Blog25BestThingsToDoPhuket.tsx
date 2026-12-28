@@ -20,9 +20,9 @@ const Blog25BestThingsToDoPhuket = () => (
       "phuket itinerary",
       "phuket price guide",
     ]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/phuket/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/phuket/destination-guides/#activity" }}
     cityHub={{
       city: "Phuket",
       thingsToDoLink: "/thailand/phuket/things-to-do/",
@@ -39,13 +39,13 @@ const Blog25BestThingsToDoPhuket = () => (
         type: "table",
         tableHeaders: ["Activity", "Duration", "Best For"],
         tableRows: [
-          ["[Phi Phi Islands in Big Cruise with transfers](/thailand/phuket/phi-phi-island-big-boat-tour-with-transfer)", "Full Day", "Everyone"],
-          ["[James Bond Island with transfers](/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer)", "Full Day", "Families"],
-          ["[Phuket City Tour with transfers](/thailand/phuket/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer)", "Half Day", "First-Time Visitors"],
-          ["[Fantasea Show with transfers](/thailand/phuket/carnival-magic-show-tickets-with-transfer)", "Evening", "Families"],
-          ["[Simon Cabaret with transfers](/thailand/phuket/simon-cabaret-show-with-transfer)", "Evening", "Couples"],
-          ["[Elephant Sanctuary with transfers](/thailand/phuket/elephant-safari)", "Half Day", "Nature Lovers"],
-          ["[ATV Adventure with transfers](/thailand/phuket/tiger-kingdom-atv-experience-phuket-with-transfer)", "2–3 Hours", "Adventure"],
+          ["[Phi Phi Islands in Big Cruise with transfers](/thailand/phuket-activities/phi-phi-island-big-boat-tour-with-transfer/)", "Full Day", "Everyone"],
+          ["[James Bond Island with transfers](/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/)", "Full Day", "Families"],
+          ["[Phuket City Tour with transfers](/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/)", "Half Day", "First-Time Visitors"],
+          ["[Fantasea Show with transfers](/thailand/phuket-activities/carnival-magic-show-tickets-with-transfer/)", "Evening", "Families"],
+          ["[Simon Cabaret with transfers](/thailand/phuket-activities/simon-cabaret-show-with-transfer/)", "Evening", "Couples"],
+          ["[Elephant Sanctuary with transfers](/thailand/phuket-activities/elephant-safari/)", "Half Day", "Nature Lovers"],
+          ["[ATV Adventure with transfers](/thailand/phuket-activities/tiger-kingdom-atv-experience-phuket-with-transfer/)", "2–3 Hours", "Adventure"],
           ["Yacht Cruise with transfers", "Half Day", "Honeymoon"],
           ["[Airport Transfer](/thailand/phuket-airport-transfers/)", "1 Hour", "All Travelers"],
           ["[Phuket to Krabi Transfer](/thailand/phuket-airport-transfers/)", "4 Hour", "All Travelers"],
@@ -63,7 +63,7 @@ const Blog25BestThingsToDoPhuket = () => (
       { type: "paragraph", content: "Best Time: November to April." },
       { type: "tip-box", content: "Travel Tip: Book speedboat tours if you want more sightseeing time." },
       { type: "cta", content: "Book the Phi Phi Island Tour from Phuket", link: "/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/", linkText: "Book Phi Phi Island Tour" },
-      { type: "paragraph", content: "Related speedboat options: [Phi Phi Maya Bay & Khai Island Speedboat Tour](/thailand/phuket/phi-phi-maya-bay-khai-island-speedboat-tour-with-transfer) and the [Phi Phi Premium Speedboat Tour](/thailand/phuket/phi-phi-island-premium-speedboat-tour-with-transfer)." },
+      { type: "paragraph", content: "Related speedboat options: [Phi Phi Maya Bay & Khai Island Speedboat Tour](/thailand/phuket-activities/phi-phi-maya-bay-khai-island-speedboat-tour-with-transfer/) and the [Phi Phi Premium Speedboat Tour](/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/)." },
 
       { type: "heading", content: "2. James Bond Island Tour" },
       { type: "paragraph", content: "The Island is known for its appearance in The Man with the Golden Gun. James Bond Island is famous for towering limestone formations and sea caves in Phang Nga Bay. Surrounded by towering limestone karsts rising dramatically from emerald-green waters, this island is one of Thailand's most photographed destinations." },
@@ -73,7 +73,7 @@ const Blog25BestThingsToDoPhuket = () => (
       { type: "paragraph", content: "Price: ₹2,500–₹4,000. Best Time: November to April." },
       { type: "tip-box", content: "Travel Tip: Book speedboat tours if you want more sightseeing time." },
       { type: "cta", content: "Book the James Bond Island Tour from Phuket", link: "/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/", linkText: "Book James Bond Tour" },
-      { type: "paragraph", content: "Prefer a slower, immersive canoe day? Try the [James Bond Island Sea Canoe Tour](/thailand/phuket/james-bond-island-sea-canoe-tour-with-transfer)." },
+      { type: "paragraph", content: "Prefer a slower, immersive canoe day? Try the [James Bond Island Sea Canoe Tour](/thailand/phuket-activities/james-bond-island-sea-canoe-tour-with-transfer/)." },
 
       { type: "heading", content: "3. Phuket City Tour" },
       { type: "paragraph", content: "Perfect for first-time visitors wanting to explore Phuket's cultural side. While Phuket is famous for its beaches, the island also has a rich cultural heritage that is best explored through a Phuket City Tour. This half-day excursion typically covers the iconic Big Buddha, Wat Chalong Temple, the charming streets of Old Phuket Town, Karon Viewpoint, and local souvenir shops. Visitors can admire the blend of Thai and Sino-Portuguese architecture, explore colorful cafés, and learn about Phuket's history as a major trading port." },
@@ -90,7 +90,7 @@ const Blog25BestThingsToDoPhuket = () => (
       { type: "paragraph", content: "Best for: Families, couples, groups. Duration: 4–5 hours. Approximate Price: ₹2,000–₹4,500 per person." },
       { type: "tip-box", content: "Travel Tip: Cameras are not permitted inside the theatre, so enjoy the performance without worrying about photography." },
       { type: "cta", content: "Book Phuket FantaSea Tickets with Transfers", link: "/thailand/phuket-activities/carnival-magic-show-tickets-with-transfer/", linkText: "Book FantaSea Tickets" },
-      { type: "paragraph", content: "Looking for a more contemporary evening show? Try the [Carnival Magic Show Tickets](/thailand/phuket/carnival-magic-show-tickets-with-transfer)." },
+      { type: "paragraph", content: "Looking for a more contemporary evening show? Try the [Carnival Magic Show Tickets](/thailand/phuket-activities/carnival-magic-show-tickets-with-transfer/)." },
 
       { type: "heading", content: "5. Visit an Ethical Elephant Sanctuary" },
       { type: "paragraph", content: "Spend the day feeding, bathing, and learning about rescued elephants in an ethical environment. Visiting an ethical elephant sanctuary is one of the most rewarding experiences in Phuket. Unlike traditional elephant camps, these sanctuaries focus on rescuing, rehabilitating, and caring for elephants without offering rides or performances. Guests can feed the elephants, observe their natural behaviour, help prepare food, and sometimes accompany them during mud baths or river bathing." },
@@ -136,7 +136,7 @@ const Blog25BestThingsToDoPhuket = () => (
       { type: "heading", content: "12. Snorkeling Adventure" },
       { type: "paragraph", content: "Ideal for beginners and families. If diving isn't your preference, snorkeling is an easy way to explore Phuket's underwater world. Many island tours include snorkeling stops where visitors can swim among tropical fish and coral reefs with minimal equipment and no prior experience." },
       { type: "paragraph", content: "Best for: Families and beginners. Duration: Included with island tours. Approximate Price: Usually included in tour packages." },
-      { type: "paragraph", content: "Top snorkeling picks: [Phi Phi Maya Bay & Khai Island Speedboat Tour](/thailand/phuket/phi-phi-maya-bay-khai-island-speedboat-tour-with-transfer)." },
+      { type: "paragraph", content: "Top snorkeling picks: [Phi Phi Maya Bay & Khai Island Speedboat Tour](/thailand/phuket-activities/phi-phi-maya-bay-khai-island-speedboat-tour-with-transfer/)." },
 
       { type: "heading", content: "13. Patong Beach" },
       { type: "paragraph", content: "The island's busiest beach with restaurants, shopping, water sports, and nightlife. Patong Beach is Phuket's most famous beach, offering golden sands, clear waters, beach clubs, restaurants, shopping, and exciting water sports. During the day, visitors can enjoy jet skiing, parasailing, or simply sunbathe, while the evenings transform the area into a lively entertainment hub." },
@@ -156,13 +156,13 @@ const Blog25BestThingsToDoPhuket = () => (
       { type: "paragraph", content: "The Big Buddha also provides an opportunity to learn about Buddhism and Thai culture while enjoying one of the island's best viewpoints." },
       { type: "paragraph", content: "Best for: Families, photographers, spiritual travelers. Opening Hours: 6:00 AM – 7:00 PM. Entry Fee: Free (donations welcome)." },
       { type: "tip-box", content: "Travel Tip: Dress modestly by covering your shoulders and knees, as it is an active religious site." },
-      { type: "paragraph", content: "The Big Buddha is included in the [Phuket City Tour](/thailand/phuket/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer)." },
+      { type: "paragraph", content: "The Big Buddha is included in the [Phuket City Tour](/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/)." },
 
       { type: "heading", content: "16. Wat Chalong Temple" },
       { type: "paragraph", content: "The island's most important Buddhist temple. Wat Chalong, officially known as Wat Chaiyathararam, is Phuket's largest and most revered Buddhist temple. Built during the early 19th century, the temple holds great cultural and religious significance for local residents and attracts thousands of visitors every year." },
       { type: "paragraph", content: "The beautifully decorated buildings feature intricate Thai architecture, golden statues, colorful murals, and peaceful gardens. The temple's Grand Pagoda is believed to house a sacred relic of Lord Buddha, making it an important pilgrimage destination." },
       { type: "paragraph", content: "Visitors can observe monks performing daily rituals, light incense, make merit, and admire the peaceful surroundings while learning about Thailand's Buddhist traditions." },
-      { type: "paragraph", content: "Wat Chalong is often included in [Phuket City Tours](/thailand/phuket/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer) because it provides valuable insight into the island's cultural heritage." },
+      { type: "paragraph", content: "Wat Chalong is often included in [Phuket City Tours](/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/) because it provides valuable insight into the island's cultural heritage." },
       { type: "paragraph", content: "Best for: Culture lovers, families, history enthusiasts. Opening Hours: 7:00 AM – 5:00 PM. Entry Fee: Free." },
       { type: "tip-box", content: "Travel Tip: Speak quietly and remove your shoes before entering temple buildings." },
 
@@ -172,7 +172,7 @@ const Blog25BestThingsToDoPhuket = () => (
       { type: "paragraph", content: "Every Sunday evening, the famous Phuket Walking Street Market fills the area with food stalls, live performances, handmade crafts, and local delicacies, creating a lively atmosphere enjoyed by both locals and tourists." },
       { type: "paragraph", content: "Old Phuket Town is an excellent destination for travelers wanting to experience Phuket beyond its beaches." },
       { type: "paragraph", content: "Best for: Photography, shopping, food lovers. Best Time: Morning or Sunday evening. Entry Fee: Free." },
-      { type: "paragraph", content: "Explore local vibes further with the [Phuket Night Market Tour](/thailand/phuket/phuket-night-market-tour-with-transfer)." },
+      { type: "paragraph", content: "Explore local vibes further with the [Phuket Night Market Tour](/thailand/phuket-activities/phuket-night-market-tour-with-transfer/)." },
 
       { type: "heading", content: "18. Andamanda Water Park" },
       { type: "paragraph", content: "Perfect for families visiting Phuket with children. Andamanda Phuket is one of Thailand's largest and newest water parks, offering a full day of excitement for visitors of all ages. Inspired by Thai mythology, the park features thrilling water slides, enormous wave pools, lazy rivers, children's splash zones, and relaxing cabanas." },
@@ -208,7 +208,7 @@ const Blog25BestThingsToDoPhuket = () => (
       { type: "paragraph", content: "Best for: Food lovers, families, couples. Duration: 2–4 hours. Approximate Price: ₹1,500–₹3,500 for guided tours." },
       { type: "tip-box", content: "Travel Tip: Carry some cash, try freshly prepared food from busy stalls, and don't hesitate to sample local specialties you may not find back home." },
       { type: "list", items: ["Pad Thai", "Mango Sticky Rice", "Seafood", "Thai Pancakes"] },
-      { type: "paragraph", content: "Related: [Phuket Night Market Tour with Transfers](/thailand/phuket/phuket-night-market-tour-with-transfer)." },
+      { type: "paragraph", content: "Related: [Phuket Night Market Tour with Transfers](/thailand/phuket-activities/phuket-night-market-tour-with-transfer/)." },
 
       { type: "heading", content: "23. Shopping at Jungceylon" },
       { type: "paragraph", content: "One-stop destination for shopping, dining, and entertainment. Located in the heart of Patong, Jungceylon Shopping Mall is one of Phuket's largest and most popular retail and entertainment complexes. Conveniently situated just a short walk from Patong Beach and Bangla Road, the mall offers a comfortable escape from the tropical heat while providing excellent shopping, dining, and entertainment options." },
@@ -240,11 +240,11 @@ const Blog25BestThingsToDoPhuket = () => (
         type: "table",
         tableHeaders: ["Day", "Plan"],
         tableRows: [
-          ["Day 1", "[Airport to Hotel Transfer](/thailand/phuket-airport-transfers/) + [Phuket City Tour](/thailand/phuket/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer) + Patong Beach + Bangla Road"],
-          ["Day 2", "[Phi Phi Islands Day trip with Lunch & Transfers](/thailand/phuket/full-day-phi-phi-island-tour-with-transfer) (07:00 a.m. – 05:00 p.m.)"],
-          ["Day 3", "[Dolphin Show](/thailand/phuket/dolphin-show-phuket-with-transfer) + [Fantasea Show](/thailand/phuket/carnival-magic-show-tickets-with-transfer)"],
-          ["Day 4", "[James Bond Island in Speedboat with Lunch & Transfers](/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer) + Canoeing"],
-          ["Day 5", "[Elephant Sanctuary](/thailand/phuket/elephant-safari) / Day at Leisure + [Airport Transfer](/thailand/phuket-airport-transfers/)"],
+          ["Day 1", "[Airport to Hotel Transfer](/thailand/phuket-airport-transfers/) + [Phuket City Tour](/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/) + Patong Beach + Bangla Road"],
+          ["Day 2", "[Phi Phi Islands Day trip with Lunch & Transfers](/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/) (07:00 a.m. – 05:00 p.m.)"],
+          ["Day 3", "[Dolphin Show](/thailand/phuket-activities/dolphin-show-phuket-with-transfer/) + [Fantasea Show](/thailand/phuket-activities/carnival-magic-show-tickets-with-transfer/)"],
+          ["Day 4", "[James Bond Island in Speedboat with Lunch & Transfers](/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/) + Canoeing"],
+          ["Day 5", "[Elephant Sanctuary](/thailand/phuket-activities/elephant-safari/) / Day at Leisure + [Airport Transfer](/thailand/phuket-airport-transfers/)"],
         ],
       },
 
@@ -253,13 +253,13 @@ const Blog25BestThingsToDoPhuket = () => (
         type: "table",
         tableHeaders: ["Activity", "Approximate Price (INR)"],
         tableRows: [
-          ["[Phi Phi Tour](/thailand/phuket/full-day-phi-phi-island-tour-with-transfer)", "3,200–5,500"],
-          ["[James Bond Tour](/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer)", "3,500–6,000"],
-          ["[City Tour](/thailand/phuket/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer)", "1,500–3,000"],
-          ["[Fantasea](/thailand/phuket/carnival-magic-show-tickets-with-transfer)", "2,000–4,500"],
-          ["[Simon Cabaret](/thailand/phuket/simon-cabaret-show-with-transfer)", "1,000–2,500"],
-          ["[Elephant Sanctuary](/thailand/phuket/elephant-safari)", "3,500–6,500"],
-          ["[ATV Ride](/thailand/phuket/tiger-kingdom-atv-experience-phuket-with-transfer)", "2,500–5,000"],
+          ["[Phi Phi Tour](/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/)", "3,200–5,500"],
+          ["[James Bond Tour](/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/)", "3,500–6,000"],
+          ["[City Tour](/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/)", "1,500–3,000"],
+          ["[Fantasea](/thailand/phuket-activities/carnival-magic-show-tickets-with-transfer/)", "2,000–4,500"],
+          ["[Simon Cabaret](/thailand/phuket-activities/simon-cabaret-show-with-transfer/)", "1,000–2,500"],
+          ["[Elephant Sanctuary](/thailand/phuket-activities/elephant-safari/)", "3,500–6,500"],
+          ["[ATV Ride](/thailand/phuket-activities/tiger-kingdom-atv-experience-phuket-with-transfer/)", "2,500–5,000"],
           ["Yacht Tour", "6,000–18,000"],
           ["[Airport Transfer](/thailand/phuket-airport-transfers/)", "1,500–3,500"],
           ["Phuket–Krabi Hotel Transfer", "2,500–4,000"],

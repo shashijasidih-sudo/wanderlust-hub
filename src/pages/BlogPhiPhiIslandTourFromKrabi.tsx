@@ -13,9 +13,9 @@ const BlogPhiPhiIslandTourFromKrabi = () => (
     readTime="11 min read"
     category="Activity Blogs"
     keywords={["phi phi island tour from krabi","maya bay tour","pileh lagoon","krabi to phi phi tour","phi phi 2026 guide"]}
-    guidesLink="/thailand/krabi/destination-guides"
+    guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/krabi/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/krabi/destination-guides/#activity" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "The Phi Phi Islands are one of Thailand's most iconic destinations — and if you're staying in Krabi, a Phi Phi Island tour is an absolute must-do. Turquoise lagoons, dramatic limestone cliffs and world-famous beaches make this full-day trip a perfect mix of adventure and postcard scenery." },

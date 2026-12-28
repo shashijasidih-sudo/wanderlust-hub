@@ -15,9 +15,9 @@ const Blog = () => (
     readTime="11 min read"
     category="Indian Audience Blogs"
     keywords={["singapore attractions for indian families","singapore family trip","kids friendly singapore","sentosa for families","singapore zoo night safari"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "For Indian Travelers", link: "/singapore/destination-guides#indian-audience" }}
+    subCategory={{ label: "For Indian Travelers", link: "/singapore/destination-guides/#indian-audience" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "Singapore is one of the best international destinations for Indian families — clean, safe, English-speaking, well-connected and packed with attractions for kids, teens and grandparents alike. Here are the best Singapore attractions for Indian families in 2026, with a sample 5-day plan and practical tips." },

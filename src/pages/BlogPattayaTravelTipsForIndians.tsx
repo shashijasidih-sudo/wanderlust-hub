@@ -12,9 +12,9 @@ const BlogPattayaTravelTipsForIndians = () => (
     readTime="11 min read"
     category="Indian Audience Blogs"
     keywords={["Pattaya travel tips for Indians","Pattaya first time guide","Pattaya for Indian travelers","Pattaya visa for Indians","Pattaya budget India"]}
-    guidesLink="/thailand/pattaya/destination-guides"
+    guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Indian Traveller Guides", link: "/thailand/pattaya/destination-guides#indian-audience" }}
+    subCategory={{ label: "Indian Traveller Guides", link: "/thailand/pattaya/destination-guides/#indian-audience" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",

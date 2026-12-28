@@ -20,7 +20,7 @@ const BlogNongNoochGardenPattayaGuide = () => (
     ]}
     guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/pattaya/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/pattaya/destination-guides/#activity" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",

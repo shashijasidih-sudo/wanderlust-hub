@@ -13,9 +13,9 @@ const BlogMayaBayTourGuide = () => (
     readTime="9 min read"
     category="Activity Blogs"
     keywords={["maya bay tour", "maya bay rules 2026", "phi phi leh", "the beach thailand"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/phuket/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/phuket/destination-guides/#activity" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "Maya Bay — the crown jewel of Phi Phi Leh — is one of the most photographed beaches on earth, made famous by The Beach. But strict 2026 conservation rules mean you need to plan smart to actually enjoy it." },

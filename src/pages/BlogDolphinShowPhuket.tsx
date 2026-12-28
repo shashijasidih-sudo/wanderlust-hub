@@ -13,9 +13,9 @@ const BlogDolphinShowPhuket = () => (
     readTime="8 min read"
     category="Activity Blogs"
     keywords={["dolphin show phuket", "phuket dolphin tickets", "phuket family activity", "dolphin show review"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/phuket/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/phuket/destination-guides/#activity" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "The Phuket Dolphin Show is one of the city's most popular family activities — a 45-minute high-energy performance with trained dolphins, jumps, ball acts and audience interaction." },

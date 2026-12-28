@@ -15,7 +15,7 @@ const BlogKrabiHoneymoonItinerary = () => (
     keywords={["krabi honeymoon itinerary","krabi honeymoon for indian couples","krabi 5 days romantic plan","krabi honeymoon 2026","railay honeymoon"]}
     guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/thailand/krabi/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/thailand/krabi/destination-guides/#itinerary" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Krabi is one of the most romantic destinations in Thailand — secluded beaches, dramatic limestone cliffs, sunset cruises and luxurious resorts. This 5-day Krabi honeymoon itinerary is built for Indian couples who want a perfect mix of romance, adventure and relaxation." },

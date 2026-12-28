@@ -15,7 +15,7 @@ const BlogKrabi15BestThingsToDo = () => (
     keywords={["things to do in krabi","krabi activities","krabi for first-time travelers","krabi 2026 guide","krabi tours indian travelers"]}
     guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/krabi/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/krabi/destination-guides/#activity" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Krabi is one of Thailand's most breathtaking destinations — known for limestone cliffs, turquoise waters and island-hopping adventures. If you're visiting for the first time in 2026, planning the right mix of experiences can make or break your trip. This guide covers the 15 best things to do in Krabi, with insider tips, ideal timing and how to structure your itinerary efficiently." },

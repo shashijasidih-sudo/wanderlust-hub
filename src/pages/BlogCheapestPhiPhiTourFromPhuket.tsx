@@ -22,7 +22,7 @@ const BlogCheapestPhiPhiTourFromPhuket = () => (
     ]}
     guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Price & Cost Guides", link: "/thailand/phuket/destination-guides#price-cost" }}
+    subCategory={{ label: "Price & Cost Guides", link: "/thailand/phuket/destination-guides/#price-cost" }}
     cityHub={{
       city: "Phuket",
       thingsToDoLink: "/thailand/phuket/things-to-do/",
@@ -131,7 +131,7 @@ const BlogCheapestPhiPhiTourFromPhuket = () => (
     relatedActivities={[
       { title: "Phuket Phi Phi Island Tour (Big Boat)", link: "/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/" },
       { title: "Phi Phi Speedboat Day Tour from Phuket", link: "/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/" },
-      { title: "James Bond Island Tour from Phuket", link: "/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer/" },
+      { title: "James Bond Island Tour from Phuket", link: "/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/" },
     ]}
     relatedLinks={[
       { title: "Best Phi Phi Island Tours from Phuket (2026)", link: "/thailand/phuket/destination-guides/activity/best-phi-phi-island-tours/" },

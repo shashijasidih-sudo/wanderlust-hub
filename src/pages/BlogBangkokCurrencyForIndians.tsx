@@ -12,9 +12,9 @@ const BlogBangkokCurrencyForIndians = () => (
     readTime="10 min read"
     category="Indian Audience Blogs"
     keywords={["INR to Thai baht","Bangkok currency India","Thai baht exchange India","Bangkok ATM India","Bangkok cash India"]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Indian Traveller Guides", link: "/thailand/bangkok/destination-guides#indian-audience" }}
+    subCategory={{ label: "Indian Traveller Guides", link: "/thailand/bangkok/destination-guides/#indian-audience" }}
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",

@@ -12,9 +12,9 @@ const Blog = () => (
     readTime="9 min read"
     category="Activity Blogs"
     keywords={["Chiang Mai for Indians","Chiang Mai Indian travelers","Thailand visa India","Chiang Mai vegetarian","Chiang Mai budget INR"]}
-    guidesLink="/thailand/chiang-mai/destination-guides"
+    guidesLink="/thailand/chiang-mai/destination-guides/"
     guidesLabel="Chiang Mai Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/chiang-mai/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/chiang-mai/destination-guides/#activity" }}
     cityHub={{ city: "Chiang Mai", thingsToDoLink: "/thailand/chiang-mai/things-to-do/", transfersLink: "/thailand/chiang-mai/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Chiang Mai is rapidly becoming a favourite destination for Indian travelers — temples, mountains, affordability and a laid-back vibe. The two highest-value bookings for Indians are the Chiang Mai city temple tour with hotel pickup and the Chiang Rai Golden Triangle day trip — both English-speaking, hassle-free and INR-friendly." },

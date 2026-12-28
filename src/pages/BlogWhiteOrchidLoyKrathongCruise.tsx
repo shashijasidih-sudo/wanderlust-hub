@@ -12,9 +12,9 @@ const Blog = () => (
     readTime="9 min read"
     category="Activity Blogs"
     keywords={["White Orchid Loy Krathong","Loy Krathong cruise Bangkok","Loy Krathong festival 2026","Chao Phraya cruise","Thailand November festival"]}
-    guidesLink="/thailand/koh-samui/destination-guides"
+    guidesLink="/thailand/koh-samui/destination-guides/"
     guidesLabel="Koh Samui Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/koh-samui/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/koh-samui/destination-guides/#activity" }}
     cityHub={{ city: "Koh Samui", thingsToDoLink: "/thailand/koh-samui-activities/", transfersLink: "/thailand/koh-samui-activities/" }}
     sections={[
       { type: "paragraph", content: "Loy Krathong is Thailand's most magical celebration, and experiencing it aboard the White Orchid River Cruise elevates it to a whole new level. Set against the shimmering Chao Phraya under a full moon, this cruise mixes culture, cuisine and celebration in one evening." },

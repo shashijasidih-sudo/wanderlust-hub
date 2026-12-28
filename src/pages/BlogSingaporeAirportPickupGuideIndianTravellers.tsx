@@ -32,9 +32,9 @@ const BlogSingaporeAirportPickupGuideIndianTravellers = () => (
       "changi to hotel taxi price inr",
       "singapore private airport transfer 2026",
     ]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides/#activity" }}
     cityHub={{
       city: "Singapore",
       thingsToDoLink: "/singapore/things-to-do/",

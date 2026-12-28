@@ -1,3 +1,4 @@
+import { preferredInternalLink } from "@/lib/preferredInternalLink";
 import SafeImage from "@/components/SafeImage";
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
@@ -418,10 +419,10 @@ const DubaiSmartGuides = () => {
                   <CardContent className="p-5">
                     <h3 className="font-semibold text-foreground mb-3">Dubai Airport — Zone {z}</h3>
                     <div className="flex flex-wrap gap-3 text-sm">
-                      <Link to={`/dubai/airport-pickup-zone${z}`} className="text-primary hover:underline font-medium">
+                      <Link to={preferredInternalLink(`/dubai/airport-pickup-zone${z}`)} className="text-primary hover:underline font-medium">
                         Airport Pickup Zone {z} →
                       </Link>
-                      <Link to={`/dubai/airport-dropoff-zone${z}`} className="text-primary hover:underline font-medium">
+                      <Link to={preferredInternalLink(`/dubai/airport-dropoff-zone${z}`)} className="text-primary hover:underline font-medium">
                         Airport Drop-off Zone {z} →
                       </Link>
                     </div>

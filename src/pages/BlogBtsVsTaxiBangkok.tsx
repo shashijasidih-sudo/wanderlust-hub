@@ -19,9 +19,9 @@ const BlogBtsVsTaxiBangkok = () => (
       "how to get around bangkok",
       "bangkok mrt vs bts",
     ]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Comparison Guides", link: "/thailand/bangkok/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/thailand/bangkok/destination-guides/#comparison" }}
     comparisonItems={[
       { name: "Bangkok BTS Skytrain" },
       { name: "Bangkok Taxi / Grab" },

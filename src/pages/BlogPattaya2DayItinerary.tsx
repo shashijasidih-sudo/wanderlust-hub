@@ -12,9 +12,9 @@ const BlogPattaya2DayItinerary = () => (
     readTime="9 min read"
     category="Itinerary Blogs"
     keywords={["Pattaya 2 day itinerary","Pattaya weekend trip","Pattaya 48 hours","Pattaya short trip","Pattaya travel plan"]}
-    guidesLink="/thailand/pattaya/destination-guides"
+    guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/thailand/pattaya/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/thailand/pattaya/destination-guides/#itinerary" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",

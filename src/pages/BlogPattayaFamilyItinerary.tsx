@@ -12,9 +12,9 @@ const BlogPattayaFamilyItinerary = () => (
     readTime="11 min read"
     category="Itinerary Blogs"
     keywords={["Pattaya family itinerary","Pattaya with kids","Pattaya family trip","Ramayana water park family","Nong Nooch with kids"]}
-    guidesLink="/thailand/pattaya/destination-guides"
+    guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/thailand/pattaya/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/thailand/pattaya/destination-guides/#itinerary" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",

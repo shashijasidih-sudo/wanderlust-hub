@@ -15,7 +15,7 @@ const Blog = () => (
     keywords={["krabi airport to ao nang","krabi airport transfer","krabi taxi cost","ao nang shuttle","krabi airport to ao nang taxi price"]}
     guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Transfer Blogs", link: "/thailand/krabi/destination-guides#transfer" }}
+    subCategory={{ label: "Transfer Blogs", link: "/thailand/krabi/destination-guides/#transfer" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Landing in Krabi and wondering how to reach Ao Nang — the main tourist hub? You're not alone. This is one of the most searched and important travel decisions for first-time visitors. The good news: getting from Krabi Airport (KBV) to Ao Nang is easy, affordable and well-organized. This complete 2026 guide covers all transfer options, cost comparison, travel time, the best choice based on budget and comfort, and pro tips to avoid overpaying." },

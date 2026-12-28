@@ -15,7 +15,7 @@ const BlogKrabi5DaysItinerary = () => (
     keywords={["5 days krabi itinerary","krabi phi phi itinerary","krabi 5 day plan","krabi itinerary indian travelers","krabi trip plan 2026"]}
     guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/thailand/krabi/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/thailand/krabi/destination-guides/#itinerary" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Planning a slightly longer Krabi trip and want to include the world-famous Phi Phi Islands? This 5-day Krabi itinerary is the perfect balance of island hopping, scenic beaches, adventure and relaxation — without feeling rushed. Optimized for Indian travelers with smooth logistics, budget control and maximum experiences." },

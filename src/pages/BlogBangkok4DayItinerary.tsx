@@ -12,9 +12,9 @@ const BlogBangkok4DayItinerary = () => (
     readTime="10 min read"
     category="Itinerary Blogs"
     keywords={["Bangkok 4 day itinerary","Bangkok floating market","Ayutthaya day trip","Bangkok 4 days plan","Bangkok extended trip"]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/thailand/bangkok/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/thailand/bangkok/destination-guides/#itinerary" }}
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",

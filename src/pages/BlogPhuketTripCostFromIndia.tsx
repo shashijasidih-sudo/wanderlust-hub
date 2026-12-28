@@ -21,7 +21,7 @@ const BlogPhuketTripCostFromIndia = () => (
     ]}
     guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Price & Cost Guides", link: "/thailand/phuket/destination-guides#price-cost" }}
+    subCategory={{ label: "Price & Cost Guides", link: "/thailand/phuket/destination-guides/#price-cost" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "Wondering how much a Phuket trip costs from India in 2026? This guide gives you a transparent INR budget — flights, visa, stay, food, island tours and transfers — for budget, mid-range and luxury travelers." },
@@ -85,7 +85,7 @@ const BlogPhuketTripCostFromIndia = () => (
     ]}
     relatedActivities={[
       { title: "Phuket Phi Phi Island Tour (Big Boat)", link: "/thailand/phuket-activities/full-day-phi-phi-island-tour-with-transfer/" },
-      { title: "James Bond Island Tour from Phuket", link: "/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer/" },
+      { title: "James Bond Island Tour from Phuket", link: "/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/" },
       { title: "Phuket City Tour with Big Buddha", link: "/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/" },
     ]}
     relatedLinks={[

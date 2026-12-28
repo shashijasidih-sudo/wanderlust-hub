@@ -12,9 +12,9 @@ const Blog = () => (
     readTime="9 min read"
     category="Activity Blogs"
     keywords={["Doi Suthep","Wat Phra That Doi Suthep","Chiang Mai temples","Naga staircase","Lanna Kingdom"]}
-    guidesLink="/thailand/chiang-mai/destination-guides"
+    guidesLink="/thailand/chiang-mai/destination-guides/"
     guidesLabel="Chiang Mai Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/chiang-mai/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/chiang-mai/destination-guides/#activity" }}
     cityHub={{ city: "Chiang Mai", thingsToDoLink: "/thailand/chiang-mai/things-to-do/", transfersLink: "/thailand/chiang-mai/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "If one place defines the spiritual soul of Chiang Mai, it is Wat Phra That Doi Suthep. Sitting at 1,073 metres above sea level, this sacred temple blends history, panoramic beauty and Thai spirituality — and it pairs perfectly with a guided Chiang Mai city temple tour to Doi Suthep, Chedi Luang and Wat Pha Lat for first-time visitors." },

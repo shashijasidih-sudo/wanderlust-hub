@@ -18,9 +18,9 @@ const BlogRamayanaVsCartoonNetwork = () => (
       "cartoon network amazone pattaya",
       "best water park pattaya",
     ]}
-    guidesLink="/thailand/pattaya/destination-guides"
+    guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Comparison Guides", link: "/thailand/pattaya/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/thailand/pattaya/destination-guides/#comparison" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",

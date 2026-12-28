@@ -12,9 +12,9 @@ const BlogPattayaTravelMistakesToAvoid = () => (
     readTime="10 min read"
     category="Micro Guides"
     keywords={["Pattaya travel mistakes","Pattaya tips first-timers","Pattaya scams","things to avoid Pattaya","Pattaya travel guide"]}
-    guidesLink="/thailand/pattaya/destination-guides"
+    guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Micro Guides", link: "/thailand/pattaya/destination-guides#micro" }}
+    subCategory={{ label: "Micro Guides", link: "/thailand/pattaya/destination-guides/#micro" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",

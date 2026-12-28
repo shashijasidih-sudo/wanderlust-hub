@@ -12,9 +12,9 @@ const Blog = () => (
     readTime="10 min read"
     category="Activity Blogs"
     keywords={["Chiang Mai temple tour cost","Doi Suthep price","Wat Chedi Luang","Wat Pha Lat","Chiang Mai tour price 2026"]}
-    guidesLink="/thailand/chiang-mai/destination-guides"
+    guidesLink="/thailand/chiang-mai/destination-guides/"
     guidesLabel="Chiang Mai Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/chiang-mai/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/chiang-mai/destination-guides/#activity" }}
     cityHub={{ city: "Chiang Mai", thingsToDoLink: "/thailand/chiang-mai/things-to-do/", transfersLink: "/thailand/chiang-mai/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "If you're planning a cultural trip to Chiang Mai, visiting Wat Phra That Doi Suthep, Wat Chedi Luang and the hidden jungle sanctuary of Wat Pha Lat is a must — and the most cost-effective way is a single Chiang Mai city temple tour with hotel transfer that bundles all three." },

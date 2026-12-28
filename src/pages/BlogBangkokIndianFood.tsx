@@ -12,9 +12,9 @@ const BlogBangkokIndianFood = () => (
     readTime="10 min read"
     category="Indian Audience Blogs"
     keywords={["Indian restaurants Bangkok","vegetarian food Bangkok","Jain food Bangkok","South Indian Bangkok","Pure veg Bangkok"]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Indian Traveller Guides", link: "/thailand/bangkok/destination-guides#indian-audience" }}
+    subCategory={{ label: "Indian Traveller Guides", link: "/thailand/bangkok/destination-guides/#indian-audience" }}
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",

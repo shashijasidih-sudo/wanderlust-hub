@@ -13,9 +13,9 @@ const BlogBigBuddhaPhuketGuide = () => (
     readTime="9 min read"
     category="Activity Blogs"
     keywords={["big buddha phuket", "phuket free attractions", "nakkerd hill", "big buddha timings"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/phuket/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/phuket/destination-guides/#activity" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "Big Buddha Phuket — a 45-meter white marble statue on Nakkerd Hill — is one of Phuket's top free attractions, offering 360° island views and a peaceful spiritual atmosphere." },

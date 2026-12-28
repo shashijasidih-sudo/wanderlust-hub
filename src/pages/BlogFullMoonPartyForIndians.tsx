@@ -12,9 +12,9 @@ const Blog = () => (
     readTime="11 min read"
     category="Activity Blogs"
     keywords={["Full Moon Party for Indians","Koh Phangan Indian travelers","Full Moon Party cost India","Thailand party guide","Indian Full Moon Party tips"]}
-    guidesLink="/thailand/koh-samui/destination-guides"
+    guidesLink="/thailand/koh-samui/destination-guides/"
     guidesLabel="Koh Samui Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/koh-samui/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/koh-samui/destination-guides/#activity" }}
     cityHub={{ city: "Koh Samui", thingsToDoLink: "/thailand/koh-samui-activities/", transfersLink: "/thailand/koh-samui-activities/" }}
     sections={[
       { type: "paragraph", content: "The Full Moon Party in Thailand is one of the most famous nightlife experiences in the world — and for Indian travelers, it has become a must-do highlight in a Thailand trip. Held monthly at Haad Rin Beach in Koh Phangan, you'll need proper planning around costs, transfers, safety and cultural expectations." },

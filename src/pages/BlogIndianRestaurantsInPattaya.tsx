@@ -12,9 +12,9 @@ const BlogIndianRestaurantsInPattaya = () => (
     readTime="9 min read"
     category="Indian Audience Blogs"
     keywords={["Indian restaurants in Pattaya","best Indian food Pattaya","Jain food Pattaya","vegetarian Pattaya","Pattaya Indian thali"]}
-    guidesLink="/thailand/pattaya/destination-guides"
+    guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Indian Traveller Guides", link: "/thailand/pattaya/destination-guides#indian-audience" }}
+    subCategory={{ label: "Indian Traveller Guides", link: "/thailand/pattaya/destination-guides/#indian-audience" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",

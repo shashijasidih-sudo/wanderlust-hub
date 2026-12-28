@@ -20,9 +20,9 @@ const BlogTokyoCityTourGuide = () => (
       "tokyo one day itinerary",
       "tokyo travel guide india",
     ]}
-    guidesLink="/japan/destination-guides"
+    guidesLink="/japan/destination-guides/"
     guidesLabel="Japan Smart Guides"
-    subCategory={{ label: "Activities", link: "/japan/destination-guides#activity" }}
+    subCategory={{ label: "Activities", link: "/japan/destination-guides/#activity" }}
     sections={[
       { type: "paragraph", content: "A Tokyo city tour is a blend of futuristic innovation and deep-rooted tradition. From neon-lit streets to ancient temples, Tokyo offers endless experiences for travelers." },
 

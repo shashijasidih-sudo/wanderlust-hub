@@ -188,7 +188,7 @@ const BlogDubaiDesertSafariNewAttractions = () => (
       { type: "paragraph", content: "From dune bashing and camel rides to sunset photography, Bedouin culture and BBQ dinners, a desert safari gives you an experience that you cannot get from the city centre." },
       { type: "paragraph", content: "And with attractions such as ARTE MUSEUM, La Perle and expanded experiences around Hatta, there is always something new to add to your Dubai itinerary." },
       { type: "paragraph", content: "**Planning your Dubai holiday?**" },
-      { type: "paragraph", content: "Explore [Dubai activities](/dubai/), desert safaris and [Dubai airport transfers](/dubai-budget-airport-transfers/) with **Yellodae Trails** and build your trip around the experiences that suit your budget and travel style." },
+      { type: "paragraph", content: "Explore [Dubai activities](/dubai-activities/), desert safaris and [Dubai airport transfers](/dubai-budget-airport-transfers/) with **Yellodae Trails** and build your trip around the experiences that suit your budget and travel style." },
       { type: "cta-prominent", content: "Book your Dubai activities and transfers with Yellodae", link: "/dubai-activities/", linkText: "Explore Dubai Activities" },
     ]}
     relatedActivities={[

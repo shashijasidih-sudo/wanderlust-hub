@@ -12,9 +12,9 @@ const BlogPattayaTempleDressCode = () => (
     readTime="7 min read"
     category="Micro Guides"
     keywords={["Pattaya temple dress code","what to wear Pattaya temples","Big Buddha dress code","Sanctuary of Truth dress code","Thai temple dress"]}
-    guidesLink="/thailand/pattaya/destination-guides"
+    guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Micro Guides", link: "/thailand/pattaya/destination-guides#micro" }}
+    subCategory={{ label: "Micro Guides", link: "/thailand/pattaya/destination-guides/#micro" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",

@@ -1,3 +1,4 @@
+import { preferredInternalLink } from "@/lib/preferredInternalLink";
 import SafeImage from "@/components/SafeImage";
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
@@ -189,7 +190,7 @@ const SingaporeSmartGuides = () => {
                       key={blog.link + blog.title}
                       className="group cursor-pointer hover:shadow-card-hover transition-all overflow-hidden"
                     >
-                      <Link to={blog.link}>
+                      <Link to={preferredInternalLink(blog.link)}>
                         <div className="aspect-[16/10] overflow-hidden relative">
                           <SafeImage
                             src={blog.image}

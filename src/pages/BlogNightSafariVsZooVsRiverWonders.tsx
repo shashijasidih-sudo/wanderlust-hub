@@ -15,9 +15,9 @@ const Blog = () => (
     readTime="11 min read"
     category="Comparison Blogs"
     keywords={["night safari vs singapore zoo","singapore zoo vs river wonders","mandai wildlife reserve","best singapore wildlife park","singapore zoo or night safari"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Comparison Guides", link: "/singapore/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/singapore/destination-guides/#comparison" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "Singapore is home to some of the best wildlife attractions in the world — all clustered inside the Mandai Wildlife Reserve. Among them, three stand out: Night Safari, Singapore Zoo and River Wonders. All three focus on wildlife but offer completely different experiences. This 2026 comparison breaks down what each park is really like so you can decide which one — or all three — belong in your Singapore itinerary." },

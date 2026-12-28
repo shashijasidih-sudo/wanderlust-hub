@@ -12,9 +12,9 @@ const Blog = () => (
     readTime="10 min read"
     category="Activity Blogs"
     keywords={["Full Moon Party cost","Full Moon Party hidden costs","Thailand party budget","Koh Phangan budget 2026"]}
-    guidesLink="/thailand/koh-samui/destination-guides"
+    guidesLink="/thailand/koh-samui/destination-guides/"
     guidesLabel="Koh Samui Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/koh-samui/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/koh-samui/destination-guides/#activity" }}
     cityHub={{ city: "Koh Samui", thingsToDoLink: "/thailand/koh-samui-activities/", transfersLink: "/thailand/koh-samui-activities/" }}
     sections={[
       { type: "paragraph", content: "Most people think the Full Moon Party is dirt cheap. The entry fee is — but the real bill stacks up fast. Here are the hidden costs to plan for in 2026." },

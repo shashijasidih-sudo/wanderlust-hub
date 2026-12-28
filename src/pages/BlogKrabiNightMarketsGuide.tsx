@@ -13,9 +13,9 @@ const BlogKrabiNightMarketsGuide = () => (
     readTime="9 min read"
     category="Activity Blogs"
     keywords={["krabi night markets","krabi town weekend market","ao nang night market","krabi street food","krabi shopping"]}
-    guidesLink="/thailand/krabi/destination-guides"
+    guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/krabi/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/krabi/destination-guides/#activity" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Krabi isn't just about beaches and island tours — its night markets are where the destination truly comes alive after sunset. From sizzling street food and live music to budget shopping and local vibes, visiting a night market is one of the most authentic experiences in Krabi." },

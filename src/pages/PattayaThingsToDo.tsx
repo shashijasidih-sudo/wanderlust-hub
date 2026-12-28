@@ -552,27 +552,27 @@ const PattayaThingsToDo = () => {
             <h3 className="text-lg font-semibold">Top Pattaya Categories</h3>
             <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
               <li>
-                <Link to="/thailand/pattaya/things-to-do#city-tours-sightseeing" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
+                <Link to="/thailand/pattaya/things-to-do/#city-tours-sightseeing" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
                   City Tours & Sightseeing
                 </Link>
               </li>
               <li>
-                <Link to="/thailand/pattaya/things-to-do#beach-island-tours" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
+                <Link to="/thailand/pattaya/things-to-do/#beach-island-tours" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
                   Beach & Island Tours
                 </Link>
               </li>
               <li>
-                <Link to="/thailand/pattaya/things-to-do#floating-market-tours" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
+                <Link to="/thailand/pattaya/things-to-do/#floating-market-tours" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
                   Floating Market Tours
                 </Link>
               </li>
               <li>
-                <Link to="/thailand/pattaya/things-to-do#shows-cabaret" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
+                <Link to="/thailand/pattaya/things-to-do/#shows-cabaret" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
                   Shows & Cabaret
                 </Link>
               </li>
               <li>
-                <Link to="/thailand/pattaya/things-to-do#nightlife-adult-shows" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
+                <Link to="/thailand/pattaya/things-to-do/#nightlife-adult-shows" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">
                   Nightlife & Adult Shows
                 </Link>
               </li>

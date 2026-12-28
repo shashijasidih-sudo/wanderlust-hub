@@ -9,11 +9,11 @@ const LINK =
 // "Put Internal Links for: Singapore Airport Transfers, Gardens by the Bay,
 //  Night Safari, Universal Studios, Sentosa"
 const INTERNAL_LINK_BLOCK =
-  "Related reads: [Singapore Airport Transfers](/singapore/singapore-airport-pickup) · " +
-  "[Gardens by the Bay](/singapore/gardens-by-the-bay-tickets-and-transfers) · " +
-  "[Night Safari](/singapore/night-safari-singapore-tickets-and-transfers) · " +
+  "Related reads: [Singapore Airport Transfers](/singapore-budget-airport-transfers/singapore-airport-pickup/) · " +
+  "[Gardens by the Bay](/singapore-activities/gardens-by-the-bay-tickets-and-transfers/) · " +
+  "[Night Safari](/singapore-activities/night-safari-singapore-tickets-and-transfers/) · " +
   "[Universal Studios](/singapore-activities/universal-studios-singapore-tickets-and-transfers/) · " +
-  "[Sentosa](/singapore/sentosa-island).";
+  "[Sentosa](/singapore-activities/sentosa-island/).";
 
 const BlogMarinaBaySands12LocalExperiences = () => (
   <BlogArticleLayout
@@ -32,9 +32,9 @@ const BlogMarinaBaySands12LocalExperiences = () => (
       "singapore hidden gems 2026",
       "singapore itinerary local recommendations",
     ]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides/#activity" }}
     cityHub={{
       city: "Singapore",
       thingsToDoLink: "/singapore/things-to-do/",
@@ -43,14 +43,14 @@ const BlogMarinaBaySands12LocalExperiences = () => (
     bodyClassName="[&_p]:!text-black [&_li]:!text-black [&_li_span]:!text-black [&_td]:!text-black [&_th]:!text-black"
     sections={[
       { type: "paragraph", content: "\"You flew all the way to Singapore just to stand in the same queue as 5,000 other tourists?\"" },
-      { type: "paragraph", content: "That was the first thing our [Airport Transfer](/singapore/singapore-airport-pickup) driver asked after hearing our itinerary — well, he laughed actually." },
+      { type: "paragraph", content: "That was the first thing our [Airport Transfer](/singapore-budget-airport-transfers/singapore-airport-pickup/) driver asked after hearing our itinerary — well, he laughed actually." },
       { type: "paragraph", content: "We smiled awkwardly. Our plan looked exactly like everyone else's:" },
       { type: "list", items: [
-        "[Marina Bay Sands](/singapore/gardens-by-the-bay-tickets-and-transfers)",
+        "[Marina Bay Sands](/singapore-activities/gardens-by-the-bay-tickets-and-transfers/)",
         "Merlion",
-        "[Sentosa](/singapore/sentosa-island)",
-        "[Gardens by the Bay](/singapore/gardens-by-the-bay-tickets-and-transfers)",
-        "Jewel Changi / [Night Safari](/singapore/night-safari-singapore-tickets-and-transfers)",
+        "[Sentosa](/singapore-activities/sentosa-island/)",
+        "[Gardens by the Bay](/singapore-activities/gardens-by-the-bay-tickets-and-transfers/)",
+        "Jewel Changi / [Night Safari](/singapore-activities/night-safari-singapore-tickets-and-transfers/)",
       ]},
       { type: "paragraph", content: "He laughed. \"That's Singapore for Instagram. Let me show you Singapore for memories — to see Singapore the local way.\"" },
       { type: "paragraph", content: "That single conversation completely changed our trip." },
@@ -61,7 +61,7 @@ const BlogMarinaBaySands12LocalExperiences = () => (
 
       { type: "heading", content: "1. Watch the Singapore Skyline… From a Different Angle" },
       { type: "paragraph", content: "Everyone photographs Marina Bay Sands from the promenade. Locals prefer floating past it." },
-      { type: "paragraph", content: "A relaxing [Singapore River Cruise](/singapore/singapore-river-cruise-tickets-and-transfers) takes you through the city's transformation — from historic trading ports to futuristic skyscrapers — which is not every tourist's cup of tea." },
+      { type: "paragraph", content: "A relaxing [Singapore River Cruise](/singapore-activities/singapore-river-cruise-tickets-and-transfers/) takes you through the city's transformation — from historic trading ports to futuristic skyscrapers — which is not every tourist's cup of tea." },
       { type: "paragraph", content: "As your boat glides under old bridges and past colonial buildings, you'll see landmarks including:" },
       { type: "list", items: [
         "Marina Bay Sands",
@@ -76,12 +76,12 @@ const BlogMarinaBaySands12LocalExperiences = () => (
       { type: "paragraph", content: INTERNAL_LINK_BLOCK },
 
       { type: "heading", content: "2. Skip the Crowds at Sentosa's Beaches" },
-      { type: "paragraph", content: "Most tourists rush directly to [Universal Studios](/singapore-activities/universal-studios-singapore-tickets-and-transfers/). Locals know [Sentosa Island](/singapore/sentosa-island) has another side." },
+      { type: "paragraph", content: "Most tourists rush directly to [Universal Studios](/singapore-activities/universal-studios-singapore-tickets-and-transfers/). Locals know [Sentosa Island](/singapore-activities/sentosa-island/) has another side." },
       { type: "paragraph", content: "You can easily spend an evening at Siloso or Palawan Beach where beach bars, live music, cycling paths, and sunset walks replace queues and roller coasters." },
       { type: "paragraph", content: "The atmosphere feels surprisingly tropical — more like a beach town than one of Asia's busiest cities. Stay until night, when the beaches become calm and beautifully lit." },
 
       { type: "heading", content: "3. Experience the Magic of the Night Safari – Singapore After Dark" },
-      { type: "paragraph", content: "If there's one attraction that consistently surprises first-time visitors, it's the [Night Safari](/singapore/night-safari-singapore-tickets-and-transfers). While most zoos close before sunset, Singapore does the opposite. As darkness falls, the forest comes alive, giving you the chance to observe animals behaving much as they would in the wild." },
+      { type: "paragraph", content: "If there's one attraction that consistently surprises first-time visitors, it's the [Night Safari](/singapore-activities/night-safari-singapore-tickets-and-transfers/). While most zoos close before sunset, Singapore does the opposite. As darkness falls, the forest comes alive, giving you the chance to observe animals behaving much as they would in the wild." },
       { type: "paragraph", content: "Instead of seeing sleepy animals resting in the afternoon heat, you'll watch predators begin their nightly routines, deer grazing peacefully, and nocturnal creatures becoming active. The park recreates natural habitats using subtle lighting, making the experience feel more like a jungle expedition than a traditional zoo." },
       { type: "paragraph", content: "The highlight for many visitors is the guided tram ride, which travels through several geographical zones inspired by forests and grasslands from Asia and Africa. Along the way, you may spot Malayan tigers, Asian elephants, Indian rhinoceroses, lions, giraffes, and zebras roaming in spacious enclosures designed to resemble their natural environments." },
       { type: "paragraph", content: "If you're looking for a closer encounter, step off the tram and explore the walking trails. These paths take you through quieter sections of the park where you'll discover fascinating nocturnal animals such as fishing cats, civets, clouded leopards, flying foxes, and other elusive wildlife that are difficult to observe during the day." },
@@ -115,7 +115,7 @@ const BlogMarinaBaySands12LocalExperiences = () => (
       { type: "paragraph", content: INTERNAL_LINK_BLOCK },
 
       { type: "heading", content: "6. Step Into the Clouds at Gardens by the Bay's Cloud Forest" },
-      { type: "paragraph", content: "Most visitors head straight to the Supertree Grove, snap a few photos, and leave. But locals will tell you that the real masterpiece of [Gardens by the Bay](/singapore/gardens-by-the-bay-tickets-and-transfers) is hidden inside the Cloud Forest." },
+      { type: "paragraph", content: "Most visitors head straight to the Supertree Grove, snap a few photos, and leave. But locals will tell you that the real masterpiece of [Gardens by the Bay](/singapore-activities/gardens-by-the-bay-tickets-and-transfers/) is hidden inside the Cloud Forest." },
       { type: "paragraph", content: "The moment you walk through the entrance, you're greeted by one of the world's tallest indoor waterfalls, cascading nearly 35 metres (115 feet) from the top of a mist-covered mountain. The cool air is an instant relief from Singapore's tropical heat, and for a moment, it feels like you've stepped into a rainforest thousands of kilometres away." },
       { type: "paragraph", content: "The Cloud Forest is designed to recreate the cool, humid conditions found in tropical mountain regions. As you make your way up the mountain via elevators and winding aerial walkways, you'll pass through a fascinating collection of orchids, ferns, carnivorous plants, mosses, and rare high-altitude vegetation from around the world." },
       { type: "paragraph", content: "One of the highlights is the Cloud Walk, an elevated pathway that wraps around the mountain, offering breathtaking views of the waterfall from above. Higher up, the Treetop Walk lets you look down over the lush greenery while learning about the importance of cloud forests in regulating the Earth's climate." },
@@ -141,7 +141,7 @@ const BlogMarinaBaySands12LocalExperiences = () => (
       { type: "tip-box", content: "Best Time to Visit: Late afternoon into the evening for cooler weather and vibrant street life. Why locals love it: It's one of the few places where Singapore's history, culture, shopping, and food all come together in one walkable neighbourhood." },
 
       { type: "heading", content: "9. Soar Above the Harbour on the Singapore Cable Car" },
-      { type: "paragraph", content: "While most visitors head straight to [Sentosa](/singapore/sentosa-island) by road, locals often recommend arriving in style — by [Cable Car](/singapore/sentosa-cable-car-tickets-and-transfers)." },
+      { type: "paragraph", content: "While most visitors head straight to [Sentosa](/singapore-activities/sentosa-island/) by road, locals often recommend arriving in style — by [Cable Car](/singapore-activities/sentosa-cable-car-tickets-and-transfers/)." },
       { type: "paragraph", content: "The journey begins at Mount Faber, one of Singapore's oldest parks, before gliding high above the city skyline, lush greenery, cruise terminals, and the sparkling harbour. Within minutes, you'll enjoy panoramic views that are impossible to experience from the ground." },
       { type: "paragraph", content: "As your cabin crosses the water toward Sentosa Island, you'll spot luxury yachts, giant cruise ships, container ports, and the Southern Islands stretching into the distance. On a clear day, the views are breathtaking in every direction." },
       { type: "paragraph", content: "The experience becomes even more magical during golden hour, when the setting sun paints the skyline in shades of orange and pink before Singapore's skyscrapers begin to sparkle at night." },
@@ -164,12 +164,12 @@ const BlogMarinaBaySands12LocalExperiences = () => (
       { type: "paragraph", content: "Standing beneath the 40-metre waterfall as sunlight filters through the glass dome is an unforgettable experience. In the evening, the waterfall transforms into a synchronised light and sound show that attracts visitors from around the world." },
       { type: "paragraph", content: "Beyond the waterfall, Jewel features beautifully landscaped indoor gardens, walking trails, the Canopy Park, Mirror Maze, Hedge Maze, suspended nets, restaurants, cafés, and over 280 retail outlets." },
       { type: "paragraph", content: "Families can easily spend half a day exploring without ever feeling rushed. If you're arriving early or have a late-night departure, Jewel is the perfect place to begin or end your Singapore adventure." },
-      { type: "tip-box", content: "Best Time: Evening for the Rain Vortex light show. Travel Tip: If your flight allows, arrive three to four hours early to fully enjoy Jewel before check-in. Pair it with a pre-booked [Singapore Airport Transfer](/singapore/singapore-airport-pickup) so you never miss your flight." },
+      { type: "tip-box", content: "Best Time: Evening for the Rain Vortex light show. Travel Tip: If your flight allows, arrive three to four hours early to fully enjoy Jewel before check-in. Pair it with a pre-booked [Singapore Airport Transfer](/singapore-budget-airport-transfers/singapore-airport-pickup/) so you never miss your flight." },
 
       { type: "heading", content: "12. End Your Singapore Trip at a Rooftop Bar with Skyline Views" },
       { type: "paragraph", content: "You don't need to stay at Marina Bay Sands to enjoy spectacular views of Singapore's skyline." },
       { type: "paragraph", content: "The city is home to several rooftop bars and restaurants that offer equally impressive panoramas — often with a more relaxed atmosphere and fewer crowds." },
-      { type: "paragraph", content: "Imagine watching the sun disappear behind the skyscrapers as the city gradually lights up. The Marina Bay skyline reflects across the water, the [Singapore Flyer](/singapore/singapore-flyer-tickets-and-transfers) glows in the distance, and the Supertrees begin their nightly illumination. It's the perfect setting to reflect on your journey." },
+      { type: "paragraph", content: "Imagine watching the sun disappear behind the skyscrapers as the city gradually lights up. The Marina Bay skyline reflects across the water, the [Singapore Flyer](/singapore-activities/singapore-flyer-tickets-and-transfers/) glows in the distance, and the Supertrees begin their nightly illumination. It's the perfect setting to reflect on your journey." },
       { type: "paragraph", content: "Whether you choose a sophisticated cocktail lounge overlooking Marina Bay or a cozy rooftop terrace near Clarke Quay, the experience feels far more intimate than simply viewing the skyline from a crowded observation deck." },
       { type: "paragraph", content: "Many rooftop venues also feature live music, gourmet dining, and creative cocktails inspired by local flavours, making them ideal for couples, honeymooners, or anyone celebrating the final evening of their trip." },
       { type: "tip-box", content: "Best Time: Arrive around 6:30 PM to enjoy both sunset and Singapore's dazzling night skyline. Why locals recommend it: Instead of rushing from one attraction to another, this is a chance to slow down, soak in the atmosphere, and appreciate how beautifully Singapore transforms after dark." },
@@ -225,18 +225,18 @@ const BlogMarinaBaySands12LocalExperiences = () => (
       { type: "paragraph", content: "If you're short on time or budget, prioritise experiences rather than simply checking off famous landmarks." },
       { type: "paragraph", content: "⭐ Excellent Value:" },
       { type: "list", items: [
-        "[Night Safari](/singapore/night-safari-singapore-tickets-and-transfers)",
-        "[Gardens by the Bay](/singapore/gardens-by-the-bay-tickets-and-transfers) (Cloud Forest & Flower Dome)",
-        "[Singapore River Cruise](/singapore/singapore-river-cruise-tickets-and-transfers)",
+        "[Night Safari](/singapore-activities/night-safari-singapore-tickets-and-transfers/)",
+        "[Gardens by the Bay](/singapore-activities/gardens-by-the-bay-tickets-and-transfers/) (Cloud Forest & Flower Dome)",
+        "[Singapore River Cruise](/singapore-activities/singapore-river-cruise-tickets-and-transfers/)",
         "[Universal Studios Singapore](/singapore-activities/universal-studios-singapore-tickets-and-transfers/)",
-        "[Singapore Cable Car](/singapore/sentosa-cable-car-tickets-and-transfers)",
+        "[Singapore Cable Car](/singapore-activities/sentosa-cable-car-tickets-and-transfers/)",
       ]},
       { type: "paragraph", content: "⭐ Worth It for Families:" },
       { type: "list", items: [
         "S.E.A. Aquarium",
         "Bird Paradise",
-        "[Adventure Cove Waterpark](/singapore/adventure-cove-waterpark-tickets)",
-        "[Sentosa attractions](/singapore/sentosa-island)",
+        "[Adventure Cove Waterpark](/singapore-activities/adventure-cove-waterpark-tickets/)",
+        "[Sentosa attractions](/singapore-activities/sentosa-island/)",
       ]},
       { type: "paragraph", content: "⭐ Great Free Experiences: Merlion Park, Marina Bay Waterfront, Spectra Light & Water Show, Supertree Grove Light Show, Haji Lane, Chinatown, Clarke Quay, Southern Ridges." },
       { type: "tip-box", content: "Money-saving Tip: Don't spend your entire budget on expensive observation decks. Singapore's skyline is just as stunning from places like the waterfront promenade, Cable Car, or rooftop restaurants." },
@@ -255,16 +255,16 @@ const BlogMarinaBaySands12LocalExperiences = () => (
       { type: "paragraph", content: "MRT (Budget Option): The MRT connects Changi Airport with most parts of the city. It's clean, affordable, and ideal for solo travelers with light luggage." },
       { type: "paragraph", content: "Grab (Most Convenient): Grab is Singapore's most popular ride-hailing service. Fares are transparent, booking is easy through the app, and it's available 24/7." },
       { type: "paragraph", content: "Taxi: Official airport taxis are available around the clock. They're reliable but may cost slightly more than Grab during peak hours." },
-      { type: "paragraph", content: "[Private Airport Transfer](/singapore/singapore-airport-pickup) (Best for Families & Groups): If you're traveling with children, elderly family members, or multiple suitcases, a pre-booked private transfer offers the smoothest experience. Your driver will meet you at the arrivals hall, assist with luggage, and take you directly to your hotel — no waiting, no navigating public transport. For late arrivals, book a [Singapore Airport Night Pickup](/singapore/singapore-airport-night-pickup); departing? Reserve a [Singapore Airport Drop-off](/singapore/singapore-airport-dropoff) in advance." },
+      { type: "paragraph", content: "[Private Airport Transfer](/singapore-budget-airport-transfers/singapore-airport-pickup/) (Best for Families & Groups): If you're traveling with children, elderly family members, or multiple suitcases, a pre-booked private transfer offers the smoothest experience. Your driver will meet you at the arrivals hall, assist with luggage, and take you directly to your hotel — no waiting, no navigating public transport. For late arrivals, book a [Singapore Airport Night Pickup](/singapore-budget-airport-transfers/singapore-airport-night-pickup/); departing? Reserve a [Singapore Airport Drop-off](/singapore-budget-airport-transfers/singapore-airport-dropoff/) in advance." },
       { type: "paragraph", content: "Our Recommendation: For Indian families and first-time visitors, a private airport transfer provides the most comfortable and stress-free start to your Singapore holiday." },
 
       { type: "subheading", content: "7. Which Combo Tickets Save the Most Money?" },
       { type: "paragraph", content: "Buying attractions individually can quickly increase your travel budget. Combo tickets are one of the easiest ways to save while also avoiding multiple bookings." },
-      { type: "paragraph", content: "🎟️ Sentosa Adventure Combo: [Singapore Cable Car](/singapore/sentosa-cable-car-tickets-and-transfers), [Wings of Time](/singapore/wings-of-time-show-sentosa-tickets), [SkyHelix Sentosa](/singapore/skyhelix-sentosa-tickets), Madame Tussauds (optional)." },
-      { type: "paragraph", content: "🎟️ Wildlife Parks Combo: [Night Safari](/singapore/night-safari-singapore-tickets-and-transfers), [Singapore Zoo](/singapore/singapore-zoo-tickets), [River Wonders](/singapore/river-wonders-singapore-tickets), Bird Paradise. Perfect for families spending a full day exploring Mandai Wildlife Reserve." },
-      { type: "paragraph", content: "🎟️ Gardens & Skyline Combo: [Gardens by the Bay](/singapore/gardens-by-the-bay-tickets-and-transfers), Marina Bay Observation Deck, [Singapore Flyer](/singapore/singapore-flyer-tickets-and-transfers). Ideal for first-time visitors who want to experience Singapore's iconic skyline." },
+      { type: "paragraph", content: "🎟️ Sentosa Adventure Combo: [Singapore Cable Car](/singapore-activities/sentosa-cable-car-tickets-and-transfers/), [Wings of Time](/singapore-activities/wings-of-time-show-sentosa-tickets/), [SkyHelix Sentosa](/singapore-activities/skyhelix-sentosa-tickets/), Madame Tussauds (optional)." },
+      { type: "paragraph", content: "🎟️ Wildlife Parks Combo: [Night Safari](/singapore-activities/night-safari-singapore-tickets-and-transfers/), [Singapore Zoo](/singapore-activities/singapore-zoo-tickets/), [River Wonders](/singapore-activities/river-wonders-singapore-tickets/), Bird Paradise. Perfect for families spending a full day exploring Mandai Wildlife Reserve." },
+      { type: "paragraph", content: "🎟️ Gardens & Skyline Combo: [Gardens by the Bay](/singapore-activities/gardens-by-the-bay-tickets-and-transfers/), Marina Bay Observation Deck, [Singapore Flyer](/singapore-activities/singapore-flyer-tickets-and-transfers/). Ideal for first-time visitors who want to experience Singapore's iconic skyline." },
       { type: "paragraph", content: "🎟️ Universal Studios + Transfers: Many travel providers bundle [Universal Studios](/singapore-activities/universal-studios-singapore-tickets-and-transfers/) tickets with hotel or airport transfers, making the day more convenient and often more economical." },
-      { type: "paragraph", content: "🎟️ City Explorer Packages combining: [Singapore River Cruise](/singapore/singapore-river-cruise-tickets-and-transfers), [City Tour](/singapore/singapore-city-tour), [Gardens by the Bay](/singapore/gardens-by-the-bay-tickets-and-transfers), [Airport Transfers](/singapore/singapore-airport-pickup). These bundles often cost significantly less than purchasing each activity separately." },
+      { type: "paragraph", content: "🎟️ City Explorer Packages combining: [Singapore River Cruise](/singapore-activities/singapore-river-cruise-tickets-and-transfers/), [City Tour](/singapore-activities/singapore-city-tour/), [Gardens by the Bay](/singapore-activities/gardens-by-the-bay-tickets-and-transfers/), [Airport Transfers](/singapore-budget-airport-transfers/singapore-airport-pickup/). These bundles often cost significantly less than purchasing each activity separately." },
       { type: "tip-box", content: "Pro Tip: Before booking, compare individual prices with combo packages. If you're planning to visit three or more paid attractions, combo tickets usually provide the best overall value." },
 
       { type: "heading", content: "Final Travel Tip" },

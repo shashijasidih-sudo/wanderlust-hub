@@ -15,7 +15,7 @@ const BlogPhuketTripFromIndia = () => (
     keywords={["phuket trip from india", "phuket visa for indians", "phuket budget india", "phuket flights from india", "phuket itinerary india"]}
     guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "For Indian Travelers", link: "/thailand/phuket/destination-guides#indian-audience" }}
+    subCategory={{ label: "For Indian Travelers", link: "/thailand/phuket/destination-guides/#indian-audience" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "Planning your first international trip from India? Phuket is one of the easiest, most affordable and exciting destinations you can pick. With visa-on-arrival, direct flights from major Indian cities, plenty of Indian food and budget-friendly packages, it's the top international choice for Indian travelers in 2026." },
@@ -114,7 +114,7 @@ const BlogPhuketTripFromIndia = () => (
     ]}
     relatedActivities={[
       { title: "Phi Phi Island by Speedboat", link: "/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/" },
-      { title: "James Bond Island Tour", link: "/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer/" },
+      { title: "James Bond Island Tour", link: "/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/" },
       { title: "Phuket City Tour", link: "/thailand/phuket-activities/phuket-city-tour-with-tiger-kingdom-phuket-tickets-with-transfer/" },
     ]}
     relatedLinks={[

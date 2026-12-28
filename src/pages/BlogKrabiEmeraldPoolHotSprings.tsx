@@ -13,9 +13,9 @@ const BlogKrabiEmeraldPoolHotSprings = () => (
     readTime="9 min read"
     category="Activity Blogs"
     keywords={["krabi emerald pool","krabi hot springs","khao phra bang khram","krabi jungle tour","tiger cave temple"]}
-    guidesLink="/thailand/krabi/destination-guides"
+    guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/krabi/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/krabi/destination-guides/#activity" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Looking to explore beyond Krabi's beaches and islands? The Emerald Pool and Hot Springs offer a refreshing inland escape into lush rainforest landscapes. Located within Khao Phra Bang Khram Nature Reserve, this experience combines natural mineral pools, jungle walks and therapeutic hot springs — all in one day." },

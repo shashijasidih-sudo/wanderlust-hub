@@ -12,9 +12,9 @@ const BlogBangkokAirportRail = () => (
     readTime="10 min read"
     category="Transfer Blogs"
     keywords={["Bangkok airport rail link","ARL Bangkok","Suvarnabhumi train to city","Phaya Thai airport train","Bangkok cheapest airport transfer"]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Transfer Guides", link: "/thailand/bangkok/destination-guides#transfer" }}
+    subCategory={{ label: "Transfer Guides", link: "/thailand/bangkok/destination-guides/#transfer" }}
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",

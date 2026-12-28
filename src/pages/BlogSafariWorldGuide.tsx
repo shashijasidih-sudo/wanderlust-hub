@@ -20,9 +20,9 @@ const BlogSafariWorldGuide = () => (
       "safari world giraffe feeding deck",
       "safari world bangkok with hotel transfer",
     ]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/bangkok/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/bangkok/destination-guides/#activity" }}
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",

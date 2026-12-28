@@ -1,3 +1,4 @@
+import { preferredInternalLink } from "@/lib/preferredInternalLink";
 import { phuketBlogs } from "./phuketDestinationGuides";
 import { japanBlogs } from "./japanDestinationGuides";
 import { krabiBlogs } from "./krabiDestinationGuides";
@@ -43,7 +44,7 @@ const pickN = <T>(arr: T[], n: number, seed: string): T[] => {
 
 const toLink = (b: { title: string; link: string; image?: string }): InternalLink => ({
   title: b.title,
-  link: b.link,
+  link: preferredInternalLink(b.link),
   image: b.image,
 });
 

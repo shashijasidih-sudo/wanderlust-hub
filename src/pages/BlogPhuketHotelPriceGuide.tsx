@@ -21,7 +21,7 @@ const BlogPhuketHotelPriceGuide = () => (
     ]}
     guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Price & Cost Guides", link: "/thailand/phuket/destination-guides#price-cost" }}
+    subCategory={{ label: "Price & Cost Guides", link: "/thailand/phuket/destination-guides/#price-cost" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "Phuket hotel prices vary wildly by area, season and star rating. This 2026 guide breaks down the real INR cost so you can pick the right neighbourhood without overpaying." },

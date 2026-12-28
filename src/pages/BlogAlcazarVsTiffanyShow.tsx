@@ -20,14 +20,14 @@ const BlogAlcazarVsTiffanyShow = () => (
     ]}
     guidesLink="/thailand/pattaya/destination-guides/"
     guidesLabel="Pattaya Destination Guides"
-    subCategory={{ label: "Comparison Guides", link: "/thailand/pattaya/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/thailand/pattaya/destination-guides/#comparison" }}
     cityHub={{
       city: "Pattaya",
       thingsToDoLink: "/thailand/pattaya/things-to-do/",
       transfersLink: "/thailand/pattaya-transfers/",
     }}
     comparisonItems={[
-      { name: "Alcazar Cabaret Show", link: "/thailand/pattaya/alcazar-cabaret-show-with-transfer/" },
+      { name: "Alcazar Cabaret Show", link: "/thailand/pattaya-activities/alcazar-cabaret-show-with-transfer/" },
       { name: "Tiffany Show Pattaya", link: "/thailand/pattaya/destination-guides/activity/tiffany-show-pattaya-review/" },
     ]}
     relatedActivities={[
@@ -105,7 +105,7 @@ const BlogAlcazarVsTiffanyShow = () => (
       { type: "paragraph", content: "Not necessary — both shows are similar in concept and you'll get diminishing returns watching both on the same trip. Pick one based on your budget and vibe." },
       { type: "heading", content: "Final Verdict" },
       { type: "paragraph", content: "For most travelers → Alcazar Show. For premium experience seekers → Tiffany Show. Both are excellent — there's no wrong choice, only a question of price vs polish." },
-      { type: "cta", content: "Book your Pattaya cabaret show", link: "/thailand/pattaya/alcazar-cabaret-show-with-transfer/", linkText: "View Tickets" },
+      { type: "cta", content: "Book your Pattaya cabaret show", link: "/thailand/pattaya-activities/alcazar-cabaret-show-with-transfer/", linkText: "View Tickets" },
     ]}
     relatedLinks={[
       { title: "Pattaya 3 Days Itinerary 2026", link: "/thailand/pattaya/destination-guides/itinerary/pattaya-3-days-itinerary/" },

@@ -13,9 +13,9 @@ const BlogHongIslandTourKrabi = () => (
     readTime="10 min read"
     category="Activity Blogs"
     keywords={["hong island tour krabi","koh hong","hong lagoon krabi","krabi island tour","best lagoon thailand"]}
-    guidesLink="/thailand/krabi/destination-guides"
+    guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/krabi/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/krabi/destination-guides/#activity" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Looking for a quieter, more pristine alternative to the crowded Phi Phi Islands? The Hong Island Tour in Krabi is your answer. Known for its emerald lagoon, towering limestone cliffs and crystal-clear waters, Hong Island offers a more relaxed yet equally stunning island-hopping experience. In 2026, with stricter environmental regulations, it's one of the cleanest and most well-preserved destinations in Thailand." },

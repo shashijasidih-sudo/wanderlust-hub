@@ -15,7 +15,7 @@ const BlogKrabi4DaysItinerary = () => (
     keywords={["4 days krabi itinerary","krabi 4 day plan","krabi itinerary indian travelers","krabi trip plan 2026","ao nang itinerary"]}
     guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/thailand/krabi/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/thailand/krabi/destination-guides/#itinerary" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Planning a short trip to Krabi and wondering how to cover everything in just 4 days? Krabi packs island hopping, beaches, adventure and relaxation. With the right plan you can experience the best of Krabi without feeling rushed. This 4-day Krabi itinerary is designed for Indian travelers and covers top attractions, optimal route planning and smart tips." },

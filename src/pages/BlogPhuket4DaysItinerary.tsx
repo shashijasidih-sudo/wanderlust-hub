@@ -13,9 +13,9 @@ const BlogPhuket4DaysItinerary = () => (
     readTime="10 min read"
     category="Itinerary Blogs"
     keywords={["4 days phuket itinerary","phuket 4 day plan","phuket itinerary indian travelers","phi phi city tour 4 days","phuket trip plan 2026"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/thailand/phuket/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/thailand/phuket/destination-guides/#itinerary" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "Planning a 4-day Phuket trip and wondering how to cover everything? Phuket packs island tours, cultural sights, adventure activities, beaches and nightlife — but with limited time, most Indian travelers struggle to balance it all. This itinerary gives you the perfect mix of adventure, sightseeing and relaxation for first-time visitors and couples." },

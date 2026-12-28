@@ -13,9 +13,9 @@ const BlogPhuketCityVsIslandTour = () => (
     readTime="9 min read"
     category="Comparison Blogs"
     keywords={["phuket city tour vs island tour", "big buddha phuket", "phuket sightseeing", "phuket half day tour"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Comparison Guides", link: "/thailand/phuket/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/thailand/phuket/destination-guides/#comparison" }}
     comparisonItems={[{ name: "Phuket City Tour" }, { name: "Phuket Island Tour" }]}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[

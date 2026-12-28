@@ -12,9 +12,9 @@ const BlogBangkokVisaForIndians = () => (
     readTime="10 min read"
     category="Indian Audience Blogs"
     keywords={["Thailand visa for Indians","Bangkok visa India","Thailand e-visa","Thailand visa on arrival","Thailand visa free Indians"]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Indian Traveller Guides", link: "/thailand/bangkok/destination-guides#indian-audience" }}
+    subCategory={{ label: "Indian Traveller Guides", link: "/thailand/bangkok/destination-guides/#indian-audience" }}
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",

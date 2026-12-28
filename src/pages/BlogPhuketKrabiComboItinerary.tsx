@@ -13,9 +13,9 @@ const BlogPhuketKrabiComboItinerary = () => (
     readTime="11 min read"
     category="Itinerary Blogs"
     keywords={["phuket krabi combo itinerary","phuket krabi 7 days","southern thailand itinerary","phuket krabi plan indian travelers","phuket to krabi trip"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/thailand/phuket/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/thailand/phuket/destination-guides/#itinerary" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "Combining Phuket and Krabi isn't just popular — it's the smartest way to experience southern Thailand in one trip. Phuket = activities, nightlife and organised tours. Krabi = scenic beauty, peaceful beaches and relaxation. Choose only one and you miss half the experience." },

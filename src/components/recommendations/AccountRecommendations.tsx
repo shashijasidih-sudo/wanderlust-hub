@@ -1,3 +1,4 @@
+import { preferredInternalLink } from "@/lib/preferredInternalLink";
 import { Link } from "react-router-dom";
 import SafeImage from "@/components/SafeImage";
 import RecoSection from "./RecoSection";
@@ -88,7 +89,7 @@ const ACTIVITIES_TRANSFERS: ExploreCard[] = [
 
 const InternalCard = ({ item }: { item: GuideCard }) => (
   <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-border bg-card shadow-sm transition hover:shadow-md">
-    <Link to={item.link} className="block aspect-[4/3] overflow-hidden bg-muted">
+    <Link to={preferredInternalLink(item.link)} className="block aspect-[4/3] overflow-hidden bg-muted">
       <SafeImage
         src={item.image}
         alt={item.title}
@@ -97,7 +98,7 @@ const InternalCard = ({ item }: { item: GuideCard }) => (
     </Link>
     <div className="flex flex-1 flex-col gap-1.5 p-3">
       <h3 className="line-clamp-2 text-sm font-semibold leading-snug md:text-base">
-        <Link to={item.link} className="hover:text-primary">
+        <Link to={preferredInternalLink(item.link)} className="hover:text-primary">
           {item.title}
         </Link>
       </h3>

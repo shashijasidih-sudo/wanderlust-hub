@@ -13,9 +13,9 @@ const BlogPhuketCityTourGuide = () => (
     readTime="9 min read"
     category="Activity Blogs"
     keywords={["phuket city tour", "wat chalong", "phuket old town", "karon viewpoint", "big buddha city tour"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/phuket/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/phuket/destination-guides/#activity" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "A Phuket City Tour is the easiest way to cover Big Buddha, Wat Chalong, Karon Viewpoint and Old Town in one stress-free half-day — perfect when you want a break from beaches and boats." },

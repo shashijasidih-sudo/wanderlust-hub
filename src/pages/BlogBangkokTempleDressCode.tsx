@@ -12,9 +12,9 @@ const BlogBangkokTempleDressCode = () => (
     readTime="10 min read"
     category="Micro Blogs"
     keywords={["Bangkok temple dress code","Grand Palace dress code","What to wear Bangkok temple","Wat Arun dress code","Bangkok temple clothing"]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Quick Tips & Micro Guides", link: "/thailand/bangkok/destination-guides#micro" }}
+    subCategory={{ label: "Quick Tips & Micro Guides", link: "/thailand/bangkok/destination-guides/#micro" }}
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",

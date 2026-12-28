@@ -15,9 +15,9 @@ const Blog = () => (
     readTime="11 min read"
     category="Comparison Blogs"
     keywords={["universal studios vs adventure cove","uss vs adventure cove","singapore sentosa parks comparison","best theme park singapore","adventure cove worth it"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Comparison Guides", link: "/singapore/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/singapore/destination-guides/#comparison" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "Sentosa Island is Singapore's entertainment hub, and two of its biggest attractions — Universal Studios Singapore (USS) and Adventure Cove Waterpark — often leave travelers confused about which one to pick. Both are world-class, but they serve completely different vibes. This 2026 guide compares them side-by-side so Indian travelers can plan smart based on style, budget and time." },

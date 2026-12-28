@@ -13,9 +13,9 @@ const BlogPhuketLuxuryItinerary = () => (
     readTime="11 min read"
     category="Itinerary Blogs"
     keywords={["phuket luxury itinerary","phuket premium plan","phuket private yacht itinerary","phuket luxury resort plan","phuket 6 days luxury"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/thailand/phuket/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/thailand/phuket/destination-guides/#itinerary" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "If you're done with crowded group tours and want Phuket on premium mode, this 5–6 day luxury itinerary gives you private experiences, beach clubs, sunset yachts and signature dining — without spending on things that don't matter." },

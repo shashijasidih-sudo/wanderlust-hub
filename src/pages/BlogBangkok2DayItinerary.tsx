@@ -12,9 +12,9 @@ const BlogBangkok2DayItinerary = () => (
     readTime="10 min read"
     category="Itinerary Blogs"
     keywords={["Bangkok 2 day itinerary","Bangkok weekend trip","Bangkok short trip","Bangkok 48 hours","Bangkok travel plan"]}
-    guidesLink="/thailand/bangkok/destination-guides"
+    guidesLink="/thailand/bangkok/destination-guides/"
     guidesLabel="Bangkok Destination Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/thailand/bangkok/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/thailand/bangkok/destination-guides/#itinerary" }}
     cityHub={{
       city: "Bangkok",
       thingsToDoLink: "/thailand/bangkok/things-to-do/",

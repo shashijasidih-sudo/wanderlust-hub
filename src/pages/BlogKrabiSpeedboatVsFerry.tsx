@@ -15,7 +15,7 @@ const Blog = () => (
     keywords={["krabi speedboat vs ferry","krabi ferry","krabi speedboat","krabi to phi phi speedboat","krabi island transfer"]}
     guidesLink="/thailand/krabi/destination-guides/"
     guidesLabel="Krabi Destination Guides"
-    subCategory={{ label: "Transfer Blogs", link: "/thailand/krabi/destination-guides#transfer" }}
+    subCategory={{ label: "Transfer Blogs", link: "/thailand/krabi/destination-guides/#transfer" }}
     cityHub={{ city: "Krabi", thingsToDoLink: "/thailand/krabi/things-to-do/", transfersLink: "/thailand/krabi/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "When traveling between islands in Krabi, one question always comes up — speedboat or ferry, which one should you choose? This decision affects your travel time, comfort, cost and overall experience. Here's the honest 2026 verdict — speedboat is faster, ferry is more comfortable. This guide breaks down both so you can pick the right transfer for Phi Phi, Hong Island and other Krabi day tours." },

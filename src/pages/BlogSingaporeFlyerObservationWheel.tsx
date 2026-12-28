@@ -15,9 +15,9 @@ const BlogSingaporeFlyerObservationWheel = () => (
     readTime="8 min read"
     category="Activity Blogs"
     keywords={["singapore flyer","observation wheel singapore","marina bay flyer","singapore flyer tickets","singapore sunset views"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides/#activity" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "Rising 165 metres above Marina Bay, the Singapore Flyer is one of the largest observation wheels in the world. Its fully enclosed, air-conditioned glass capsules offer a slow, smooth 30-minute rotation with uninterrupted 360° views of Singapore's skyline — and even Malaysia and Indonesia on a clear day." },

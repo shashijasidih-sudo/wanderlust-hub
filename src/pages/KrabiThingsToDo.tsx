@@ -427,11 +427,11 @@ const KrabiThingsToDo = () => {
           <div className="rounded-xl border border-border bg-card p-6">
             <h3 className="text-lg font-semibold">Top Krabi Categories</h3>
             <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-              <li><Link to="/thailand/krabi/things-to-do#4-islands-day-tours" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">4 Islands & Day Tours</Link></li>
-              <li><Link to="/thailand/krabi/things-to-do#hong-islands-tours" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Hong Islands Tours</Link></li>
-              <li><Link to="/thailand/krabi/things-to-do#7-islands-sunset-tours" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">7 Islands Sunset Tours</Link></li>
-              <li><Link to="/thailand/krabi/things-to-do#phi-phi-james-bond-from-krabi" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Phi Phi & James Bond Tours</Link></li>
-              <li><Link to="/thailand/krabi/things-to-do#nature-adventure" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Nature & Adventure</Link></li>
+              <li><Link to="/thailand/krabi/things-to-do/#4-islands-day-tours" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">4 Islands & Day Tours</Link></li>
+              <li><Link to="/thailand/krabi/things-to-do/#hong-islands-tours" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Hong Islands Tours</Link></li>
+              <li><Link to="/thailand/krabi/things-to-do/#7-islands-sunset-tours" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">7 Islands Sunset Tours</Link></li>
+              <li><Link to="/thailand/krabi/things-to-do/#phi-phi-james-bond-from-krabi" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Phi Phi & James Bond Tours</Link></li>
+              <li><Link to="/thailand/krabi/things-to-do/#nature-adventure" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Nature & Adventure</Link></li>
               <li><Link to="/thailand/krabi-airport-transfers/" className="block rounded-md border border-border bg-background px-3 py-2 text-sm hover:border-primary hover:text-primary">Krabi Airport & City Transfers</Link></li>
             </ul>
           </div>

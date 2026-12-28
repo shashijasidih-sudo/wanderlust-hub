@@ -15,7 +15,7 @@ const BlogPhuketHoneymoonForIndianCouples = () => (
     keywords={["phuket honeymoon for indians", "phuket honeymoon activities", "khao lak honeymoon", "koh samui honeymoon", "thailand honeymoon from india", "phuket honeymoon itinerary"]}
     guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "For Indian Travelers", link: "/thailand/phuket/destination-guides#indian-audience" }}
+    subCategory={{ label: "For Indian Travelers", link: "/thailand/phuket/destination-guides/#indian-audience" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     bodyClassName="text-black"
     sections={[
@@ -69,7 +69,7 @@ const BlogPhuketHoneymoonForIndianCouples = () => (
       { type: "paragraph", content: "Phang Nga Bay is known for its spectacular rock formations rising vertically from the sea, and the Tourism Authority of Thailand specifically recommends sea kayaking through the area's caves and islands. The TAT itinerary for Phang Nga includes:" },
       { type: "list", items: ["Ko Tapu — James Bond Island", "Ko Phing Kan", "Tham Lot", "Ko Panyi", "Phang Nga Bay"] },
       { type: "paragraph", content: "Why it's great for honeymooners — This is the type of experience where the journey becomes part of the memory. You sit together on the boat. The limestone cliffs surround you. You explore caves or canoe through calm waters. And suddenly, your honeymoon feels like an adventure rather than just a resort holiday." },
-      { type: "cta", content: "Add James Bond Island & Phang Nga Bay to your honeymoon", link: "/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer/", linkText: "View James Bond Island Tour" },
+      { type: "cta", content: "Add James Bond Island & Phang Nga Bay to your honeymoon", link: "/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/", linkText: "View James Bond Island Tour" },
 
       { type: "subheading", content: "4. Enjoy a Phuket City & Cultural Tour" },
       { type: "paragraph", content: "Your Phuket honeymoon shouldn't be only beaches. Spend at least half a day exploring the island's cultural side. A Phuket sightseeing route can include Phuket Old Town." },
@@ -407,7 +407,7 @@ const BlogPhuketHoneymoonForIndianCouples = () => (
     ]}
     relatedActivities={[
       { title: "Phi Phi Island by Speedboat", link: "/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/" },
-      { title: "James Bond Island Tour", link: "/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer/" },
+      { title: "James Bond Island Tour", link: "/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/" },
       { title: "Phuket Airport Transfers", link: "/thailand/phuket-airport-transfers/" },
     ]}
     relatedLinks={[

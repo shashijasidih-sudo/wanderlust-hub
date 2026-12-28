@@ -15,7 +15,7 @@ const BlogPhiPhiTourForIndians = () => (
     keywords={["phi phi island for indians", "phi phi tour cost india", "phi phi vegetarian food", "phi phi speedboat vs big boat", "phuket phi phi tour"]}
     guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "For Indian Travelers", link: "/thailand/phuket/destination-guides#indian-audience" }}
+    subCategory={{ label: "For Indian Travelers", link: "/thailand/phuket/destination-guides/#indian-audience" }}
     cityHub={{ city: "Phuket", thingsToDoLink: "/thailand/phuket/things-to-do/", transfersLink: "/thailand/phuket/transfers/" }}
     sections={[
       { type: "paragraph", content: "A trip to Phuket is incomplete without Phi Phi — turquoise water, limestone cliffs and postcard beaches. But Indian travelers usually have specific questions: vegetarian food? cost? speedboat or big boat? safe for families? This 2026 guide answers all of it." },
@@ -95,7 +95,7 @@ const BlogPhiPhiTourForIndians = () => (
     relatedActivities={[
       { title: "Phi Phi Island by Speedboat", link: "/thailand/phuket-activities/phi-phi-island-premium-speedboat-tour-with-transfer/" },
       { title: "Phi Phi Island by Big Boat", link: "/thailand/phuket-activities/phi-phi-island-big-boat-tour-with-transfer/" },
-      { title: "James Bond Island Tour", link: "/thailand/phuket/james-bond-island-speed-boat-tour-with-transfer/" },
+      { title: "James Bond Island Tour", link: "/thailand/phuket-activities/james-bond-island-speed-boat-tour-with-transfer/" },
     ]}
     relatedLinks={[
       { title: "Best Phi Phi Island Tours from Phuket", link: "/thailand/phuket/destination-guides/activity/best-phi-phi-island-tours/" },

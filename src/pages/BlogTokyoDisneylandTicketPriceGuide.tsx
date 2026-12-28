@@ -20,9 +20,9 @@ const BlogTokyoDisneylandTicketPriceGuide = () => (
       "tokyo disneyland for indians",
       "tokyo theme park budget",
     ]}
-    guidesLink="/japan/destination-guides"
+    guidesLink="/japan/destination-guides/"
     guidesLabel="Japan Smart Guides"
-    subCategory={{ label: "Price & Cost", link: "/japan/destination-guides#price-cost" }}
+    subCategory={{ label: "Price & Cost", link: "/japan/destination-guides/#price-cost" }}
     sections={[
       { type: "paragraph", content: "A visit to Tokyo Disneyland is on every Japan bucket list — but ticket prices vary widely by day, season and pass type. This 2026 guide breaks down the latest Tokyo Disneyland and DisneySea ticket prices in INR, explains the offers worth booking, and shows where Indian travelers can save the most." },
 

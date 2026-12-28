@@ -13,9 +13,9 @@ const BlogPhuketDolphinVsSafariWorld = () => (
     readTime="8 min read"
     category="Comparison Blogs"
     keywords={["dolphin show vs safari world", "phuket dolphin show", "safari world bangkok", "thailand family attractions"]}
-    guidesLink="/thailand/phuket/destination-guides"
+    guidesLink="/thailand/phuket/destination-guides/"
     guidesLabel="Phuket Destination Guides"
-    subCategory={{ label: "Comparison Guides", link: "/thailand/phuket/destination-guides#comparison" }}
+    subCategory={{ label: "Comparison Guides", link: "/thailand/phuket/destination-guides/#comparison" }}
     comparisonItems={[
       { name: "Phuket Dolphin Show", link: "/thailand/phuket-activities/dolphin-show-phuket-with-transfer/" },
       { name: "Safari World Bangkok", link: "/thailand/bangkok-activities/safari-world/" },

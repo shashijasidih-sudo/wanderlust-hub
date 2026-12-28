@@ -15,9 +15,9 @@ const BlogNightSafariSingaporeGuide = () => (
     readTime="10 min read"
     category="Activity Blogs"
     keywords={["night safari singapore","mandai night safari","singapore nocturnal zoo","creatures of the night show","singapore wildlife tour"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides/#activity" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "Night Safari Singapore is the world's first nocturnal zoo and one of the most unique wildlife experiences anywhere in Asia. Located in the Mandai Wildlife Reserve, it lets you observe over 900 animals in carefully recreated natural habitats lit by soft moonlight — without disturbing their behaviour." },

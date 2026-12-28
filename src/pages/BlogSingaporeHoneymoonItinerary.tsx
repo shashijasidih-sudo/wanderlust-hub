@@ -13,9 +13,9 @@ const BlogSingaporeHoneymoonItinerary = () => (
     readTime="11 min read"
     category="Itinerary Blogs"
     keywords={["singapore honeymoon itinerary","singapore honeymoon package","singapore for couples","romantic singapore plan","singapore honeymoon from india"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Itinerary Guides", link: "/singapore/destination-guides#itinerary" }}
+    subCategory={{ label: "Itinerary Guides", link: "/singapore/destination-guides/#itinerary" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/", transfersLink: "/singapore-budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "Looking for a stylish, romantic getaway? This 5-day Singapore honeymoon itinerary is designed for Indian couples who want a mix of skyline glamour, Sentosa island time, sunset views and intimate dining — without the chaos of a packed family plan." },

@@ -12,9 +12,9 @@ const Blog = () => (
     readTime="10 min read"
     category="Activity Blogs"
     keywords={["Chiang Rai day trip","Golden Triangle","White Temple","Blue Temple","Long Neck tribe","Chiang Mai day trips"]}
-    guidesLink="/thailand/chiang-mai/destination-guides"
+    guidesLink="/thailand/chiang-mai/destination-guides/"
     guidesLabel="Chiang Mai Destination Guides"
-    subCategory={{ label: "Activity Guides", link: "/thailand/chiang-mai/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/thailand/chiang-mai/destination-guides/#activity" }}
     cityHub={{ city: "Chiang Mai", thingsToDoLink: "/thailand/chiang-mai/things-to-do/", transfersLink: "/thailand/chiang-mai/budget-airport-transfers/" }}
     sections={[
       { type: "paragraph", content: "A day trip to Chiang Rai is one of the most rewarding excursions from Chiang Mai. In a single day you'll see the iconic Golden Triangle, the surreal White and Blue Temples, and the Long Neck Karen tribe village — best done as a full-day Chiang Rai & Golden Triangle tour with hotel pickup so you don't waste hours on logistics." },

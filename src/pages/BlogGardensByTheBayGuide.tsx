@@ -15,9 +15,9 @@ const BlogGardensByTheBayGuide = () => (
     readTime="10 min read"
     category="Activity Blogs"
     keywords={["gardens by the bay","supertree grove","cloud forest singapore","flower dome","garden rhapsody light show"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides#activity" }}
+    subCategory={{ label: "Activity Guides", link: "/singapore/destination-guides/#activity" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "Spanning over 100 hectares near Marina Bay, Gardens by the Bay blends cutting-edge technology with environmental sustainability — themed gardens, climate-controlled conservatories, towering Supertrees and immersive light shows. It's one of the most iconic and rewarding attractions in Singapore." },

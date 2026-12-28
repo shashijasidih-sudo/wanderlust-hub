@@ -15,9 +15,9 @@ const Blog = () => (
     readTime="12 min read"
     category="Indian Audience Blogs"
     keywords={["is singapore expensive for indians","singapore budget","cheap singapore trip","singapore vs thailand cost","singapore on a budget"]}
-    guidesLink="/singapore/destination-guides"
+    guidesLink="/singapore/destination-guides/"
     guidesLabel="Singapore Smart Guides"
-    subCategory={{ label: "For Indian Travelers", link: "/singapore/destination-guides#indian-audience" }}
+    subCategory={{ label: "For Indian Travelers", link: "/singapore/destination-guides/#indian-audience" }}
     cityHub={{ city: "Singapore", thingsToDoLink: "/singapore/things-to-do/" }}
     sections={[
       { type: "paragraph", content: "Singapore is famous for being one of the most expensive cities in the world — so is it actually expensive for Indian travelers? The honest answer: it depends entirely on your travel style. Here's a full 2026 category-by-category cost breakdown in INR, so you can decide for yourself." },
